@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-25T20:34:13+00:00",
+ "generated": "2026-11-30T06:22:30+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -10841,6 +10841,16 @@
    "url": "http://acm.ro/results.htm",
    "fetched": "2026-04-15T09:42:06Z",
    "sha256_source": "81e5619b90fb386d51917099f3b5fe0b45ed12f14c59201399bb11c0b4e41714"
+  },
+  {
+   "contest": "seerc-2021",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/seerc/seerc-2021/scoreboard/20211203-wayback-818f3d4a/sheet001.htm",
+   "url": "http://acm.ro/Rezults%202021%20N0v.fld/sheet001.htm",
+   "fetched": "2026-11-29T15:21:22+00:00",
+   "sha256_source": "f9aea7aecd9e9c92b49ece9e3bd14ecd199377464232249c7fb61d785146b68a"
   },
   {
    "contest": "seerc-2021",
