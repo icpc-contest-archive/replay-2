@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T19:57:27+00:00",
+ "generated": "2026-12-02T20:22:19+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -16172,6 +16172,36 @@
    "url": "https://icpc.global/regionals/finder/South-Pacific-Div-Two-2021/standings",
    "fetched": "2026-04-26",
    "sha256_source": "00851065b401b0ca74828e71ac0e7f11e4f2576d540e6140f722df66bfa7583e"
+  },
+  {
+   "contest": "moscow-qualification-2019",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/moscow-qualification/moscow-qualification-2019/standings/api-20261202/standings.html",
+   "url": "https://icpc.global/regionals/finder/MPC-2020/standings",
+   "fetched": "2026-04-26",
+   "sha256_source": "82005053dada56e2e56d2c4d56b813c2cb0157a2b3fbf6ff766f1f094ba1f8df"
+  },
+  {
+   "contest": "tehran-first-round-2020",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/tehran-first-round/tehran-first-round-2020/standings/api-20261202/standings.html",
+   "url": "https://icpc.global/regionals/finder/Tehran-First-Round-2021/standings",
+   "fetched": "2026-04-26",
+   "sha256_source": "994b3902e1dfda90cf83e7a14a12f24968927b416a6c18f9ea8465170f8ce442"
+  },
+  {
+   "contest": "venezuela-national-2019",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/venezuela-national/venezuela-national-2019/standings/api-20261202/standings.html",
+   "url": "https://icpc.global/regionals/finder/Venezuela-2020/standings",
+   "fetched": "2026-04-26",
+   "sha256_source": "c38ea74c7557cf4e7db31d9fc04fef48e2993cd47bf41f5dec8282a3fe650ffb"
   }
  ]
 }
