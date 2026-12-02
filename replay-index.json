@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T11:54:57+00:00",
+ "generated": "2026-12-02T12:25:43+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -346,6 +346,26 @@
    "url": "https://icpc.global/regionals/finder/AMP-2020/standings",
    "fetched": "2026-04-26",
    "sha256_source": "0bf17400a1ce50ae1c41ae5958e9ae56749000fa5cb0325b64e2c7dbcf5d0ce5"
+  },
+  {
+   "contest": "amritapuri-2020",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/amritapuri/amritapuri-2020/report/20211017-wayback-1cc3e777/page.html",
+   "url": "https://codeforces.com/blog/entry/93878",
+   "fetched": "2026-11-16T05:13:56+00:00",
+   "sha256_source": "575e288b7d36b7795195c6a2ce9acc4e0d252cf903e6cc426d91b00809069169"
+  },
+  {
+   "contest": "amritapuri-2020",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/amritapuri/amritapuri-2020/report/20261115-live-dc41eef6/page.html",
+   "url": "https://codeforces.com/blog/entry/93878",
+   "fetched": "2026-11-16T05:13:56+00:00",
+   "sha256_source": "00d0d676b9954ecb9cfe0ae92522197ab529a710f93b449efaf23c3c9fd92931"
   },
   {
    "contest": "amritapuri-2020",
@@ -1827,6 +1847,26 @@
    "url": "https://maratona.sbc.org.br/hist/2022/primfase22/",
    "fetched": "2026-10-23T15:56:58+00:00",
    "sha256_source": "00d44f1a0d00e1aa032f689c99a6dfb6bfe5b55b1c69ba911971a7a90f5c0366"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/report/20221008-wayback-92b40f0b/page.html",
+   "url": "https://www.youtube.com/watch?v=tXyFdZgKi7o",
+   "fetched": "2026-11-29T14:56:29+00:00",
+   "sha256_source": "46606b32135cc52388df93980579ad126ce548d295a9a15ff7738a6eeb297e8f"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/report/20261129-live-256f42be/page.html",
+   "url": "https://www.youtube.com/watch?v=tXyFdZgKi7o",
+   "fetched": "2026-11-29T14:56:14+00:00",
+   "sha256_source": "b90f556c4b43a20457545477a602b963e1c261a185ff43afdf28c47fe6c085e2"
   },
   {
    "contest": "brazil-first-phase-2022",
@@ -3947,6 +3987,16 @@
    "url": "https://icpc.global/regionals/finder/EtCPC-2022/standings",
    "fetched": "2026-04-26",
    "sha256_source": "28dc6d9024aa9dde9e5b8cf88530450b2c67c2ce157680a1edd2dc1a9cc3e151"
+  },
+  {
+   "contest": "ethiopia-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/ethiopia/ethiopia-2022/report/20261130-live-303d4a25/page.html",
+   "url": "https://et.linkedin.com/posts/ethiopian-collegiate-programming-contest_icpcwfdhaka-icpc2022-acpc-activity-6995264998679711744-Hxff",
+   "fetched": "2026-11-30T06:17:04+00:00",
+   "sha256_source": "58edda2b57ad5339c8be4e6f97a499d1e7a291205c5624a0b9f8522b00b3f201"
   },
   {
    "contest": "ethiopia-2022",
@@ -6549,6 +6599,26 @@
    "url": "https://icpc.global/regionals/finder/Kyrgyzstan-Regional-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "428476a4df6fc22506d0d0aa23841a091dbe8cdbae8aa97bf8f32cff30019643"
+  },
+  {
+   "contest": "lebanon-2019",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/lebanon/lebanon-2019/report/20210622-wayback-5acde018/page.html",
+   "url": "https://www.bau.edu.lb/Science/Event/The-Lebanese-Collegiate-Programming-Competition-LCPC",
+   "fetched": "2026-11-23T13:23:13+00:00",
+   "sha256_source": "daf8287e79954d4299b9170789fcb1dd301571caeadbd1c87dc1e1f8b1875f42"
+  },
+  {
+   "contest": "lebanon-2019",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/lebanon/lebanon-2019/report/20261123-live-3eb175a1/page.html",
+   "url": "https://www.bau.edu.lb/Science/Event/The-Lebanese-Collegiate-Programming-Competition-LCPC",
+   "fetched": "2026-11-23T13:23:11+00:00",
+   "sha256_source": "d6b5e2050f2ec2002b4adbec9b4be50ccabf5fa4918e602c3c5d13033242ca81"
   },
   {
    "contest": "lebanon-2019",
@@ -9384,6 +9454,16 @@
   },
   {
    "contest": "oman-2021",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/oman/oman-2021/report/20261123-live-53c25dd2/page.html",
+   "url": "https://unizwa.edu.om/index.php?deptname=&lang=en&newsid=3722",
+   "fetched": "2026-11-23T13:23:19+00:00",
+   "sha256_source": "e0d0e98dd2bc90ef9c048b22c0bb876d92d660bd391a15babaef2340324d94fc"
+  },
+  {
+   "contest": "oman-2021",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -12197,6 +12277,26 @@
   },
   {
    "contest": "south-pacific-2021",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/south-pacific/south-pacific-2021/report/20250119-wayback-dc60ce43/page.html",
+   "url": "https://sppcontests.org/archive/2021-icpc-results/",
+   "fetched": "2026-11-16T05:14:13+00:00",
+   "sha256_source": "48f978e33e39ea4ddf27072dfa4160c9419da6a1e62bb550bc08fb03c67c864b"
+  },
+  {
+   "contest": "south-pacific-2021",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/south-pacific/south-pacific-2021/report/20261115-live-d7cd8000/page.html",
+   "url": "https://sppcontests.org/archive/2021-icpc-results/",
+   "fetched": "2026-11-16T05:14:08+00:00",
+   "sha256_source": "aeeef2bf582d0ff3db6b182fa8ab75a08c5f32cc411ad5ffa36908c91cd45359"
+  },
+  {
+   "contest": "south-pacific-2021",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -12424,6 +12524,16 @@
    "url": "https://icpc.global/regionals/finder/Southern-and-Volga-Russia-Regional-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "80b7cce29dd95bfe11d0e6cec171a3fc74db8036b7e787e844e4c6a505542fe8"
+  },
+  {
+   "contest": "sudan-2020",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/sudan/sudan-2020/report/20261123-live-ce03e1c2/page.html",
+   "url": "https://www.facebook.com/SudanCPC/videos/c-inventor-bjarne-stroustrup/750543612479177/",
+   "fetched": "2026-11-23T13:23:05+00:00",
+   "sha256_source": "863a79317e96d959973c7916f43325bae8e3e6c323d76cd6d1a28d46e6e2538d"
   },
   {
    "contest": "sudan-2020",
