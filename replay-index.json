@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T18:17:25+00:00",
+ "generated": "2026-12-02T19:57:27+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -16152,6 +16152,26 @@
    "url": "https://board.xcpcio.com/icpc/45th/yinchuan",
    "fetched": "2026-11-23T13:21:35+00:00",
    "sha256_source": "ba2bcf51fff48c3cd4a1fa4cfd13eee7dcbc106b483611ff82d877b6017f8a32"
+  },
+  {
+   "contest": "afghanistan-national-2019",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/afghanistan-national/afghanistan-national-2019/standings/api-20261202/standings.html",
+   "url": "https://icpc.global/regionals/finder/Afghanistan-National-2020/standings",
+   "fetched": "2026-04-26",
+   "sha256_source": "165bf01af42bf69d72e60b26c7ee4c7e111312fb9aa0264009b35d3a4b0e87ef"
+  },
+  {
+   "contest": "south-pacific-2020",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/south-pacific/south-pacific-2020/standings/api-20261202-4317/standings.html",
+   "url": "https://icpc.global/regionals/finder/South-Pacific-Div-Two-2021/standings",
+   "fetched": "2026-04-26",
+   "sha256_source": "00851065b401b0ca74828e71ac0e7f11e4f2576d540e6140f722df66bfa7583e"
   }
  ]
 }
