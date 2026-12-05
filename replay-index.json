@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T20:22:19+00:00",
+ "generated": "2026-12-05T05:11:52+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -166,6 +166,16 @@
    "url": "https://board.xcpcio.com/icpc/47th/ec-final",
    "fetched": "2026-11-23T04:04:45+00:00",
    "sha256_source": "16f68f8de452b9c503a3b5c2c0feb6d556f6ce5ce6f726d7efc682273146b830"
+  },
+  {
+   "contest": "afghanistan-national-2019",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/afghanistan-national/afghanistan-national-2019/standings/api-20261202/standings.html",
+   "url": "https://icpc.global/regionals/finder/Afghanistan-National-2020/standings",
+   "fetched": "2026-04-26",
+   "sha256_source": "165bf01af42bf69d72e60b26c7ee4c7e111312fb9aa0264009b35d3a4b0e87ef"
   },
   {
    "contest": "alberta-2019",
@@ -4893,6 +4903,16 @@
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
+   "path": "a/gran-premio-mexico/gran-premio-mexico-2022/standings/20240104-wayback-078cc401/gp2022_03_resultados_acumulados.pdf",
+   "url": "https://acm.iteso.mx/share/gp2022_03_resultados_acumulados.pdf",
+   "fetched": "2026-12-04T23:55:15+00:00",
+   "sha256_source": "7e88f5b8defa92b8e7b03b29790b2384f7197dbacf073740480d6fe3b6b72097"
+  },
+  {
+   "contest": "gran-premio-mexico-2022",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
    "path": "a/gran-premio-mexico/gran-premio-mexico-2022/standings/20250902-wayback-446fdc40/page.html",
    "url": "https://eventos.iteso.mx/acm/1-primera-fase-granpremiomx/sobre-los-concursos-del-granpremiomx2022/clasificacion-a-la-eliminatoria-regional-icpcmx2022/",
    "fetched": "2026-09-07T16:46:05+00:00",
@@ -4907,6 +4927,17 @@
    "url": "https://eventos.iteso.mx/acm/1-primera-fase-granpremiomx/sobre-los-concursos-del-granpremiomx2022/clasificacion-a-la-eliminatoria-regional-icpcmx2022/",
    "fetched": "2026-10-21T03:59:13+00:00",
    "sha256_source": "d8e10ceb1d66afbfc2fbc1dedaaa4938be41e26c94265a90ffbc693734e9d457"
+  },
+  {
+   "contest": "gran-premio-mexico-2022",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/gran-premio-mexico/gran-premio-mexico-2022/standings/20261205-live-d6f5fdfb/gp2022_03_resultados_acumulados.pdf",
+   "url": "https://acm.iteso.mx/share/gp2022_03_resultados_acumulados.pdf",
+   "fetched": "2026-12-04T23:54:49+00:00",
+   "sha256_source": "7e88f5b8defa92b8e7b03b29790b2384f7197dbacf073740480d6fe3b6b72097",
+   "at": "a/gran-premio-mexico/gran-premio-mexico-2022/standings/20240104-wayback-078cc401/gp2022_03_resultados_acumulados.pdf"
   },
   {
    "contest": "gran-premio-mexico-2022",
@@ -6482,6 +6513,16 @@
   },
   {
    "contest": "kyrgyzstan-2020",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kyrgyzstan/kyrgyzstan-2020/scoreboard/20261205-live-06976af9/page.html",
+   "url": "https://olymp.krsu.kg/conteststandings/313",
+   "fetched": "2026-12-05T00:04:13+00:00",
+   "sha256_source": "9e39a2637a1b08e8b344c5ffeea55cb8c0fa8501709d6a0a93c9ca04ed3db8be"
+  },
+  {
+   "contest": "kyrgyzstan-2020",
    "artifact": "web-mirror",
    "shard": 2,
    "repo": "replay-2",
@@ -7452,6 +7493,16 @@
   },
   {
    "contest": "morocco-2021",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/morocco/morocco-2021/report/20220626-wayback-d325c5ae/page.html",
+   "url": "https://www.uir.ac.ma/en/actualite/mcpc-programming-competition",
+   "fetched": "2026-12-04T23:55:39+00:00",
+   "sha256_source": "8bc88d659faf4188bed753332506ca018bdc56c96b76cd32efad849fdf025b61"
+  },
+  {
+   "contest": "morocco-2021",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -7469,6 +7520,16 @@
    "url": "https://ensias.um5.ac.ma/page/nos-%C3%A9l%C3%A8ves-se-distinguent-une-%C3%A9quipe-de-lensias-sest-qualifi%C3%A9-pour-lacpc-acm-arab-collegiate",
    "fetched": "2026-09-07T19:20:54+00:00",
    "sha256_source": "d8612eba16d3bd769f22f61cdf1717692ed7bf514fbbc869bd1f886a967b0a51"
+  },
+  {
+   "contest": "moscow-qualification-2019",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/moscow-qualification/moscow-qualification-2019/standings/api-20261202/standings.html",
+   "url": "https://icpc.global/regionals/finder/MPC-2020/standings",
+   "fetched": "2026-04-26",
+   "sha256_source": "82005053dada56e2e56d2c4d56b813c2cb0157a2b3fbf6ff766f1f094ba1f8df"
   },
   {
    "contest": "moscow-qualification-2022",
@@ -12276,6 +12337,16 @@
    "sha256_source": "dc603a1201020ad40ecb16bdf3bfbf6fa38c2be6f6d22eb9be6c10bb0520d2bd"
   },
   {
+   "contest": "south-pacific-2020",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/south-pacific/south-pacific-2020/standings/api-20261202-4317/standings.html",
+   "url": "https://icpc.global/regionals/finder/South-Pacific-Div-Two-2021/standings",
+   "fetched": "2026-04-26",
+   "sha256_source": "00851065b401b0ca74828e71ac0e7f11e4f2576d540e6140f722df66bfa7583e"
+  },
+  {
    "contest": "south-pacific-2021",
    "artifact": "report",
    "shard": 2,
@@ -12294,16 +12365,6 @@
    "url": "https://sppcontests.org/archive/2021-icpc-results/",
    "fetched": "2026-11-16T05:14:08+00:00",
    "sha256_source": "aeeef2bf582d0ff3db6b182fa8ab75a08c5f32cc411ad5ffa36908c91cd45359"
-  },
-  {
-   "contest": "south-pacific-2021",
-   "artifact": "scoreboard",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/south-pacific/south-pacific-2021/scoreboard/20250513-wayback-230c0665/2021_Regional_Report-Scoreboard.pdf",
-   "url": "https://sppcontests.org/wp-content/uploads/2024/07/2021_archive/2021_Regional_Report-Scoreboard.pdf",
-   "fetched": "2026-09-01T16:46:42+00:00",
-   "sha256_source": "a93b5202e7f7ec6724c15a357514b07048a810500f276142ec8cdf86f3305d24"
   },
   {
    "contest": "south-pacific-2021",
@@ -13425,6 +13486,16 @@
    "url": "https://icpc.global/regionals/finder/Taurida-Regional-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "900add5830b23da4f1bc8c6427dfdcb6f7ec34076d4027ef013fafeb395655d1"
+  },
+  {
+   "contest": "tehran-first-round-2020",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/tehran-first-round/tehran-first-round-2020/standings/api-20261202/standings.html",
+   "url": "https://icpc.global/regionals/finder/Tehran-First-Round-2021/standings",
+   "fetched": "2026-04-26",
+   "sha256_source": "994b3902e1dfda90cf83e7a14a12f24968927b416a6c18f9ea8465170f8ce442"
   },
   {
    "contest": "tehran-online-2019",
@@ -15014,6 +15085,16 @@
    "sha256_source": "83710b354c5d83733b7ec10693c06ead15daf9f75faa58e1bdbb2a56557e4d2f"
   },
   {
+   "contest": "venezuela-national-2019",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/venezuela-national/venezuela-national-2019/standings/api-20261202/standings.html",
+   "url": "https://icpc.global/regionals/finder/Venezuela-2020/standings",
+   "fetched": "2026-04-26",
+   "sha256_source": "c38ea74c7557cf4e7db31d9fc04fef48e2993cd47bf41f5dec8282a3fe650ffb"
+  },
+  {
    "contest": "vietnam-national-2019",
    "artifact": "scoreboard",
    "shard": 2,
@@ -16152,56 +16233,6 @@
    "url": "https://board.xcpcio.com/icpc/45th/yinchuan",
    "fetched": "2026-11-23T13:21:35+00:00",
    "sha256_source": "ba2bcf51fff48c3cd4a1fa4cfd13eee7dcbc106b483611ff82d877b6017f8a32"
-  },
-  {
-   "contest": "afghanistan-national-2019",
-   "artifact": "standings",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/afghanistan-national/afghanistan-national-2019/standings/api-20261202/standings.html",
-   "url": "https://icpc.global/regionals/finder/Afghanistan-National-2020/standings",
-   "fetched": "2026-04-26",
-   "sha256_source": "165bf01af42bf69d72e60b26c7ee4c7e111312fb9aa0264009b35d3a4b0e87ef"
-  },
-  {
-   "contest": "south-pacific-2020",
-   "artifact": "standings",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/south-pacific/south-pacific-2020/standings/api-20261202-4317/standings.html",
-   "url": "https://icpc.global/regionals/finder/South-Pacific-Div-Two-2021/standings",
-   "fetched": "2026-04-26",
-   "sha256_source": "00851065b401b0ca74828e71ac0e7f11e4f2576d540e6140f722df66bfa7583e"
-  },
-  {
-   "contest": "moscow-qualification-2019",
-   "artifact": "standings",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/moscow-qualification/moscow-qualification-2019/standings/api-20261202/standings.html",
-   "url": "https://icpc.global/regionals/finder/MPC-2020/standings",
-   "fetched": "2026-04-26",
-   "sha256_source": "82005053dada56e2e56d2c4d56b813c2cb0157a2b3fbf6ff766f1f094ba1f8df"
-  },
-  {
-   "contest": "tehran-first-round-2020",
-   "artifact": "standings",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/tehran-first-round/tehran-first-round-2020/standings/api-20261202/standings.html",
-   "url": "https://icpc.global/regionals/finder/Tehran-First-Round-2021/standings",
-   "fetched": "2026-04-26",
-   "sha256_source": "994b3902e1dfda90cf83e7a14a12f24968927b416a6c18f9ea8465170f8ce442"
-  },
-  {
-   "contest": "venezuela-national-2019",
-   "artifact": "standings",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/venezuela-national/venezuela-national-2019/standings/api-20261202/standings.html",
-   "url": "https://icpc.global/regionals/finder/Venezuela-2020/standings",
-   "fetched": "2026-04-26",
-   "sha256_source": "c38ea74c7557cf4e7db31d9fc04fef48e2993cd47bf41f5dec8282a3fe650ffb"
   }
  ]
 }
