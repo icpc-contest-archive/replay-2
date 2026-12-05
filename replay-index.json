@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T05:11:52+00:00",
+ "generated": "2026-12-05T05:55:53+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -1390,6 +1390,16 @@
   },
   {
    "contest": "bapc-prelims-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/bapc-prelims/bapc-prelims-2022/scoreboard/20241212-wayback-2843700a/page.html",
+   "url": "https://2022.bapc.eu/preliminaries/scoreboard/",
+   "fetched": "2026-10-21T04:19:44+00:00",
+   "sha256_source": "917e8403b83e78317924f8559a5e07e108436e4665d0517540a246b80412c7a0"
+  },
+  {
+   "contest": "bapc-prelims-2022",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -2177,6 +2187,16 @@
    "url": "https://icpc.global/regionals/finder/CNC-2020/standings",
    "fetched": "2026-04-26",
    "sha256_source": "146f3404b1c924a12aa6ef06aa5748f8de2a7426f89208dbda9b69f3956268c8"
+  },
+  {
+   "contest": "caribbean-national-2019",
+   "artifact": "teams",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/caribbean-national/caribbean-national-2019/teams/20260907-live-f9ea5125/page.html",
+   "url": "https://icpc.global/regionals/finder/CNC-2020/teams",
+   "fetched": "2026-09-07T16:16:05+00:00",
+   "sha256_source": "fe7f91ae46e94dc7b148fd18c409f775f9e66e20a2021f7dcfe000e3ee768e10"
   },
   {
    "contest": "caribbean-national-2019",
@@ -5092,6 +5112,16 @@
   },
   {
    "contest": "hungary-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/hungary/hungary-2022/problemset/20221025-wayback-b87c4d85/page.html",
+   "url": "https://domjudge.cms.inf.elte.hu/public",
+   "fetched": "2026-11-02T02:39:24+00:00",
+   "sha256_source": "68a98f84a67674213ac3e51e4e46048026dba86a24feb1fc972992ba1b89c384"
+  },
+  {
+   "contest": "hungary-2022",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -5109,6 +5139,16 @@
    "url": "https://domjudge.cms.inf.elte.hu/public",
    "fetched": "2026-10-21T03:59:28+00:00",
    "sha256_source": "8a74443f9e206370e408315980e82094e69d06376b769e3cbef0f17b864ccf49"
+  },
+  {
+   "contest": "hungary-2022",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/hungary/hungary-2022/standings/20260903-live-035d8419/page.html",
+   "url": "https://versenyek.inf.elte.hu/2022/10/18/icpc-beszamolo/",
+   "fetched": "2026-09-03T21:28:43+00:00",
+   "sha256_source": "74d256a6cc5a0ad9f3fee293c6cd44aa042e2100863b4539aed8c3cc645802c1"
   },
   {
    "contest": "indonesia-national-2019",
@@ -13766,6 +13806,26 @@
    "url": "https://icpc.global/regionals/finder/TCPC-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "62eb2be1eca81f2e62b6d6c8fddf4884b924c339714d082a92e61d60fb0038e0"
+  },
+  {
+   "contest": "turkey-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/turkey/turkey-2019/problemset/20191016-wayback-7e9d67a8/page.html",
+   "url": "https://inzva.com/reports/2019/turkish-programming-contest",
+   "fetched": "2026-11-02T02:39:10+00:00",
+   "sha256_source": "d2dc1dd286565592e2a77f87b0ff02bf0f5eac5acf9e685335b7e22398cc5623"
+  },
+  {
+   "contest": "turkey-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/turkey/turkey-2019/problemset/20261101-live-8b00fb20/page.html",
+   "url": "https://inzva.com/reports/2019/turkish-programming-contest",
+   "fetched": "2026-11-02T02:38:54+00:00",
+   "sha256_source": "58f5d651b75090aad1d33898c74884632021f6bfa78ade059c2b4784a97277f2"
   },
   {
    "contest": "turkey-2019",
