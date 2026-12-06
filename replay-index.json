@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T11:46:52+00:00",
+ "generated": "2026-12-06T13:06:48+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -417,16 +417,6 @@
    "url": "https://codeforces.com/blog/entry/93878",
    "fetched": "2026-11-16T05:13:56+00:00",
    "sha256_source": "00d0d676b9954ecb9cfe0ae92522197ab529a710f93b449efaf23c3c9fd92931"
-  },
-  {
-   "contest": "amritapuri-2020",
-   "artifact": "scoreboard",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/amritapuri/amritapuri-2020/scoreboard/20211019-wayback-ae3d6b8e/page.html",
-   "url": "https://codedrills.io/contests/icpc-amritapuri-2020-regional-round/scoreboard",
-   "fetched": "2026-11-16T16:16:46+00:00",
-   "sha256_source": "07a0b8f95a3f7a2965bcb596a6d6430c462f2fe8544a9bb1657de3213c750697"
   },
   {
    "contest": "amritapuri-2020",
@@ -2231,16 +2221,6 @@
   },
   {
    "contest": "caribbean-national-2019",
-   "artifact": "teams",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/caribbean-national/caribbean-national-2019/teams/20260907-live-f9ea5125/page.html",
-   "url": "https://icpc.global/regionals/finder/CNC-2020/teams",
-   "fetched": "2026-09-07T16:16:05+00:00",
-   "sha256_source": "fe7f91ae46e94dc7b148fd18c409f775f9e66e20a2021f7dcfe000e3ee768e10"
-  },
-  {
-   "contest": "caribbean-national-2019",
    "artifact": "web-mirror",
    "shard": 2,
    "repo": "replay-2",
@@ -3388,6 +3368,16 @@
    "url": "https://icpc.global/regionals/finder/Dhaka-Preliminary-2021/standings",
    "fetched": "2026-04-26",
    "sha256_source": "ec4045e5f7374c09d07882206ef8a7142d75095bf0812e38918826a136367aa7"
+  },
+  {
+   "contest": "dhaka-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/dhaka/dhaka-2019/problemset/20191209-wayback-005ffcd5/page.html",
+   "url": "https://algo.codemarshal.org/contests/icpc-dhaka-19-onsite-main",
+   "fetched": "2026-11-16T16:14:52+00:00",
+   "sha256_source": "65663dae2dd647b203c97ac75365adf68fd1b11395a0686419c7cc03eb342e49"
   },
   {
    "contest": "dhaka-2019",
@@ -5283,6 +5273,16 @@
   },
   {
    "contest": "jakarta-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/jakarta/jakarta-2020/problemset/20261122-live-c1650d8b/page.html",
+   "url": "https://tlx.toki.id/problems/icpc-jakarta-2020",
+   "fetched": "2026-11-23T04:04:45+00:00",
+   "sha256_source": "c79d28aa2026f82c6b41b8a88065c67b56f2a84a43157bed707061717e9f1a09"
+  },
+  {
+   "contest": "jakarta-2020",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -6584,16 +6584,6 @@
   },
   {
    "contest": "kyrgyzstan-2019",
-   "artifact": "scoreboard",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/kyrgyzstan/kyrgyzstan-2019/scoreboard/20261122-live-1d98aea3/page.html",
-   "url": "https://olymp.krsu.kg/conteststandings/245",
-   "fetched": "2026-11-22T12:49:08+00:00",
-   "sha256_source": "9e39a2637a1b08e8b344c5ffeea55cb8c0fa8501709d6a0a93c9ca04ed3db8be"
-  },
-  {
-   "contest": "kyrgyzstan-2019",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -6621,16 +6611,6 @@
    "url": "https://icpc.global/regionals/finder/Kyrgyzstan-Regional-2020/standings",
    "fetched": "2026-04-26",
    "sha256_source": "41cd766502291aa35b2308a2233eee386bb783ff1f5713bdc39630be030971bc"
-  },
-  {
-   "contest": "kyrgyzstan-2020",
-   "artifact": "scoreboard",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/kyrgyzstan/kyrgyzstan-2020/scoreboard/20261205-live-06976af9/page.html",
-   "url": "https://olymp.krsu.kg/conteststandings/313",
-   "fetched": "2026-12-05T00:04:13+00:00",
-   "sha256_source": "9e39a2637a1b08e8b344c5ffeea55cb8c0fa8501709d6a0a93c9ca04ed3db8be"
   },
   {
    "contest": "kyrgyzstan-2020",
@@ -6694,16 +6674,6 @@
   },
   {
    "contest": "kyrgyzstan-2021",
-   "artifact": "scoreboard",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/kyrgyzstan/kyrgyzstan-2021/scoreboard/20261122-live-160af0dd/page.html",
-   "url": "https://olymp.krsu.kg/conteststandings/522",
-   "fetched": "2026-11-22T12:49:09+00:00",
-   "sha256_source": "9e39a2637a1b08e8b344c5ffeea55cb8c0fa8501709d6a0a93c9ca04ed3db8be"
-  },
-  {
-   "contest": "kyrgyzstan-2021",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -6721,16 +6691,6 @@
    "url": "https://olymp.krsu.edu.kg/ContestRanklist.aspx?contest=788",
    "fetched": "2026-11-16T05:46:46+00:00",
    "sha256_source": "252c4d2ed5b16b0015425e852ea75e5470eb37957c9db233f1438da28a6c5950"
-  },
-  {
-   "contest": "kyrgyzstan-2022",
-   "artifact": "scoreboard",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/kyrgyzstan/kyrgyzstan-2022/scoreboard/20261122-live-5df0c6cd/page.html",
-   "url": "https://olymp.krsu.kg/conteststandings/788",
-   "fetched": "2026-11-22T12:49:09+00:00",
-   "sha256_source": "9e39a2637a1b08e8b344c5ffeea55cb8c0fa8501709d6a0a93c9ca04ed3db8be"
   },
   {
    "contest": "kyrgyzstan-2022",
