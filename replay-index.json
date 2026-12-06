@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T16:20:19+00:00",
+ "generated": "2026-12-06T01:40:17+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -13056,7 +13056,8 @@
    "path": "a/taiwan/taiwan-2020/scoreboard/20240606-wayback-85833bc0/page.html",
    "url": "https://icpc2020.ntub.edu.tw/wp-content/uploads/2020/11/Screenshot_2020-11-12-Scoreboard-DOMjudge.png",
    "fetched": "2026-09-01T16:56:49+00:00",
-   "sha256_source": "333e18a0539766f6275914ea2141ba1d899c1d09c7c322e3bc329ebcd97419ab"
+   "sha256_source": "333e18a0539766f6275914ea2141ba1d899c1d09c7c322e3bc329ebcd97419ab",
+   "at": "a/taiwan/taiwan-2020/scoreboard/20240606-wayback-85833bc0/page.png"
   },
   {
    "contest": "taiwan-2020",
@@ -13076,7 +13077,8 @@
    "path": "a/taiwan/taiwan-2020/scoreboard/2026-09-01-live-b5e3d190/page.html",
    "url": "https://icpc2020.ntub.edu.tw/wp-content/uploads/2020/11/Screenshot_2020-11-12-Scoreboard-DOMjudge.png",
    "fetched": "2026-09-01T08:29:25+00:00",
-   "sha256_source": "333e18a0539766f6275914ea2141ba1d899c1d09c7c322e3bc329ebcd97419ab"
+   "sha256_source": "333e18a0539766f6275914ea2141ba1d899c1d09c7c322e3bc329ebcd97419ab",
+   "at": "a/taiwan/taiwan-2020/scoreboard/20240606-wayback-85833bc0/page.png"
   },
   {
    "contest": "taiwan-2020",
@@ -13156,7 +13158,8 @@
    "path": "a/taiwan/taiwan-2022/scoreboard/20240918-wayback-242cca65/page.html",
    "url": "https://icpc2022.ntub.edu.tw/wp-content/uploads/2022/11/2022-taoyuan.png",
    "fetched": "2026-09-01T16:57:12+00:00",
-   "sha256_source": "518831115f522b1a2977734118a10a60ae5dd15aac52f3abcf9583338407f5ae"
+   "sha256_source": "518831115f522b1a2977734118a10a60ae5dd15aac52f3abcf9583338407f5ae",
+   "at": "a/taiwan/taiwan-2022/scoreboard/20240918-wayback-242cca65/page.png"
   },
   {
    "contest": "taiwan-2022",
@@ -13166,7 +13169,8 @@
    "path": "a/taiwan/taiwan-2022/scoreboard/2026-09-01-live-a6b9564a/page.html",
    "url": "https://icpc2022.ntub.edu.tw/wp-content/uploads/2022/11/2022-taoyuan.png",
    "fetched": "2026-09-01T08:29:34+00:00",
-   "sha256_source": "518831115f522b1a2977734118a10a60ae5dd15aac52f3abcf9583338407f5ae"
+   "sha256_source": "518831115f522b1a2977734118a10a60ae5dd15aac52f3abcf9583338407f5ae",
+   "at": "a/taiwan/taiwan-2022/scoreboard/20240918-wayback-242cca65/page.png"
   },
   {
    "contest": "taiwan-2022",
