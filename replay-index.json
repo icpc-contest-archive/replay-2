@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:06:48+00:00",
+ "generated": "2026-12-06T16:22:17+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -11155,6 +11155,16 @@
    "sha256_source": "6f41b2977645840b5058f4ccff267801bf1f27bc34cd6bbe214aebbdf3bdacb9"
   },
   {
+   "contest": "seerc-2020",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/seerc/seerc-2020/standings/20210526-wayback-6780d014/results.htm",
+   "url": "http://acm.ro/results.htm",
+   "fetched": "2026-12-06T16:09:53+00:00",
+   "sha256_source": "b514199acdf1d9e527ec56262fa771f09f8d02dce272f1284410455cb7163b95"
+  },
+  {
    "contest": "seerc-2021",
    "artifact": "external-standings",
    "shard": 2,
@@ -11182,6 +11192,16 @@
    "path": "a/seerc/seerc-2021/scoreboard/20261202-live-fe285752/results.htm",
    "url": "https://seerc.icpc.global/2021/results.htm",
    "fetched": "2026-12-02T11:28:57+00:00",
+   "sha256_source": "1ff788cb39e2d7375985b6d6c5e5836402c381c0ffea5040128711858d8adbcf"
+  },
+  {
+   "contest": "seerc-2021",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/seerc/seerc-2021/standings/20220226-wayback-67935b2c/results.htm",
+   "url": "http://acm.ro/results.htm",
+   "fetched": "2026-12-06T16:09:55+00:00",
    "sha256_source": "1ff788cb39e2d7375985b6d6c5e5836402c381c0ffea5040128711858d8adbcf"
   },
   {
