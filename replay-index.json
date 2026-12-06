@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:32:43+00:00",
+ "generated": "2026-12-06T10:57:46+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -200,6 +200,26 @@
   },
   {
    "contest": "alberta-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/alberta/alberta-2020/problemset/20241213-wayback-4a737a00/page.html",
+   "url": "https://acpc20d1.kattis.com/contests/acpc20d1/problems",
+   "fetched": "2026-11-02T21:37:47+00:00",
+   "sha256_source": "a402bc95efdb75c5fe0d0d01c7740c0cada0f4e8adbf07766f2f376a834cdd5e"
+  },
+  {
+   "contest": "alberta-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/alberta/alberta-2020/problemset/20261102-live-ca5d1921/page.html",
+   "url": "https://acpc20d1.kattis.com/contests/acpc20d1/problems",
+   "fetched": "2026-11-02T15:35:13+00:00",
+   "sha256_source": "575665f8250b753a5061ce707a70235ff8060105123f88c93a3fba6bdf3e37b5"
+  },
+  {
+   "contest": "alberta-2020",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -240,6 +260,16 @@
   },
   {
    "contest": "alberta-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/alberta/alberta-2021/problemset/20261102-live-96c3a6e6/page.html",
+   "url": "https://acpc21d1.kattis.com/contests/acpc21d1/problems",
+   "fetched": "2026-11-02T15:35:13+00:00",
+   "sha256_source": "be2d38261989e20f485f417813d5432881f4f2cc78c1cfed9bded760b7f46267"
+  },
+  {
+   "contest": "alberta-2021",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -267,6 +297,16 @@
    "url": "https://acpc21d1.kattis.com/contests/acpc21d1/standings",
    "fetched": "2026-09-01T07:51:06+00:00",
    "sha256_source": "7cb124409c51acf0582edf17fa20dfa40b51194b015aaa54e362a00e57e8e6a5"
+  },
+  {
+   "contest": "alberta-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/alberta/alberta-2022/problemset/20261102-live-a3e6a545/page.html",
+   "url": "https://acpc22d1.kattis.com/contests/acpc22d1/problems",
+   "fetched": "2026-11-02T15:35:13+00:00",
+   "sha256_source": "b75640d6e78c1d36c7e7569830e0089ff24d4e707ef74913107eff2ecaf99040"
   },
   {
    "contest": "alberta-2022",
@@ -3381,6 +3421,16 @@
   },
   {
    "contest": "dhaka-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/dhaka/dhaka-2020/problemset/20210919-wayback-86fd109d/page.html",
+   "url": "https://algo.codemarshal.org/contests/icpc-dhaka-20",
+   "fetched": "2026-11-14T11:25:00+00:00",
+   "sha256_source": "c738375ca02d1f0206db2e59a2097148283d998fa5b7b49eaa58def357d95699"
+  },
+  {
+   "contest": "dhaka-2020",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -3748,6 +3798,16 @@
    "url": "https://icpc.global/regionals/finder/East-Central-NA-2022/standings",
    "fetched": "2026-04-26",
    "sha256_source": "2ca082c50657b2cbae3df8431e95faa3f98b555d448f20f36bdca037c1acb17f"
+  },
+  {
+   "contest": "ecna-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/ecna/ecna-2022/problemset/20240316-wayback-530852ce/page.html",
+   "url": "https://na.icpc.global/2022-23/regionals/ecna/ecna-archive-2022-23/",
+   "fetched": "2026-11-23T13:22:44+00:00",
+   "sha256_source": "8d68deebe8906eb9430518a6aeac49a4a47b88d1ec411282aaeab6a407a163e8"
   },
   {
    "contest": "ecna-2022",
@@ -5754,6 +5814,16 @@
   },
   {
    "contest": "kanpur-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kanpur/kanpur-2020/problemset/20210919-wayback-65bd72b3/page.html",
+   "url": "https://algo.codemarshal.org/contests/kanpur_2020",
+   "fetched": "2026-11-14T11:25:02+00:00",
+   "sha256_source": "d0cefaf3a61d84f01fdcd82dff19c3bd81ef1ffba789756570b048b3ea0059d4"
+  },
+  {
+   "contest": "kanpur-2020",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -6774,6 +6844,26 @@
   },
   {
    "contest": "lethbridge-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/lethbridge/lethbridge-2020/problemset/20241213-wayback-4a737a00/page.html",
+   "url": "https://acpc20d1.kattis.com/contests/acpc20d1/problems",
+   "fetched": "2026-11-02T21:48:44+00:00",
+   "sha256_source": "a402bc95efdb75c5fe0d0d01c7740c0cada0f4e8adbf07766f2f376a834cdd5e"
+  },
+  {
+   "contest": "lethbridge-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/lethbridge/lethbridge-2020/problemset/20261102-live-ca5d1921/page.html",
+   "url": "https://acpc20d1.kattis.com/contests/acpc20d1/problems",
+   "fetched": "2026-11-02T15:35:13+00:00",
+   "sha256_source": "cb258ded353e92de2cbeee781970c739e450272f498589dab85baa51e7b98922"
+  },
+  {
+   "contest": "lethbridge-2020",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -6794,6 +6884,16 @@
   },
   {
    "contest": "lethbridge-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/lethbridge/lethbridge-2021/problemset/20261102-live-96c3a6e6/page.html",
+   "url": "https://acpc21d1.kattis.com/contests/acpc21d1/problems",
+   "fetched": "2026-11-02T15:35:14+00:00",
+   "sha256_source": "e680da70d0e0c4e2459987a352d46e14cbc9b96d2e3f5e5bdd7eb7c5681f9db5"
+  },
+  {
+   "contest": "lethbridge-2021",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -6811,6 +6911,16 @@
    "url": "https://www.cs.uleth.ca/~cheng/contest/2021.html",
    "fetched": "2026-10-21T04:00:56+00:00",
    "sha256_source": "0dd509988b085995d36f44c3340832bb88e55c1876029df0d1b604d940c962a2"
+  },
+  {
+   "contest": "lethbridge-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/lethbridge/lethbridge-2022/problemset/20261102-live-a3e6a545/page.html",
+   "url": "https://acpc22d1.kattis.com/contests/acpc22d1/problems",
+   "fetched": "2026-11-02T15:35:16+00:00",
+   "sha256_source": "d97217dba5e8654ee3813bbae4f7ba3414a27c00035e17e8f25dcb35d74c2dc4"
   },
   {
    "contest": "lethbridge-2022",
@@ -8296,6 +8406,26 @@
   },
   {
    "contest": "nena-north-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nena-north/nena-north-2019/problemset/20221006-wayback-e3252e01/page.html",
+   "url": "https://mcgill19.kattis.com/contests/mcgill19/problems",
+   "fetched": "2026-11-02T15:55:43+00:00",
+   "sha256_source": "99177f539a80c7a0bdc579a73101c61b69034daddb94067d2e19d9f580cbe88b"
+  },
+  {
+   "contest": "nena-north-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nena-north/nena-north-2019/problemset/20261101-live-bcb05c41/page.html",
+   "url": "https://mcgill19.kattis.com/contests/mcgill19/problems",
+   "fetched": "2026-11-02T05:20:10+00:00",
+   "sha256_source": "b7e47824848b15dcb0ea19c1e59d278d4b093c1dd0d52b363ff4a135d6ba51ed"
+  },
+  {
+   "contest": "nena-north-2019",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -8533,6 +8663,26 @@
    "url": "https://nena21.kattis.com/",
    "fetched": "2026-04-15T07:38:11Z",
    "sha256_source": "23f75d24cca9067d39168a990b44bfd543bbe6e3a05f0d3312d2899fa4c6ed8b"
+  },
+  {
+   "contest": "nena-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nena/nena-2021/problemset/20220305-wayback-1a5e6cd3/page.html",
+   "url": "https://nena21.kattis.com/",
+   "fetched": "2026-11-16T16:16:10+00:00",
+   "sha256_source": "4d0900655d00c5f5ee1e04b84146944bd2410eda5c5e3c5be1629aa7b8c028f1"
+  },
+  {
+   "contest": "nena-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nena/nena-2021/problemset/20261116-live-e3ef115e/page.html",
+   "url": "https://nena21.kattis.com/",
+   "fetched": "2026-11-16T16:16:05+00:00",
+   "sha256_source": "18dc701d916df744baf96675674cf663d1c66c65060e38094956e810e7443f71"
   },
   {
    "contest": "nena-2021",
@@ -10546,6 +10696,26 @@
   },
   {
    "contest": "romania-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/romania/romania-2019/problemset/20191121-wayback-1e1ac736/page.html",
+   "url": "https://www.infoarena.ro/runda/rcpc-2019",
+   "fetched": "2026-11-02T15:35:53+00:00",
+   "sha256_source": "8722543e24963fa4d8c93479c16b317a68c3c527792b6d374d7d498864ac6cbb"
+  },
+  {
+   "contest": "romania-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/romania/romania-2019/problemset/20261102-live-8aaf8883/page.html",
+   "url": "https://www.infoarena.ro/runda/rcpc-2019",
+   "fetched": "2026-11-02T15:34:20+00:00",
+   "sha256_source": "4a666aa0a31d83e48c0531bc302b09a9aa854f3ac54e4259d8507a25231453f2"
+  },
+  {
+   "contest": "romania-2019",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -10743,6 +10913,16 @@
    "url": "http://acm2020.scusa.lsu.edu/standings",
    "fetched": "2026-04-15T07:38:03Z",
    "sha256_source": "92be32442baca4cef27b0cffa043833b89d1d92cf041f66ab3306eb20f19d980"
+  },
+  {
+   "contest": "scusa-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/scusa/scusa-2020/problemset/20220117-wayback-24f0461c/page.html",
+   "url": "http://acm2020.scusa.lsu.edu/problems/",
+   "fetched": "2026-11-02T05:20:46+00:00",
+   "sha256_source": "cea8a7996a1e667dc8592762af25b41ba54ebb1cdf376bc36c3fc1437465d4d6"
   },
   {
    "contest": "scusa-2020",
@@ -11466,6 +11646,16 @@
   },
   {
    "contest": "slovenia-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/slovenia/slovenia-2019/problemset/20261102-live-585dc9da/page.html",
+   "url": "https://putka-upm.acm.si/tasks/s/2019/finale/list/",
+   "fetched": "2026-11-02T15:33:21+00:00",
+   "sha256_source": "a7a6d368797b07a09c07dab99d2f3a4d6f21546d79010dccec89a3923e6fa4bb"
+  },
+  {
+   "contest": "slovenia-2019",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -11503,6 +11693,26 @@
    "url": "https://tekmovanja.acm.si/?q=rezultati-2019",
    "fetched": "2026-09-01T18:29:13+00:00",
    "sha256_source": "699a7510ac314d776f1ba9f8f427d929a59767c6e01ca31afa1e2f9a25c49239"
+  },
+  {
+   "contest": "slovenia-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/slovenia/slovenia-2020/problemset/20251010-wayback-3c7ada23/page.html",
+   "url": "https://putka-upm.acm.si/tasks/s/2020/finale/list/",
+   "fetched": "2026-11-02T15:33:29+00:00",
+   "sha256_source": "6ec9e2fdbf3e1b37c9f351d33680d0b55547e01d76f82003d2587933e061ec25"
+  },
+  {
+   "contest": "slovenia-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/slovenia/slovenia-2020/problemset/20261102-live-8e28b252/page.html",
+   "url": "https://putka-upm.acm.si/tasks/s/2020/finale/list/",
+   "fetched": "2026-11-02T15:33:22+00:00",
+   "sha256_source": "0c38ae24937c51f377efdffa3941e29549ed9aa7fbfce915e73516dce439bd77"
   },
   {
    "contest": "slovenia-2020",
@@ -11546,6 +11756,16 @@
   },
   {
    "contest": "slovenia-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/slovenia/slovenia-2021/problemset/20261102-live-a3818bb8/page.html",
+   "url": "https://putka-upm.acm.si/tasks/s/2021/finale/list/",
+   "fetched": "2026-11-02T15:33:23+00:00",
+   "sha256_source": "cd44851a23eef7ca0626246d969929a1c0fe7251a50208802ac5f69147c07077"
+  },
+  {
+   "contest": "slovenia-2021",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -11583,6 +11803,16 @@
    "url": "https://tekmovanja.acm.si/?q=node/688",
    "fetched": "2026-10-21T04:06:43+00:00",
    "sha256_source": "312d93e593e304e9b67f1579050d8db48bb97b47e0e8b1a8f1e701b5f3a4cdf1"
+  },
+  {
+   "contest": "slovenia-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/slovenia/slovenia-2022/problemset/20261102-live-6490ae8b/page.html",
+   "url": "https://putka-upm.acm.si/tasks/s/2022/finale/list/",
+   "fetched": "2026-11-02T15:33:24+00:00",
+   "sha256_source": "c5d080e4b8ccaef734425fd8b61a7eac867e08e356c55bd46b47f906eb0dfa03"
   },
   {
    "contest": "slovenia-2022",
@@ -13794,6 +14024,26 @@
   },
   {
    "contest": "tunisia-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/tunisia/tunisia-2022/problemset/20240324-wayback-29367294/page.html",
+   "url": "https://codeforces.com/gym/105020",
+   "fetched": "2026-11-02T15:41:48+00:00",
+   "sha256_source": "09b6face6f89061be4f8dc4fc3c6782069ead3159d2ce098db08992f4149fc44"
+  },
+  {
+   "contest": "tunisia-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/tunisia/tunisia-2022/problemset/20261102-live-6ebefe48/page.html",
+   "url": "https://codeforces.com/gym/105020",
+   "fetched": "2026-11-02T15:41:25+00:00",
+   "sha256_source": "770bb9f7573579e44fee22caafebde52f8aba98427c7c503598e0434f556c603"
+  },
+  {
+   "contest": "tunisia-2022",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -15408,6 +15658,26 @@
    "url": "http://acmicpc-vietnam.github.io",
    "fetched": "2026-04-15T09:35:11Z",
    "sha256_source": "38949e832de28f065af422e04cbd738165cc2f1ac00f5938d88a8b8c9afac269"
+  },
+  {
+   "contest": "vietnam-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam/vietnam-2019/problemset/20220813-wayback-a59457eb/page.html",
+   "url": "https://danang19.kattis.com/contests/danang19/problems",
+   "fetched": "2026-11-02T05:20:47+00:00",
+   "sha256_source": "05b4d06a57bef981cc882d75f088d3e4e8bfa27c7612bb2abfff7baab195b982"
+  },
+  {
+   "contest": "vietnam-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam/vietnam-2019/problemset/20261101-live-2ac42dd9/page.html",
+   "url": "https://danang19.kattis.com/contests/danang19/problems",
+   "fetched": "2026-11-02T05:20:35+00:00",
+   "sha256_source": "8d03a17b51eb03711955aa7e4023597a75200dd8052090ec8f0f7de66562d4d7"
   },
   {
    "contest": "vietnam-2019",
