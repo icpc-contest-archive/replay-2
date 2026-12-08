@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:22:17+00:00",
+ "generated": "2026-12-08T09:02:23+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -6584,6 +6584,16 @@
   },
   {
    "contest": "kyrgyzstan-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kyrgyzstan/kyrgyzstan-2019/scoreboard/20261207-live-1d98aea3/page.html",
+   "url": "https://olymp.krsu.kg/conteststandings/245",
+   "fetched": "2026-12-06T17:08:56+00:00",
+   "sha256_source": "e9b04c0ade4b380b5aa79fe76e53561e64f88417f07d8d20a71e27582bbe74af"
+  },
+  {
+   "contest": "kyrgyzstan-2019",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -6611,6 +6621,16 @@
    "url": "https://icpc.global/regionals/finder/Kyrgyzstan-Regional-2020/standings",
    "fetched": "2026-04-26",
    "sha256_source": "41cd766502291aa35b2308a2233eee386bb783ff1f5713bdc39630be030971bc"
+  },
+  {
+   "contest": "kyrgyzstan-2020",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kyrgyzstan/kyrgyzstan-2020/scoreboard/20261207-live-06976af9/page.html",
+   "url": "https://olymp.krsu.kg/conteststandings/313",
+   "fetched": "2026-12-06T17:08:56+00:00",
+   "sha256_source": "c7105078c3784ed7d454c4b38b442c2519c2119b9ba65ded23974934cbd114ad"
   },
   {
    "contest": "kyrgyzstan-2020",
@@ -6674,6 +6694,16 @@
   },
   {
    "contest": "kyrgyzstan-2021",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kyrgyzstan/kyrgyzstan-2021/scoreboard/20261207-live-160af0dd/page.html",
+   "url": "https://olymp.krsu.kg/conteststandings/522",
+   "fetched": "2026-12-06T17:08:56+00:00",
+   "sha256_source": "4998333a6e082ac3073df0259bc85ac68e4c53bb11bfa63f38ef2b55135c025d"
+  },
+  {
+   "contest": "kyrgyzstan-2021",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -6691,6 +6721,16 @@
    "url": "https://olymp.krsu.edu.kg/ContestRanklist.aspx?contest=788",
    "fetched": "2026-11-16T05:46:46+00:00",
    "sha256_source": "252c4d2ed5b16b0015425e852ea75e5470eb37957c9db233f1438da28a6c5950"
+  },
+  {
+   "contest": "kyrgyzstan-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kyrgyzstan/kyrgyzstan-2022/scoreboard/20261207-live-5df0c6cd/page.html",
+   "url": "https://olymp.krsu.kg/conteststandings/788",
+   "fetched": "2026-12-06T17:08:56+00:00",
+   "sha256_source": "346ffa553c873ec6051eeb9f2b26018baf5ba09270e345e36d7c2904ab4d8918"
   },
   {
    "contest": "kyrgyzstan-2022",
