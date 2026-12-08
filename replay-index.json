@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:27:42+00:00",
+ "generated": "2026-12-08T18:09:26+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -2021,6 +2021,37 @@
   },
   {
    "contest": "brazil-2019",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2019/report/20230110-wayback-33b280cc/slidesFinal2019.pptx",
+   "url": "https://maratona.sbc.org.br/hist/2019/resultados19/slidesFinal2019.pptx",
+   "fetched": "2026-12-08T17:38:20+00:00",
+   "sha256_source": "f61009bcb4924bffdc38e88c55c50e460d444875fa84b6743eb9c0e4b3e715e9"
+  },
+  {
+   "contest": "brazil-2019",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2019/report/20261209-live-a6a3cb0b/slidesFinal2019.pptx",
+   "url": "https://maratona.sbc.org.br/hist/2019/resultados19/slidesFinal2019.pptx",
+   "fetched": "2026-12-08T17:37:49+00:00",
+   "sha256_source": "f61009bcb4924bffdc38e88c55c50e460d444875fa84b6743eb9c0e4b3e715e9",
+   "at": "a/brazil/brazil-2019/report/20230110-wayback-33b280cc/slidesFinal2019.pptx"
+  },
+  {
+   "contest": "brazil-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2019/scoreboard/20200719-wayback-3f81553b/latam-report.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2019/resultados19/latam-report.pdf",
+   "fetched": "2026-12-08T17:36:50+00:00",
+   "sha256_source": "2a35ef88adefc1fbafe6aeb9bc4ff6b097d6ba3fa8f24d73bcdd5f96d73b2ce5"
+  },
+  {
+   "contest": "brazil-2019",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -2038,6 +2069,17 @@
    "url": "https://scorelatam.naquadah.com.br/latam-2019/",
    "fetched": "2026-09-01T07:54:18+00:00",
    "sha256_source": "6d185680f5f7b329ec0b3963288d732213a77a7793f5ef80889e092834cce2ab"
+  },
+  {
+   "contest": "brazil-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2019/scoreboard/20261209-live-db0384ef/latam-report.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2019/resultados19/latam-report.pdf",
+   "fetched": "2026-12-08T17:36:43+00:00",
+   "sha256_source": "2a35ef88adefc1fbafe6aeb9bc4ff6b097d6ba3fa8f24d73bcdd5f96d73b2ce5",
+   "at": "a/brazil/brazil-2019/scoreboard/20200719-wayback-3f81553b/latam-report.pdf"
   },
   {
    "contest": "brazil-2019",
@@ -3441,16 +3483,6 @@
   },
   {
    "contest": "dhaka-2019",
-   "artifact": "problemset",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/dhaka/dhaka-2019/problemset/20191209-wayback-005ffcd5/page.html",
-   "url": "https://algo.codemarshal.org/contests/icpc-dhaka-19-onsite-main",
-   "fetched": "2026-11-16T16:14:52+00:00",
-   "sha256_source": "65663dae2dd647b203c97ac75365adf68fd1b11395a0686419c7cc03eb342e49"
-  },
-  {
-   "contest": "dhaka-2019",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -3478,16 +3510,6 @@
    "url": "https://icpc.global/regionals/finder/Dhaka-2020/standings",
    "fetched": "2026-04-26",
    "sha256_source": "a69b8c9afe132221322d82e0bb8e22e33eadbe27c5e980783f59dc5daed80781"
-  },
-  {
-   "contest": "dhaka-2020",
-   "artifact": "problemset",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/dhaka/dhaka-2020/problemset/20210919-wayback-86fd109d/page.html",
-   "url": "https://algo.codemarshal.org/contests/icpc-dhaka-20",
-   "fetched": "2026-11-14T11:25:00+00:00",
-   "sha256_source": "c738375ca02d1f0206db2e59a2097148283d998fa5b7b49eaa58def357d95699"
   },
   {
    "contest": "dhaka-2020",
@@ -11423,16 +11445,6 @@
    "url": "https://seerc.icpc.global/2021/",
    "fetched": "2026-12-08T15:24:08+00:00",
    "sha256_source": "ce13a72ce9f9cf0df8b1ea9e391e35a5ab789efd891a91a7b16e0c146c2cfec3"
-  },
-  {
-   "contest": "seerc-2022",
-   "artifact": "external-standings",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/seerc/seerc-2022/external-standings/2026-04-15-external/content.html",
-   "url": "http://acm.ro/results.htm",
-   "fetched": "2026-04-15T09:46:12Z",
-   "sha256_source": "81e5619b90fb386d51917099f3b5fe0b45ed12f14c59201399bb11c0b4e41714"
   },
   {
    "contest": "seerc-2022",
