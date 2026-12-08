@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T11:43:44+00:00",
+ "generated": "2026-12-08T16:29:21+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -2378,6 +2378,16 @@
    "url": "https://icpc.global/regionals/finder/CFQ-2022/standings",
    "fetched": "2026-04-26",
    "sha256_source": "b0fca72a6f277d94842179182d3dd9cab2b3c8484d212b8f44d743b23d9f5d25"
+  },
+  {
+   "contest": "caribbean-national-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/caribbean-national/caribbean-national-2022/scoreboard/20261208-live-ac083343/page.html",
+   "url": "https://matcomgrader.com/contest/standing/6264",
+   "fetched": "2026-12-08T16:03:40+00:00",
+   "sha256_source": "fe64f4ab1ff3f9d0d62c066d1b424bbb5c3166d1f9423e89f2f1d6a51bc80620"
   },
   {
    "contest": "caribbean-2019",
@@ -11175,6 +11185,16 @@
    "sha256_source": "6427871930393993b94c64aa12460c6f662a72a06c07fc2e37c5fc8da79e55e1"
   },
   {
+   "contest": "seerc-2019",
+   "artifact": "web-mirror",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/seerc/seerc-2019/web-mirror/20261208-live-17579867/page.html",
+   "url": "https://seerc.icpc.global/2019/",
+   "fetched": "2026-12-08T15:24:08+00:00",
+   "sha256_source": "9a9b34164ba1759137127190b9abe5593ec0fe4d2ccbef1dcf38e98c9d0b3dad"
+  },
+  {
    "contest": "seerc-2020",
    "artifact": "external-standings",
    "shard": 2,
@@ -11203,6 +11223,16 @@
    "url": "http://acm.ro/results.htm",
    "fetched": "2026-12-06T16:09:53+00:00",
    "sha256_source": "b514199acdf1d9e527ec56262fa771f09f8d02dce272f1284410455cb7163b95"
+  },
+  {
+   "contest": "seerc-2020",
+   "artifact": "web-mirror",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/seerc/seerc-2020/web-mirror/20261208-live-fc7a6a1a/page.html",
+   "url": "https://seerc.icpc.global/2020/",
+   "fetched": "2026-12-08T15:24:08+00:00",
+   "sha256_source": "9a9b34164ba1759137127190b9abe5593ec0fe4d2ccbef1dcf38e98c9d0b3dad"
   },
   {
    "contest": "seerc-2021",
@@ -11255,6 +11285,16 @@
    "sha256_source": "f629cbe0e238da0cc20910691fdf6215d5b52fae4b8cb5349767e923b3f2e797"
   },
   {
+   "contest": "seerc-2021",
+   "artifact": "web-mirror",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/seerc/seerc-2021/web-mirror/20261208-live-f4284679/page.html",
+   "url": "https://seerc.icpc.global/2021/",
+   "fetched": "2026-12-08T15:24:08+00:00",
+   "sha256_source": "ce13a72ce9f9cf0df8b1ea9e391e35a5ab789efd891a91a7b16e0c146c2cfec3"
+  },
+  {
    "contest": "seerc-2022",
    "artifact": "external-standings",
    "shard": 2,
@@ -11293,6 +11333,16 @@
    "url": "https://icpc.global/regionals/finder/SEERC-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "1a42b6ac60817bec2408d29269d8f665c6c7e727822f10eaddb2e1002b1648c2"
+  },
+  {
+   "contest": "seerc-2022",
+   "artifact": "web-mirror",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/seerc/seerc-2022/web-mirror/20261208-live-eb4bac59/page.html",
+   "url": "https://seerc.icpc.global/2022/",
+   "fetched": "2026-12-08T15:24:08+00:00",
+   "sha256_source": "0203c2208b078a4de25927528a49273c9e5d3158d6dd33644360d56ba0acdd05"
   },
   {
    "contest": "seusa-2019",
@@ -12876,16 +12926,6 @@
    "url": "https://icpc.global/regionals/finder/Southern-and-Volga-Russia-Regional-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "80b7cce29dd95bfe11d0e6cec171a3fc74db8036b7e787e844e4c6a505542fe8"
-  },
-  {
-   "contest": "sudan-2020",
-   "artifact": "report",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/sudan/sudan-2020/report/20261123-live-ce03e1c2/page.html",
-   "url": "https://www.facebook.com/SudanCPC/videos/c-inventor-bjarne-stroustrup/750543612479177/",
-   "fetched": "2026-11-23T13:23:05+00:00",
-   "sha256_source": "863a79317e96d959973c7916f43325bae8e3e6c323d76cd6d1a28d46e6e2538d"
   },
   {
    "contest": "sudan-2020",
