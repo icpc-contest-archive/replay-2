@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:29:21+00:00",
+ "generated": "2026-12-08T17:27:42+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -1324,6 +1324,26 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
+   "path": "a/bapc-prelims/bapc-prelims-2019/scoreboard/20191113-wayback-52fdf5cf/results.html",
+   "url": "https://2019.bapc.eu/results.html#preliminaries-merged",
+   "fetched": "2026-09-01T12:00:03+00:00",
+   "sha256_source": "88d9f2588a5d933c3a1df9e1da2cef78f5b640ab53a4ddaecc49937c4ae2f79c"
+  },
+  {
+   "contest": "bapc-prelims-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/bapc-prelims/bapc-prelims-2019/scoreboard/20191113-wayback-c20add44/results.html",
+   "url": "https://2019.bapc.eu/results.html",
+   "fetched": "2026-10-23T15:53:00+00:00",
+   "sha256_source": "88d9f2588a5d933c3a1df9e1da2cef78f5b640ab53a4ddaecc49937c4ae2f79c"
+  },
+  {
+   "contest": "bapc-prelims-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
    "path": "a/bapc-prelims/bapc-prelims-2019/scoreboard/2026-09-01-live-4a416f45/results.html",
    "url": "https://2019.bapc.eu/results.html#preliminaries-merged",
    "fetched": "2026-09-01T07:53:08+00:00",
@@ -1447,6 +1467,16 @@
    "path": "a/bapc/bapc-2019/external-standings/2026-04-15-external/content.html",
    "url": "https://2019.bapc.eu/results.html",
    "fetched": "2026-04-15T07:38:11Z",
+   "sha256_source": "88d9f2588a5d933c3a1df9e1da2cef78f5b640ab53a4ddaecc49937c4ae2f79c"
+  },
+  {
+   "contest": "bapc-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/bapc/bapc-2019/scoreboard/20191113-wayback-c20add44/results.html",
+   "url": "https://2019.bapc.eu/results.html",
+   "fetched": "2026-09-01T12:02:04+00:00",
    "sha256_source": "88d9f2588a5d933c3a1df9e1da2cef78f5b640ab53a4ddaecc49937c4ae2f79c"
   },
   {
@@ -1994,6 +2024,16 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
+   "path": "a/brazil/brazil-2019/scoreboard/20210411-wayback-2f0d6964/page.html",
+   "url": "https://scorelatam.naquadah.com.br/latam-2019/",
+   "fetched": "2026-09-01T12:06:35+00:00",
+   "sha256_source": "6d185680f5f7b329ec0b3963288d732213a77a7793f5ef80889e092834cce2ab"
+  },
+  {
+   "contest": "brazil-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
    "path": "a/brazil/brazil-2019/scoreboard/2026-09-01-live-e9f99892/page.html",
    "url": "https://scorelatam.naquadah.com.br/latam-2019/",
    "fetched": "2026-09-01T07:54:18+00:00",
@@ -2394,6 +2434,16 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
+   "path": "a/caribbean/caribbean-2019/scoreboard/20210411-wayback-2f0d6964/page.html",
+   "url": "https://scorelatam.naquadah.com.br/latam-2019/",
+   "fetched": "2026-09-01T12:11:36+00:00",
+   "sha256_source": "6d185680f5f7b329ec0b3963288d732213a77a7793f5ef80889e092834cce2ab"
+  },
+  {
+   "contest": "caribbean-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
    "path": "a/caribbean/caribbean-2019/scoreboard/2026-09-01-live-e9f99892/page.html",
    "url": "https://scorelatam.naquadah.com.br/latam-2019/",
    "fetched": "2026-09-01T07:54:36+00:00",
@@ -2528,6 +2578,16 @@
    "url": "https://icpc.global/regionals/finder/CaribFinals-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "f9403847e3c1ee7bc50e147a35f775f8b12fe79b29563d79ca09806344138ea0"
+  },
+  {
+   "contest": "central-america-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/central-america/central-america-2019/scoreboard/20210411-wayback-2f0d6964/page.html",
+   "url": "https://scorelatam.naquadah.com.br/latam-2019/",
+   "fetched": "2026-09-01T12:14:45+00:00",
+   "sha256_source": "6d185680f5f7b329ec0b3963288d732213a77a7793f5ef80889e092834cce2ab"
   },
   {
    "contest": "central-america-2019",
@@ -4048,6 +4108,16 @@
    "url": "https://github.com/mukerem/ICPC-Journey/blob/master/2019%20icpc%20ragional%20practice/2019%20Ethiopian%20National%20Contest/scoreboard_ethiopia.pdf",
    "fetched": "2026-11-23T13:21:26+00:00",
    "sha256_source": "8e8827750d34ced88f934a10c73963190225e8f352e6a2ef793fb2a4800cdc30"
+  },
+  {
+   "contest": "ethiopia-2019",
+   "artifact": "frozen_scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/ethiopia/ethiopia-2019/frozen_scoreboard/20261209-live-ef4a6ec4/scoreboard_ethiopia.pdf",
+   "url": "https://github.com/mukerem/ICPC-Journey/blob/master/2019%20icpc%20ragional%20practice/2019%20Ethiopian%20National%20Contest/scoreboard_ethiopia.pdf",
+   "fetched": "2026-12-08T16:59:40+00:00",
+   "sha256_source": "04300b5bb4e3018289ccda4dba8d9e71dddc6b8a4ae292be760a863830527337"
   },
   {
    "contest": "ethiopia-2019",
@@ -6184,16 +6254,6 @@
   },
   {
    "contest": "kharagpur-2019",
-   "artifact": "scoreboard",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/kharagpur/kharagpur-2019/scoreboard/20261115-live-3c6fc409/page.html",
-   "url": "https://www.codechef.com/public/rankings/ICPCKH19",
-   "fetched": "2026-11-16T05:14:48+00:00",
-   "sha256_source": "67ccda81e226808ff363236654fe03ef284979c2452f11024f7fac38c23cd582"
-  },
-  {
-   "contest": "kharagpur-2019",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -7461,6 +7521,16 @@
    "url": "http://scorelatam.naquadah.com.br/",
    "fetched": "2026-04-15T07:37:56Z",
    "sha256_source": "a55359cdbec3b527247114eed105593d00d56e632b195d1328648738f1a0349a"
+  },
+  {
+   "contest": "mexico-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/mexico/mexico-2019/scoreboard/20210411-wayback-2f0d6964/page.html",
+   "url": "https://scorelatam.naquadah.com.br/latam-2019/",
+   "fetched": "2026-09-01T15:10:10+00:00",
+   "sha256_source": "6d185680f5f7b329ec0b3963288d732213a77a7793f5ef80889e092834cce2ab"
   },
   {
    "contest": "mexico-2019",
@@ -8959,6 +9029,16 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
+   "path": "a/nordic/nordic-2019/scoreboard/20220812-wayback-b8b781b4/page.html",
+   "url": "https://ncpc19.kattis.com/contests/ncpc19/standings",
+   "fetched": "2026-09-01T15:33:33+00:00",
+   "sha256_source": "ed8c7b87a41c86290e3dc8be02b4df97e4b5ed2c50405e0df94a1af0ad17e301"
+  },
+  {
+   "contest": "nordic-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
    "path": "a/nordic/nordic-2019/scoreboard/2026-09-01-live-1d0ef942/page.html",
    "url": "https://ncpc19.kattis.com/contests/ncpc19/standings",
    "fetched": "2026-09-01T08:14:48+00:00",
@@ -8973,6 +9053,16 @@
    "url": "https://icpc.global/regionals/finder/Nordic-2020/standings",
    "fetched": "2026-04-26",
    "sha256_source": "1f91b2dafc9bb8f4fd3d71e3f8cc58471299d7824b541357d0376b965a78c3c7"
+  },
+  {
+   "contest": "nordic-2020",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nordic/nordic-2020/scoreboard/20220630-wayback-8d46bcc6/page.html",
+   "url": "https://ncpc20.kattis.com/contests/ncpc20/standings",
+   "fetched": "2026-09-01T15:33:01+00:00",
+   "sha256_source": "8ac251854a95c8cc1ec1f32a519cc9b89319b6f7b3194b758df0a24015dbff18"
   },
   {
    "contest": "nordic-2020",
@@ -9459,6 +9549,16 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
+   "path": "a/nwerc/nwerc-2022/scoreboard/20240413-wayback-30d86f47/page.html",
+   "url": "https://chipcie.wisv.ch/archive/2022/nwerc/scoreboard/",
+   "fetched": "2026-09-01T15:41:02+00:00",
+   "sha256_source": "e51e64ba21c51a44dd44ff7ed519b332ea4df87727d49db173a5fba2329cfb8e"
+  },
+  {
+   "contest": "nwerc-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
    "path": "a/nwerc/nwerc-2022/scoreboard/20250620-wayback-238c20f1/scoreboard.html",
    "url": "https://2022.nwerc.eu/main/scoreboard.html",
    "fetched": "2026-11-16T19:10:08+00:00",
@@ -9503,6 +9603,16 @@
    "url": "https://2022.nwerc.eu/main/scoreboard.html",
    "fetched": "2026-11-16T05:46:00+00:00",
    "sha256_source": "1cc01a260ab93c56454cae97a845bb251fe1989951e36f447c51878b6e553dc6"
+  },
+  {
+   "contest": "nwerc-2022",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nwerc/nwerc-2022/standings/20240530-wayback-17737eb2/page.html",
+   "url": "https://2022.nwerc.eu/main/scoreboard",
+   "fetched": "2026-09-01T15:41:11+00:00",
+   "sha256_source": "e51e64ba21c51a44dd44ff7ed519b332ea4df87727d49db173a5fba2329cfb8e"
   },
   {
    "contest": "nwerc-2022",
@@ -11126,6 +11236,16 @@
   },
   {
    "contest": "seerc-2019",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/seerc/seerc-2019/report/20261208-live-e30fa50d/report.htm",
+   "url": "https://seerc.icpc.global/2019/report.htm",
+   "fetched": "2026-12-08T16:16:29+00:00",
+   "sha256_source": "4a1582a98c2a87cd1381a61a703c72d25f31bd455c52fdcd49b52abac76022b5"
+  },
+  {
+   "contest": "seerc-2019",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -11246,6 +11366,16 @@
   },
   {
    "contest": "seerc-2021",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/seerc/seerc-2021/report/20261208-live-c139eb0c/report.htm",
+   "url": "https://seerc.icpc.global/2021/report.htm",
+   "fetched": "2026-12-08T16:16:29+00:00",
+   "sha256_source": "d0e418bca4384d387e8496b84297c682459293de3d5fcddc77f916b04d78dda7"
+  },
+  {
+   "contest": "seerc-2021",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -11303,6 +11433,16 @@
    "url": "http://acm.ro/results.htm",
    "fetched": "2026-04-15T09:46:12Z",
    "sha256_source": "81e5619b90fb386d51917099f3b5fe0b45ed12f14c59201399bb11c0b4e41714"
+  },
+  {
+   "contest": "seerc-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/seerc/seerc-2022/report/20261208-live-6176ce72/report.htm",
+   "url": "https://seerc.icpc.global/2022/report.htm",
+   "fetched": "2026-12-08T16:16:29+00:00",
+   "sha256_source": "c21b5e754f88dc5e3b34df36e090cd2ed4f747bde5d76c0883dfc57249178b23"
   },
   {
    "contest": "seerc-2022",
@@ -12190,6 +12330,16 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
+   "path": "a/south-america-north/south-america-north-2019/scoreboard/20210411-wayback-2f0d6964/page.html",
+   "url": "https://scorelatam.naquadah.com.br/latam-2019/",
+   "fetched": "2026-09-01T16:34:52+00:00",
+   "sha256_source": "6d185680f5f7b329ec0b3963288d732213a77a7793f5ef80889e092834cce2ab"
+  },
+  {
+   "contest": "south-america-north-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
    "path": "a/south-america-north/south-america-north-2019/scoreboard/2026-09-01-live-e9f99892/page.html",
    "url": "https://scorelatam.naquadah.com.br/latam-2019/",
    "fetched": "2026-09-01T08:24:43+00:00",
@@ -12294,6 +12444,16 @@
    "url": "https://icpc.global/regionals/finder/South-America-North-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "e2ab56a04022115cc4a219ad08b6bd1e13229e538eb3283337c6474a70ac20b0"
+  },
+  {
+   "contest": "south-america-south-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/south-america-south/south-america-south-2019/scoreboard/20210411-wayback-2f0d6964/page.html",
+   "url": "https://scorelatam.naquadah.com.br/latam-2019/",
+   "fetched": "2026-09-01T16:36:35+00:00",
+   "sha256_source": "6d185680f5f7b329ec0b3963288d732213a77a7793f5ef80889e092834cce2ab"
   },
   {
    "contest": "south-america-south-2019",
@@ -16384,6 +16544,16 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
+   "path": "a/wf/wf-2020/scoreboard/20211130-wayback-284a1ebd/page.html",
+   "url": "https://www.domjudge.org/scoreboard/wf2020/",
+   "fetched": "2026-09-01T17:30:07+00:00",
+   "sha256_source": "073572ce4f585a2fccc6f83a12d065016a64b0100c2c84670c5fc1e7e5833f20"
+  },
+  {
+   "contest": "wf-2020",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
    "path": "a/wf/wf-2020/scoreboard/2026-09-01-live-b2f69e04/page.html",
    "url": "https://www.domjudge.org/scoreboard/wf2020/",
    "fetched": "2026-09-01T08:39:25+00:00",
@@ -16468,6 +16638,16 @@
    "url": "https://news.icpc.global/wf2022/",
    "fetched": "2026-11-25T20:00:38+00:00",
    "sha256_source": "1342f0c154c9f05815a76bde7536744adf017c4b59002a839d2b9f2d0c5143ad"
+  },
+  {
+   "contest": "wf-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/wf/wf-2022/scoreboard/20240520-wayback-84f022ca/index.html",
+   "url": "https://icpc.global/worldfinals/scoreboard/2023/scoreboards/46/index.html",
+   "fetched": "2026-11-25T19:41:22+00:00",
+   "sha256_source": "f2861b3741edfdfa5d60682b6553a908528c7aa2c6909eda5c54b6ae748300e9"
   },
   {
    "contest": "wf-2022",
