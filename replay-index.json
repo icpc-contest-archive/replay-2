@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T23:43:45+00:00",
+ "generated": "2026-12-12T13:54:29+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -1780,6 +1780,16 @@
    "sha256_source": "32ad6c666f4f050e367bd844c20fa430c69009f69a00f3cbe6f0b80e1f1229b0"
   },
   {
+   "contest": "brazil-first-phase-vitoria-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase-vitoria/brazil-first-phase-vitoria-2022/scoreboard/20261023-live-b8c37d4f/Score.html",
+   "url": "https://maratona.sbc.org.br/hist/2022/primfase22/vitoria2022-report/Score.html",
+   "fetched": "2026-10-23T15:56:54+00:00",
+   "sha256_source": "608d098fb8cd8b070b8d29bf1fd55fc9265020ea46547cb18a7ed98ba09a7155"
+  },
+  {
    "contest": "brazil-first-phase-2019",
    "artifact": "scoreboard",
    "shard": 2,
@@ -1964,16 +1974,6 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/brazil-first-phase/brazil-first-phase-2022/scoreboard/20261023-live-b8c37d4f/Score.html",
-   "url": "https://maratona.sbc.org.br/hist/2022/primfase22/vitoria2022-report/Score.html",
-   "fetched": "2026-10-23T15:56:54+00:00",
-   "sha256_source": "608d098fb8cd8b070b8d29bf1fd55fc9265020ea46547cb18a7ed98ba09a7155"
-  },
-  {
-   "contest": "brazil-first-phase-2022",
-   "artifact": "scoreboard",
-   "shard": 2,
-   "repo": "replay-2",
    "path": "a/brazil-first-phase/brazil-first-phase-2022/scoreboard/20261023-live-fbdb2971/Score.html",
    "url": "https://maratona.sbc.org.br/hist/2022/primfase22/reports/brccl/Score.html",
    "fetched": "2026-10-23T15:56:57+00:00",
@@ -2113,6 +2113,27 @@
   },
   {
    "contest": "brazil-2020",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2020/report/20220316-wayback-333d7f88/final.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2020/final20/final.pdf",
+   "fetched": "2026-12-09T04:57:45+00:00",
+   "sha256_source": "62cf283f58777f2ec0a48600b429fa25a658a812db3ab6d0cfc7b068d2f4c757"
+  },
+  {
+   "contest": "brazil-2020",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2020/report/20261209-live-cee45f6e/final.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2020/final20/final.pdf",
+   "fetched": "2026-12-09T04:57:38+00:00",
+   "sha256_source": "62cf283f58777f2ec0a48600b429fa25a658a812db3ab6d0cfc7b068d2f4c757",
+   "at": "a/brazil/brazil-2020/report/20220316-wayback-333d7f88/final.pdf"
+  },
+  {
+   "contest": "brazil-2020",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -2143,6 +2164,16 @@
   },
   {
    "contest": "brazil-2020",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2020/scoreboard/20261209-live-ea087aba/latam.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2020/final20/latam.pdf",
+   "fetched": "2026-12-09T04:57:33+00:00",
+   "sha256_source": "8bd895f9ab5dcf329bc567d3be5fffef36b08b76869fc4f7f41e25a70f60cbc0"
+  },
+  {
+   "contest": "brazil-2020",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -2160,6 +2191,16 @@
    "url": "http://maratona.sbc.org.br/hist/2021/resultados21/reports/brbr/score.html",
    "fetched": "2026-04-15T07:38:09Z",
    "sha256_source": "65a51b5fa90873969c9c4170c40dee60bb29163ce5a91289c425479164eea89c"
+  },
+  {
+   "contest": "brazil-2021",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2021/report/20261209-live-651f6a56/final21.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2021/resultados21/final21.pdf",
+   "fetched": "2026-12-09T04:58:01+00:00",
+   "sha256_source": "9f0d7d502d03c6875cc94c599a006e27873a828835725ef0e35c563f9fd6ea3a"
   },
   {
    "contest": "brazil-2021",
@@ -2213,6 +2254,16 @@
   },
   {
    "contest": "brazil-2021",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2021/scoreboard/20261209-live-518efc36/latam.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2021/resultados21/latam.pdf",
+   "fetched": "2026-12-09T04:57:46+00:00",
+   "sha256_source": "1aa9153374957e40b24521b5b5f99751186d9424390ffdcf269c077f21985480"
+  },
+  {
+   "contest": "brazil-2021",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -2243,6 +2294,16 @@
   },
   {
    "contest": "brazil-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2022/report/20261209-live-a779990a/abertura22.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2022/resultados-final22/abertura22.pdf",
+   "fetched": "2026-12-09T04:58:14+00:00",
+   "sha256_source": "e4fecedd6069890e19c545ae9fbc6bb9ac8c37145ff682b520f5cdd333a16775"
+  },
+  {
+   "contest": "brazil-2022",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -2250,6 +2311,16 @@
    "url": "https://scorelatam.naquadah.com.br/latam-2022/",
    "fetched": "2026-09-01T12:07:36+00:00",
    "sha256_source": "7817bb25846970f9b074fa71e65609a4c3a1ff8f44be76fd8d39358a734226b4"
+  },
+  {
+   "contest": "brazil-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2022/scoreboard/20250317-wayback-60fbbc99/latam.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2022/resultados-final22/latam.pdf",
+   "fetched": "2026-12-09T04:58:10+00:00",
+   "sha256_source": "54328d326854ff19972f9b19916c53c79098e83518abc671ae6a54381c0b2bf2"
   },
   {
    "contest": "brazil-2022",
@@ -2273,6 +2344,17 @@
   },
   {
    "contest": "brazil-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2022/scoreboard/20261209-live-3faa3fb2/latam.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2022/resultados-final22/latam.pdf",
+   "fetched": "2026-12-09T04:58:03+00:00",
+   "sha256_source": "54328d326854ff19972f9b19916c53c79098e83518abc671ae6a54381c0b2bf2",
+   "at": "a/brazil/brazil-2022/scoreboard/20250317-wayback-60fbbc99/latam.pdf"
+  },
+  {
+   "contest": "brazil-2022",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -2280,6 +2362,16 @@
    "url": "https://icpc.global/regionals/finder/South-America-Brazil-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "8b30a72ed53943d0e8f565fe69494f7935486edae629d504b04cc75bf756009d"
+  },
+  {
+   "contest": "caribbean-local-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/caribbean-local/caribbean-local-2019/scoreboard/20261211-live-8bc053b7/page.html",
+   "url": "https://matcomgrader.com/contest/standing/6245?group=<all>",
+   "fetched": "2026-12-11T23:34:11+00:00",
+   "sha256_source": "2594039c448153cfefe264c57c2bcffc4a9340a9ca06904d6cc086089b255c9d"
   },
   {
    "contest": "caribbean-national-2019",
@@ -4126,16 +4218,6 @@
    "artifact": "frozen_scoreboard",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/ethiopia/ethiopia-2019/frozen_scoreboard/20261123-live-ef4a6ec4/scoreboard_ethiopia.pdf",
-   "url": "https://github.com/mukerem/ICPC-Journey/blob/master/2019%20icpc%20ragional%20practice/2019%20Ethiopian%20National%20Contest/scoreboard_ethiopia.pdf",
-   "fetched": "2026-11-23T13:21:26+00:00",
-   "sha256_source": "8e8827750d34ced88f934a10c73963190225e8f352e6a2ef793fb2a4800cdc30"
-  },
-  {
-   "contest": "ethiopia-2019",
-   "artifact": "frozen_scoreboard",
-   "shard": 2,
-   "repo": "replay-2",
    "path": "a/ethiopia/ethiopia-2019/frozen_scoreboard/20261209-live-ef4a6ec4/scoreboard_ethiopia.pdf",
    "url": "https://github.com/mukerem/ICPC-Journey/blob/master/2019%20icpc%20ragional%20practice/2019%20Ethiopian%20National%20Contest/scoreboard_ethiopia.pdf",
    "fetched": "2026-12-08T16:59:40+00:00",
@@ -5933,16 +6015,6 @@
    "url": "https://web.archive.org/web/20210919073342/https://algo.codemarshal.org/contests/kanpur_2020/standings",
    "fetched": "2026-09-01T08:56:43+00:00",
    "sha256_source": "ea7eb4923c8bed52a3cc1b9cbfa955decdf4eeeba8fbbece29f90c8e3f93ca9d"
-  },
-  {
-   "contest": "kanpur-2020",
-   "artifact": "standings",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/kanpur/kanpur-2020/standings/20261122-live-e6f72844/Result.pdf",
-   "url": "http://kanpur.indiaicpc.in/Result.pdf",
-   "fetched": "2026-11-23T04:04:45+00:00",
-   "sha256_source": "2dc486410cee084720a1445dd12811c2cf22ba6bdfa7a153b0072b13fc1fb71b"
   },
   {
    "contest": "kanpur-2020",
