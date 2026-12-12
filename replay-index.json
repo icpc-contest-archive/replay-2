@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T15:13:51+00:00",
+ "generated": "2026-12-12T19:43:22+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -163,10 +163,10 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/aec/aec-2022/scoreboard/20261122-live-50c0858c/page.html",
+   "path": "a/aec/aec-2022/scoreboard/20261212-live-50c0858c/page.html",
    "url": "https://board.xcpcio.com/icpc/47th/ec-final",
-   "fetched": "2026-11-23T04:04:45+00:00",
-   "sha256_source": "16f68f8de452b9c503a3b5c2c0feb6d556f6ce5ce6f726d7efc682273146b830"
+   "fetched": "2026-12-12T17:27:20+00:00",
+   "sha256_source": "31e3d781a54d214000ee7113eb16b387608f796c6d46881801c44ef1b39b1f38"
   },
   {
    "contest": "afghanistan-national-2019",
@@ -1828,6 +1828,27 @@
    "url": "https://icpcbolivia.org/",
    "fetched": "2026-09-07T19:19:27+00:00",
    "sha256_source": "32ad6c666f4f050e367bd844c20fa430c69009f69a00f3cbe6f0b80e1f1229b0"
+  },
+  {
+   "contest": "brazil-first-phase-vitoria-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase-vitoria/brazil-first-phase-vitoria-2022/report/20240224-wayback-ae5871dc/info_extramaratona.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2022-extravitoria/info_extramaratona.pdf",
+   "fetched": "2026-12-12T14:19:19+00:00",
+   "sha256_source": "1149f9a64f56932caf54df6c2e450c9ddd227a662fed05491cb62266ef78f074"
+  },
+  {
+   "contest": "brazil-first-phase-vitoria-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase-vitoria/brazil-first-phase-vitoria-2022/report/20261212-live-9fbb9642/info_extramaratona.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2022-extravitoria/info_extramaratona.pdf",
+   "fetched": "2026-12-12T14:19:13+00:00",
+   "sha256_source": "1149f9a64f56932caf54df6c2e450c9ddd227a662fed05491cb62266ef78f074",
+   "at": "a/brazil-first-phase-vitoria/brazil-first-phase-vitoria-2022/report/20240224-wayback-ae5871dc/info_extramaratona.pdf"
   },
   {
    "contest": "brazil-first-phase-vitoria-2022",
@@ -5359,10 +5380,10 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/hangzhou/hangzhou-2022/scoreboard/20261122-live-7f8439fd/page.html",
+   "path": "a/hangzhou/hangzhou-2022/scoreboard/20261212-live-7f8439fd/page.html",
    "url": "https://board.xcpcio.com/icpc/47th/hangzhou",
-   "fetched": "2026-11-23T04:04:48+00:00",
-   "sha256_source": "759285387af0824f1b1fe8a3ad27c9056053ea0257fb5615d6a7b342c9db30a6"
+   "fetched": "2026-12-12T17:27:54+00:00",
+   "sha256_source": "b29b0c2ac81ca2e6a3c98ca1942f7fae3643c032f119f6f0b0b73910ce2c5271"
   },
   {
    "contest": "hangzhou-2022",
@@ -5375,6 +5396,16 @@
    "sha256_source": "f1e22029bc50453ee3963fa4e7b78747fdd0382f281800de0c47403b95d12c18"
   },
   {
+   "contest": "hefei-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/hefei/hefei-2022/scoreboard/20261212-live-b5bf46e3/page.html",
+   "url": "https://board.xcpcio.com/icpc/47th/hefei",
+   "fetched": "2026-12-12T17:27:54+00:00",
+   "sha256_source": "8f8c934ec4c7b2cfe33689c35f5f46fd48c9e252daa195a55eb78f8327b8ddd0"
+  },
+  {
    "contest": "hong-kong-2019",
    "artifact": "standings",
    "shard": 2,
@@ -5383,6 +5414,16 @@
    "url": "https://icpc.global/regionals/finder/Hong-Kong-City-2020/standings",
    "fetched": "2026-04-26",
    "sha256_source": "29a4d3e82bdfaba6f8c559a80d2b7b000ef211136ba948d97257cd89b00b67e6"
+  },
+  {
+   "contest": "hong-kong-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/hong-kong/hong-kong-2022/scoreboard/20261212-live-5aea1728/page.html",
+   "url": "https://board.xcpcio.com/icpc/47th/hongkong",
+   "fetched": "2026-12-12T17:27:54+00:00",
+   "sha256_source": "daacb8af3119474049d35f515558e751fb657946c62c4ddc336dc94247e25393"
   },
   {
    "contest": "hong-kong-2022",
@@ -5830,10 +5871,10 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/jinan/jinan-2020/scoreboard/20261122-live-8d8ee314/page.html",
+   "path": "a/jinan/jinan-2020/scoreboard/20261212-live-8d8ee314/page.html",
    "url": "https://board.xcpcio.com/icpc/2020/jinan",
-   "fetched": "2026-11-23T04:04:48+00:00",
-   "sha256_source": "65a0874f97e7e30dbad253f748c674f6ef4fe38c559fe841c66a0ded8f1ed423"
+   "fetched": "2026-12-12T17:27:54+00:00",
+   "sha256_source": "89da8d213a0095f03aa1f7474321b80e9132be1c39317b1dd3da83aa6d74aa3e"
   },
   {
    "contest": "jinan-2020",
@@ -5844,6 +5885,16 @@
    "url": "https://icpc.global/regionals/finder/Jinan-2021/standings",
    "fetched": "2026-04-26",
    "sha256_source": "9794d54b566196dbd006ec1366f773a10fbb0a703bf4a0981c5302365b713d14"
+  },
+  {
+   "contest": "jinan-2021",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/jinan/jinan-2021/scoreboard/20261212-live-6586921a/page.html",
+   "url": "https://board.xcpcio.com/icpc/46th/jinan",
+   "fetched": "2026-12-12T17:28:25+00:00",
+   "sha256_source": "77c82930cd3cdd744aa17653d2a0780749801d6485812540aa1a77c2ea71a9c8"
   },
   {
    "contest": "jinan-2021",
@@ -6691,10 +6742,10 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/kunming/kunming-2020/scoreboard/20261122-live-06f67ce3/page.html",
+   "path": "a/kunming/kunming-2020/scoreboard/20261212-live-06f67ce3/page.html",
    "url": "https://board.xcpcio.com/icpc/2020/kunming",
-   "fetched": "2026-11-23T04:04:48+00:00",
-   "sha256_source": "bcdddf895751035a766020519298ee362c4e60e3a1a0aab505d4d199ab4e7818"
+   "fetched": "2026-12-12T17:28:25+00:00",
+   "sha256_source": "a9ef3fa7ae1cd3d16aca4fa583117b9a71d2449c22282cdb253219e103740d13"
   },
   {
    "contest": "kunming-2020",
@@ -6705,6 +6756,16 @@
    "url": "https://icpc.global/regionals/finder/Kunming-2021/standings",
    "fetched": "2026-04-26",
    "sha256_source": "2298052b56d2fae37b8bd10f8220dfa1030ee18c6dd8e906227699317cd7744f"
+  },
+  {
+   "contest": "kunming-2021",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kunming/kunming-2021/scoreboard/20261212-live-c355db3c/page.html",
+   "url": "https://board.xcpcio.com/icpc/46th/kunming",
+   "fetched": "2026-12-12T17:28:25+00:00",
+   "sha256_source": "f9d007a01fae37953db71d1ce67ec106160d73b9241ceda753a06e0fd90cfeba"
   },
   {
    "contest": "kunming-2021",
@@ -7261,10 +7322,10 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/macau/macau-2021/scoreboard/20261122-live-420e1cc8/page.html",
+   "path": "a/macau/macau-2021/scoreboard/20261212-live-420e1cc8/page.html",
    "url": "https://board.xcpcio.com/icpc/46th/macau",
-   "fetched": "2026-11-23T04:04:48+00:00",
-   "sha256_source": "31aeaaa6b5fdedd411d55513e3ad0b01058776eb8bc215e56a3c1b147692b728"
+   "fetched": "2026-12-12T17:28:57+00:00",
+   "sha256_source": "f98238632b56996e352ae32ff21d742dd7aadfb123d2113934fec38bb5381404"
   },
   {
    "contest": "macau-2021",
@@ -8231,10 +8292,10 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/nanchang/nanchang-2019/scoreboard/20261122-live-be66a4eb/page.html",
+   "path": "a/nanchang/nanchang-2019/scoreboard/20261212-live-be66a4eb/page.html",
    "url": "https://board.xcpcio.com/icpc/2019/nanchang",
-   "fetched": "2026-11-23T04:04:48+00:00",
-   "sha256_source": "d318aafa230f24b41061f1128905410ef814bcd470faf0f44e3c14f447a6ce60"
+   "fetched": "2026-12-12T17:29:35+00:00",
+   "sha256_source": "227c1cd5c510bb65bfee74951bfde54cfc519ac883263be6347202f0f3a859eb"
   },
   {
    "contest": "nanchang-2019",
@@ -8278,6 +8339,16 @@
   },
   {
    "contest": "nanjing-2020",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nanjing/nanjing-2020/scoreboard/20261212-live-4e8e5f51/page.html",
+   "url": "https://board.xcpcio.com/icpc/2020/nanjing",
+   "fetched": "2026-12-12T17:29:35+00:00",
+   "sha256_source": "a62fb2917d2fa70e6cfd457020288fa983164b7c18e0a9ec7909812c818eabfb"
+  },
+  {
+   "contest": "nanjing-2020",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -8311,10 +8382,10 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/nanjing/nanjing-2021/scoreboard/20261122-live-fbd88da7/page.html",
+   "path": "a/nanjing/nanjing-2021/scoreboard/20261212-live-fbd88da7/page.html",
    "url": "https://board.xcpcio.com/icpc/46th/nanjing",
-   "fetched": "2026-11-23T04:04:48+00:00",
-   "sha256_source": "53ea9fea1ca10ca4e9410147c6de1f10a51281fcb9a98260085dd9d84caeba30"
+   "fetched": "2026-12-12T17:29:35+00:00",
+   "sha256_source": "7ed8e15cc0d8e166bc94e391da03f85a47545e5564413443eabbff459584a1a9"
   },
   {
    "contest": "nanjing-2021",
@@ -8351,10 +8422,10 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/nanjing/nanjing-2022/scoreboard/20261122-live-b9468817/page.html",
+   "path": "a/nanjing/nanjing-2022/scoreboard/20261212-live-b9468817/page.html",
    "url": "https://board.xcpcio.com/icpc/47th/nanjing",
-   "fetched": "2026-11-23T04:04:48+00:00",
-   "sha256_source": "7a74ed8618c67f293f3fdf29214ad97ebb64fb5162b19e58d0a240e9232d9f19"
+   "fetched": "2026-12-12T17:29:35+00:00",
+   "sha256_source": "ad63bb5c2fdc97233cb5a1b54c37fb2976a5e5ef08a30c55888927499897910d"
   },
   {
    "contest": "nanjing-2022",
@@ -11903,10 +11974,10 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/shanghai/shanghai-2021/scoreboard/20261122-live-d7ccadd4/page.html",
+   "path": "a/shanghai/shanghai-2021/scoreboard/20261212-live-d7ccadd4/page.html",
    "url": "https://board.xcpcio.com/icpc/46th/shanghai",
-   "fetched": "2026-11-23T04:04:50+00:00",
-   "sha256_source": "73c2d96f24e08b1cf921afde24d5d3a040f631eca48ae111b225136d8938ad8e"
+   "fetched": "2026-12-12T17:30:06+00:00",
+   "sha256_source": "74df660a1f0e727236b744a87b579726febe5f506283a134d132fb7fef7f7524"
   },
   {
    "contest": "shanghai-2021",
@@ -11983,10 +12054,10 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/shenyang/shenyang-2021/scoreboard/20261122-live-cd3d8072/page.html",
+   "path": "a/shenyang/shenyang-2021/scoreboard/20261212-live-cd3d8072/page.html",
    "url": "https://board.xcpcio.com/icpc/46th/shenyang",
-   "fetched": "2026-11-23T04:04:50+00:00",
-   "sha256_source": "b70ab4116ccd3fef18fbdadf1a41da514007e3ae44e8ed56c80982850241c238"
+   "fetched": "2026-12-12T17:30:06+00:00",
+   "sha256_source": "b514820d61eab8515f50522a24a411e164945f50af00864b791d13e811a973fd"
   },
   {
    "contest": "shenyang-2021",
@@ -12023,10 +12094,10 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/shenyang/shenyang-2022/scoreboard/20261122-live-8c363991/page.html",
+   "path": "a/shenyang/shenyang-2022/scoreboard/20261212-live-8c363991/page.html",
    "url": "https://board.xcpcio.com/icpc/47th/shenyang",
-   "fetched": "2026-11-23T04:04:50+00:00",
-   "sha256_source": "f2b4ad6f4bdeb0bc5f69d1bfb639c0834c97c9bd44ee2d0f6f06534107f596d8"
+   "fetched": "2026-12-12T17:30:37+00:00",
+   "sha256_source": "d347b517cc52e3a48b6ec113d213de59e68ec53b6567ee2c0e7227be836ab444"
   },
   {
    "contest": "shenyang-2022",
@@ -16734,6 +16805,16 @@
    "sha256_source": "76eecbcbcdb1b0ce8bd362b3206aac499d4cf8a800449ef008b10efb2ef54274"
   },
   {
+   "contest": "wf-2019",
+   "artifact": "winners",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/wf/wf-2019/winners/20261212-live-b7dd35b9/page.html",
+   "url": "https://news.icpc.global/wf2019/",
+   "fetched": "2026-12-12T19:21:15+00:00",
+   "sha256_source": "69a0463121c8cc29e017d5f860225adac9d238b4d642d90a1272bca676b7e661"
+  },
+  {
    "contest": "wf-2020",
    "artifact": "scoreboard",
    "shard": 2,
@@ -16784,6 +16865,16 @@
    "sha256_source": "f5dc79df202bf8808406b333bb14deef9f3fb2a376168641db9d821b3db250b3"
   },
   {
+   "contest": "wf-2020",
+   "artifact": "winners",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/wf/wf-2020/winners/20261212-live-e7c2cd62/page.html",
+   "url": "https://news.icpc.global/wf2020/",
+   "fetched": "2026-12-12T19:21:15+00:00",
+   "sha256_source": "0113ba9694aa4bd51bbc05ba7be8c7a2e47b12bc3ee8d90ea42a543eaff10284"
+  },
+  {
    "contest": "wf-2021",
    "artifact": "scoreboard",
    "shard": 2,
@@ -16822,6 +16913,16 @@
    "url": "https://icpc.global/regionals/finder/World-Finals-2021/standings",
    "fetched": "2026-04-26",
    "sha256_source": "b851018b8d47c3a366e660bcc7bd68072fbe325eb44aa4ad704bd25d589e0b2e"
+  },
+  {
+   "contest": "wf-2021",
+   "artifact": "winners",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/wf/wf-2021/winners/20261212-live-f7740b4f/page.html",
+   "url": "https://news.icpc.global/wf2021/",
+   "fetched": "2026-12-12T19:21:15+00:00",
+   "sha256_source": "0a0da14052156e040fb789ccf429a2e13d5b9b7f822c89fc682dbdcfa05fba18"
   },
   {
    "contest": "wf-2022",
@@ -16928,10 +17029,10 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/xian/xian-2022/scoreboard/20261122-live-73849cae/page.html",
+   "path": "a/xian/xian-2022/scoreboard/20261212-live-73849cae/page.html",
    "url": "https://board.xcpcio.com/icpc/47th/xian",
-   "fetched": "2026-11-23T04:04:50+00:00",
-   "sha256_source": "558443ac69a53881e7c302cf072c6ba68843c3b492dd3901bea74e86d172d1fb"
+   "fetched": "2026-12-12T17:31:08+00:00",
+   "sha256_source": "041191165eb6b74c165d18623290c4345978629f16a9af4e6e80d0a6167e89ec"
   },
   {
    "contest": "xian-2022",
