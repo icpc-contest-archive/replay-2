@@ -1994,16 +1994,6 @@
    "artifact": "report",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/brazil-first-phase/brazil-first-phase-2022/report/20221008-wayback-92b40f0b/page.html",
-   "url": "https://www.youtube.com/watch?v=tXyFdZgKi7o",
-   "fetched": "2026-11-29T14:56:29+00:00",
-   "sha256_source": "46606b32135cc52388df93980579ad126ce548d295a9a15ff7738a6eeb297e8f"
-  },
-  {
-   "contest": "brazil-first-phase-2022",
-   "artifact": "report",
-   "shard": 2,
-   "repo": "replay-2",
    "path": "a/brazil-first-phase/brazil-first-phase-2022/report/20261129-live-256f42be/page.html",
    "url": "https://www.youtube.com/watch?v=tXyFdZgKi7o",
    "fetched": "2026-11-29T14:56:14+00:00",
