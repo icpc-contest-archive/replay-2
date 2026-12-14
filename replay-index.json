@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:43:22+00:00",
+ "generated": "2026-12-14T17:41:22+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -5163,6 +5163,76 @@
    "url": "https://icpc.global/regionals/finder/GP-Centroamerica-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "dc942d097190f1d426efd553d152c45d1fa1e99a443d019d3e4f12e666c41bc0"
+  },
+  {
+   "contest": "gran-premio-mexico-repechaje-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/gran-premio-mexico-repechaje/gran-premio-mexico-repechaje-2020/problemset/20261214-live-d85ef24d/page.html",
+   "url": "https://codeforces.com/gym/102966",
+   "fetched": "2026-12-14T17:29:52+00:00",
+   "sha256_source": "ae3de1ec055ba017f7cb6f85b087b9e8f8f40127964a43833e2f906dc17e3783"
+  },
+  {
+   "contest": "gran-premio-mexico-repechaje-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/gran-premio-mexico-repechaje/gran-premio-mexico-repechaje-2022/problemset/20261214-live-81e23c96/page.html",
+   "url": "https://codeforces.com/gym/104120",
+   "fetched": "2026-12-14T17:29:52+00:00",
+   "sha256_source": "aab0a1feddcb943e168fff23d5ffc2b707d2a465969dbd879a7750fbefa38a8f"
+  },
+  {
+   "contest": "gran-premio-mexico-round-1-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2021/problemset/20261214-live-53a4af97/page.html",
+   "url": "https://codeforces.com/gym/103274",
+   "fetched": "2026-12-14T17:29:52+00:00",
+   "sha256_source": "75defe5c5054cb4922756a49f08bcdcb0b7667291f703d7abc553b3e4c624382"
+  },
+  {
+   "contest": "gran-premio-mexico-round-1-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2022/problemset/20261214-live-7fe7ae59/page.html",
+   "url": "https://codeforces.com/gym/103708",
+   "fetched": "2026-12-14T17:29:52+00:00",
+   "sha256_source": "8887a798f948ef58bba3c7651d1d3d91946303161570e62cae1e5a2bb0603352"
+  },
+  {
+   "contest": "gran-premio-mexico-round-2-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/gran-premio-mexico-round-2/gran-premio-mexico-round-2-2021/problemset/20261214-live-33a7ad00/page.html",
+   "url": "https://codeforces.com/gym/103306",
+   "fetched": "2026-12-14T17:29:52+00:00",
+   "sha256_source": "1377660df68e8ed4e331c92d34e5e2551bf901822490cce7ad79b3e73de340ec"
+  },
+  {
+   "contest": "gran-premio-mexico-round-2-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/gran-premio-mexico-round-2/gran-premio-mexico-round-2-2022/problemset/20261214-live-6d0a48c3/page.html",
+   "url": "https://codeforces.com/gym/103940",
+   "fetched": "2026-12-14T17:29:52+00:00",
+   "sha256_source": "af8de1b96e66295195c654206165debda51cdd710fa939e418de378cf18616bd"
+  },
+  {
+   "contest": "gran-premio-mexico-round-3-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/gran-premio-mexico-round-3/gran-premio-mexico-round-3-2020/problemset/20261214-live-1a7f7936/page.html",
+   "url": "https://codeforces.com/gym/102890",
+   "fetched": "2026-12-14T17:29:52+00:00",
+   "sha256_source": "4171bc9ac6ef5ec19cf5b73287c830de0459779bf3dbc9c37e5549e087e5114e"
   },
   {
    "contest": "gran-premio-mexico-2019",
