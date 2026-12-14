@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T19:27:18+00:00",
+ "generated": "2026-12-14T20:49:42+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -8189,6 +8189,26 @@
   },
   {
    "contest": "nac-2020",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nac/nac-2020/report/20210724-wayback-6fd4623c/page.html",
+   "url": "https://www.cs.utexas.edu/news/2020/ut-programming-team-competes-icpc-north-america-championship",
+   "fetched": "2026-12-14T20:45:32+00:00",
+   "sha256_source": "245b6277fb652ed43893cb865434d3980aa8d3f792ba2c78b86541a0f451c6d5"
+  },
+  {
+   "contest": "nac-2020",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nac/nac-2020/report/20261214-live-c2aa386d/page.html",
+   "url": "https://www.cs.utexas.edu/news/2020/ut-programming-team-competes-icpc-north-america-championship",
+   "fetched": "2026-12-14T20:45:06+00:00",
+   "sha256_source": "be5c7975c471be1e02da223f2276e4ab3a19c8248a0e81d37e9b3ea294b3ff3b"
+  },
+  {
+   "contest": "nac-2020",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -8226,6 +8246,26 @@
    "url": "https://icpc.global/regionals/finder/North-America-Championship-2021/standings",
    "fetched": "2026-04-26",
    "sha256_source": "5ec9ada029a0b1ad18d2d83a8137cc92fac0cea5038abd3a9043c95a290f3536"
+  },
+  {
+   "contest": "nac-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nac/nac-2022/report/20220531-wayback-ded29b0b/page.html",
+   "url": "https://www.ucf.edu/news/ucf-students-wins-bronze-at-2022-north-america-collegiate-programming-contest-advance-to-world-finals/",
+   "fetched": "2026-12-14T20:45:49+00:00",
+   "sha256_source": "c3cc1bccb2348e40eeeec29f354ee9f2ab425d536e880ddc729372d08ef4da07"
+  },
+  {
+   "contest": "nac-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nac/nac-2022/report/20261214-live-9b98118f/page.html",
+   "url": "https://www.ucf.edu/news/ucf-students-wins-bronze-at-2022-north-america-collegiate-programming-contest-advance-to-world-finals/",
+   "fetched": "2026-12-14T20:45:06+00:00",
+   "sha256_source": "abf2ff0181f140e89483d73260aa2b5b5eb8324820473bf850f124f2aa1c32f9"
   },
   {
    "contest": "nac-2022",
