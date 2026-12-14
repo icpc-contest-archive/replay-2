@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T17:41:22+00:00",
+ "generated": "2026-12-14T19:27:18+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -1418,16 +1418,6 @@
    "url": "https://icpc.global/regionals/finder/BAPC-Preliminaries-2020/standings",
    "fetched": "2026-04-26",
    "sha256_source": "d498129374796f876875caca283aa4c85393b9827d2b2f4e1869cd06a6ad67d1"
-  },
-  {
-   "contest": "bapc-prelims-2020",
-   "artifact": "scoreboard",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/bapc-prelims/bapc-prelims-2020/scoreboard/20211011-wayback-a9eff14c/page.html",
-   "url": "https://2020.bapc.eu/scoreboard-preliminaries",
-   "fetched": "2026-09-01T12:00:29+00:00",
-   "sha256_source": "ebe2d4317dadd3628ae25ca28aab6e2351db7ab24a954a9708bcf316a76e51d3"
   },
   {
    "contest": "bapc-prelims-2020",
@@ -3983,16 +3973,6 @@
    "url": "https://ecna20.kattis.com/contests/ecna20/standings",
    "fetched": "2026-09-01T07:58:25+00:00",
    "sha256_source": "2c45c08c490710aee58dad2cf9c6a737a2177f80572f4e3e7c283fe6d6667a77"
-  },
-  {
-   "contest": "ecna-2020",
-   "artifact": "standings",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/ecna/ecna-2020/standings/20210417-wayback-82d50d9b/scoreboard.html",
-   "url": "http://icpc-ecna.ysu.edu/scoreboard.html",
-   "fetched": "2026-09-01T14:21:14+00:00",
-   "sha256_source": "46f958a2fcc448b9d9140454b9c5e578ebbde6c64cb79e1bc6b77c7c10e8516d"
   },
   {
    "contest": "ecna-2020",
@@ -6652,16 +6632,6 @@
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/korea/korea-2019/standings/20231005-wayback-034af141/page.html",
-   "url": "http://icpckorea.org/2019/regional/scoreboard/",
-   "fetched": "2026-09-01T14:54:10+00:00",
-   "sha256_source": "afac94a20376c0493a207ae3c1fae457d213e8e960fafa4fca4d111ea3673430"
-  },
-  {
-   "contest": "korea-2019",
-   "artifact": "standings",
-   "shard": 2,
-   "repo": "replay-2",
    "path": "a/korea/korea-2019/standings/20261023-live-83ad6430/page.html",
    "url": "http://icpckorea.org/2019/regional/scoreboard/",
    "fetched": "2026-10-23T16:17:38+00:00",
@@ -6676,16 +6646,6 @@
    "url": "https://icpc.global/regionals/finder/Seoul-2020/standings",
    "fetched": "2026-04-26",
    "sha256_source": "219948ffde240e62ac1e58ea1bb2fbdd82e7c30afa6161b1262bc38817c88393"
-  },
-  {
-   "contest": "korea-2020",
-   "artifact": "scoreboard",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/korea/korea-2020/scoreboard/20201114-wayback-29d5a669/page.html",
-   "url": "http://static.icpckorea.net/2020/scoreboard_terpin/",
-   "fetched": "2026-09-01T14:54:24+00:00",
-   "sha256_source": "afac94a20376c0493a207ae3c1fae457d213e8e960fafa4fca4d111ea3673430"
   },
   {
    "contest": "korea-2020",
@@ -6712,16 +6672,6 @@
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
-   "path": "a/korea/korea-2021/scoreboard/20211114-wayback-2d0850b6/page.html",
-   "url": "http://static.icpckorea.net/2021/scoreboard_regional/",
-   "fetched": "2026-09-01T14:54:46+00:00",
-   "sha256_source": "afac94a20376c0493a207ae3c1fae457d213e8e960fafa4fca4d111ea3673430"
-  },
-  {
-   "contest": "korea-2021",
-   "artifact": "scoreboard",
-   "shard": 2,
-   "repo": "replay-2",
    "path": "a/korea/korea-2021/scoreboard/20261116-live-d764b639/page.html",
    "url": "http://static.icpckorea.net/2021/scoreboard_regional/",
    "fetched": "2026-11-16T16:14:08+00:00",
@@ -6736,16 +6686,6 @@
    "url": "https://icpc.global/regionals/finder/Seoul-2022/standings",
    "fetched": "2026-04-26",
    "sha256_source": "fbfea061ebf484f0675b3d02bb62cec81f44924f667f5b0dca530b00e1d2d067"
-  },
-  {
-   "contest": "korea-2022",
-   "artifact": "scoreboard",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/korea/korea-2022/scoreboard/20221129-wayback-2a7b71ed/page.html",
-   "url": "http://static.icpckorea.net/20221119/scoreboard/",
-   "fetched": "2026-09-01T14:55:25+00:00",
-   "sha256_source": "afac94a20376c0493a207ae3c1fae457d213e8e960fafa4fca4d111ea3673430"
   },
   {
    "contest": "korea-2022",
@@ -14676,26 +14616,6 @@
    "url": "https://icpc.global/regionals/finder/Turkey-2020/standings",
    "fetched": "2026-04-26",
    "sha256_source": "045f26a47709e8e3ba70aa07f56222a74704e827cfcabe83229ef85f93fda81e"
-  },
-  {
-   "contest": "turkey-2020",
-   "artifact": "scoreboard",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/turkey/turkey-2020/scoreboard/20201212-wayback-dcd9ae09/page.html",
-   "url": "https://algotester.com/en/Contest/ViewScoreboard/60345",
-   "fetched": "2026-09-07T16:46:05+00:00",
-   "sha256_source": "c712c1a4240737e7b46cd0c6a197351c044a09c8d51e0d52d824ea549ea12c4e"
-  },
-  {
-   "contest": "turkey-2020",
-   "artifact": "scoreboard",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/turkey/turkey-2020/scoreboard/20201226-wayback-61e46e33/page.html",
-   "url": "https://algotester.com/en/Contest/ViewScoreboard/60350",
-   "fetched": "2026-09-07T16:46:08+00:00",
-   "sha256_source": "69b858b5632541298bd8611090778b0ab6db45b494bfd8aab02a66eb9df4447d"
   },
   {
    "contest": "turkey-2020",
