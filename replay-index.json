@@ -1,11 +1,12 @@
 {
- "generated": "2026-12-15T01:27:25+00:00",
+ "generated": "2026-12-16T21:45:44+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
   "10": "replay-10",
   "2": "replay-2",
   "3": "replay-3",
+  "11": "replay-11",
   "4": "replay-4"
  },
  "pages": [
@@ -580,6 +581,26 @@
    "sha256_source": "ca9de3c7721423b208b1bdad4848f33923170bcc887568ef924517b0a9bd52bb"
   },
   {
+   "contest": "armenia-2019",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/armenia/armenia-2019/web/20191202-wayback-ae6ec7a0/2019.html",
+   "url": "https://neerc.ifmo.ru/archive/2019.html",
+   "fetched": "2026-12-14T19:55:28+00:00",
+   "sha256_source": "ad3bfc9e7690fb63527b07d87333298b94c863b0706851203493c1613bc0b5ae"
+  },
+  {
+   "contest": "armenia-2019",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/armenia/armenia-2019/web/20261214-live-09c139d3/2019.html",
+   "url": "https://neerc.ifmo.ru/archive/2019.html",
+   "fetched": "2026-12-14T19:55:08+00:00",
+   "sha256_source": "e269aee641e21224f22c1f699acefd5d8e8f261fb296001d8bf499415c1aea22"
+  },
+  {
    "contest": "armenia-2020",
    "artifact": "scoreboard",
    "shard": 2,
@@ -648,6 +669,26 @@
    "url": "https://icpc.global/regionals/finder/Armenia-Regional-2021/standings",
    "fetched": "2026-04-26",
    "sha256_source": "7e02776b82ac904a86de3cbc8f0bcb6b70c98da48abc8acbe054a3338607dc1e"
+  },
+  {
+   "contest": "armenia-2020",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/armenia/armenia-2020/web/20210307-wayback-64853bdb/2020.html",
+   "url": "https://neerc.ifmo.ru/archive/2020.html",
+   "fetched": "2026-12-14T19:55:29+00:00",
+   "sha256_source": "5fe25940c2d1922dd7ad1c8120d0e89937b16d5cdd9a7a4346a5a8f5936114ff"
+  },
+  {
+   "contest": "armenia-2020",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/armenia/armenia-2020/web/20261214-live-51e0d06e/2020.html",
+   "url": "https://neerc.ifmo.ru/archive/2020.html",
+   "fetched": "2026-12-14T19:55:14+00:00",
+   "sha256_source": "369e976d7338a28d4bd58a7c6bb8bdf9029b1467640444bb115e857b339a45de"
   },
   {
    "contest": "armenia-2021",
@@ -1822,6 +1863,16 @@
   },
   {
    "contest": "brazil-first-phase-vitoria-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase-vitoria/brazil-first-phase-vitoria-2022/problemset/20261209-live-5d8e7f6f/info_extramaratona.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2022/primfase22/vitoria2022-report/info_extramaratona.pdf",
+   "fetched": "2026-12-09T04:53:33+00:00",
+   "sha256_source": "1149f9a64f56932caf54df6c2e450c9ddd227a662fed05491cb62266ef78f074"
+  },
+  {
+   "contest": "brazil-first-phase-vitoria-2022",
    "artifact": "report",
    "shard": 2,
    "repo": "replay-2",
@@ -1850,6 +1901,69 @@
    "url": "https://maratona.sbc.org.br/hist/2022/primfase22/vitoria2022-report/Score.html",
    "fetched": "2026-10-23T15:56:54+00:00",
    "sha256_source": "608d098fb8cd8b070b8d29bf1fd55fc9265020ea46547cb18a7ed98ba09a7155"
+  },
+  {
+   "contest": "brazil-first-phase-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2019/problemset/20240629-wayback-028d301c/info_maratona_en.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2019/primfase19/provas/competicao/info_maratona_en.pdf",
+   "fetched": "2026-12-09T04:57:30+00:00",
+   "sha256_source": "c1e73191650b488108b3e4d26793793d94ee25ac4b60d7e8e420253b7e28b1c6"
+  },
+  {
+   "contest": "brazil-first-phase-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2019/problemset/20240629-wayback-0911dad8/info_aquecimento.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2019/primfase19/provas/warmup/info_aquecimento.pdf",
+   "fetched": "2026-12-09T04:57:36+00:00",
+   "sha256_source": "d8f486a8e2fae0ddf62409f2de6bed42a245ea1ff0d0fed4e228539eeede8d6d"
+  },
+  {
+   "contest": "brazil-first-phase-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2019/problemset/20240701-wayback-d393dad0/info_maratona.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2019/primfase19/provas/competicao/info_maratona.pdf",
+   "fetched": "2026-12-09T04:57:27+00:00",
+   "sha256_source": "1402d4ec5b06e753df158674af08557eebf5b5d611f898f9387a9ad829efac74"
+  },
+  {
+   "contest": "brazil-first-phase-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2019/problemset/20261209-live-1c1d9852/info_maratona.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2019/primfase19/provas/competicao/info_maratona.pdf",
+   "fetched": "2026-12-09T04:57:22+00:00",
+   "sha256_source": "1402d4ec5b06e753df158674af08557eebf5b5d611f898f9387a9ad829efac74",
+   "at": "a/brazil-first-phase/brazil-first-phase-2019/problemset/20240701-wayback-d393dad0/info_maratona.pdf"
+  },
+  {
+   "contest": "brazil-first-phase-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2019/problemset/20261209-live-63506d9e/info_aquecimento.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2019/primfase19/provas/warmup/info_aquecimento.pdf",
+   "fetched": "2026-12-09T04:57:25+00:00",
+   "sha256_source": "d8f486a8e2fae0ddf62409f2de6bed42a245ea1ff0d0fed4e228539eeede8d6d",
+   "at": "a/brazil-first-phase/brazil-first-phase-2019/problemset/20240629-wayback-0911dad8/info_aquecimento.pdf"
+  },
+  {
+   "contest": "brazil-first-phase-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2019/problemset/20261209-live-f5b74bc1/info_maratona_en.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2019/primfase19/provas/competicao/info_maratona_en.pdf",
+   "fetched": "2026-12-09T04:57:22+00:00",
+   "sha256_source": "c1e73191650b488108b3e4d26793793d94ee25ac4b60d7e8e420253b7e28b1c6",
+   "at": "a/brazil-first-phase/brazil-first-phase-2019/problemset/20240629-wayback-028d301c/info_maratona_en.pdf"
   },
   {
    "contest": "brazil-first-phase-2019",
@@ -1903,6 +2017,37 @@
   },
   {
    "contest": "brazil-first-phase-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2020/problemset/20250306-wayback-cffef58e/info_aquecimento20.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2020/primfase20/info_aquecimento20.pdf",
+   "fetched": "2026-12-08T17:36:53+00:00",
+   "sha256_source": "2297e5c9bce4cf776d949093b13e6df942e92e613ea32f3857a68b1f2d60dca0"
+  },
+  {
+   "contest": "brazil-first-phase-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2020/problemset/20261209-live-790ee1a2/info_aquecimento20.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2020/primfase20/info_aquecimento20.pdf",
+   "fetched": "2026-12-08T17:36:47+00:00",
+   "sha256_source": "2297e5c9bce4cf776d949093b13e6df942e92e613ea32f3857a68b1f2d60dca0",
+   "at": "a/brazil-first-phase/brazil-first-phase-2020/problemset/20250306-wayback-cffef58e/info_aquecimento20.pdf"
+  },
+  {
+   "contest": "brazil-first-phase-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2020/problemset/20261209-live-849cb86c/info_maratona20.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2020/primfase20/info_maratona20.pdf",
+   "fetched": "2026-12-08T17:36:48+00:00",
+   "sha256_source": "adf573d349f7a7e1f46124ba91858d0dd039f1b04518383ed3ffe1645c57c779"
+  },
+  {
+   "contest": "brazil-first-phase-2020",
    "artifact": "rankings",
    "shard": 2,
    "repo": "replay-2",
@@ -1953,6 +2098,80 @@
   },
   {
    "contest": "brazil-first-phase-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2021/problemset/20211206-wayback-01c0cfcb/info_maratona.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2021/info_maratona.pdf",
+   "fetched": "2026-12-09T17:21:44+00:00",
+   "sha256_source": "d28625b1550c6a312a38f8bf18c03170dd2e41372a1fc55efe542cf1a8b035db"
+  },
+  {
+   "contest": "brazil-first-phase-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2021/problemset/20211206-wayback-35878bb4/info_maratona_es.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2021/info_maratona_es.pdf",
+   "fetched": "2026-12-09T17:21:38+00:00",
+   "sha256_source": "76482a53f9d05eee2076aec246f284cc3b7349b8e523d76b126ecd97e22c4edf"
+  },
+  {
+   "contest": "brazil-first-phase-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2021/problemset/20211206-wayback-75913a58/info_maratona_en.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2021/info_maratona_en.pdf",
+   "fetched": "2026-12-09T17:21:35+00:00",
+   "sha256_source": "c32403639e8ca9f720c649d75e87536d54e7c4eae51a8ec659cf8eea60f4866c"
+  },
+  {
+   "contest": "brazil-first-phase-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2021/problemset/20261209-live-e2f86cae/info_maratona.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2021/primeira-fase/info_maratona.pdf",
+   "fetched": "2026-12-08T17:36:50+00:00",
+   "sha256_source": "d28625b1550c6a312a38f8bf18c03170dd2e41372a1fc55efe542cf1a8b035db",
+   "at": "a/brazil-first-phase/brazil-first-phase-2021/problemset/20211206-wayback-01c0cfcb/info_maratona.pdf"
+  },
+  {
+   "contest": "brazil-first-phase-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2021/problemset/20261210-live-2668a2af/info_maratona_es.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2021/info_maratona_es.pdf",
+   "fetched": "2026-12-09T17:21:13+00:00",
+   "sha256_source": "76482a53f9d05eee2076aec246f284cc3b7349b8e523d76b126ecd97e22c4edf",
+   "at": "a/brazil-first-phase/brazil-first-phase-2021/problemset/20211206-wayback-35878bb4/info_maratona_es.pdf"
+  },
+  {
+   "contest": "brazil-first-phase-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2021/problemset/20261210-live-9547502d/info_maratona.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2021/info_maratona.pdf",
+   "fetched": "2026-12-09T17:21:13+00:00",
+   "sha256_source": "d28625b1550c6a312a38f8bf18c03170dd2e41372a1fc55efe542cf1a8b035db",
+   "at": "a/brazil-first-phase/brazil-first-phase-2021/problemset/20211206-wayback-01c0cfcb/info_maratona.pdf"
+  },
+  {
+   "contest": "brazil-first-phase-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2021/problemset/20261210-live-9de66415/info_maratona_en.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2021/info_maratona_en.pdf",
+   "fetched": "2026-12-09T17:21:11+00:00",
+   "sha256_source": "c32403639e8ca9f720c649d75e87536d54e7c4eae51a8ec659cf8eea60f4866c",
+   "at": "a/brazil-first-phase/brazil-first-phase-2021/problemset/20211206-wayback-75913a58/info_maratona_en.pdf"
+  },
+  {
+   "contest": "brazil-first-phase-2021",
    "artifact": "rankings",
    "shard": 2,
    "repo": "replay-2",
@@ -1993,6 +2212,165 @@
   },
   {
    "contest": "brazil-first-phase-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20231208-wayback-05beaf8d/info_aquecimento_en.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2022/info_aquecimento_en.pdf",
+   "fetched": "2026-12-09T17:21:52+00:00",
+   "sha256_source": "2d28d60631333864809e23721b70621031ce9a7255fe39931fda764384a561a5"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20231208-wayback-16dce26c/info_aquecimento_es.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2022/info_aquecimento_es.pdf",
+   "fetched": "2026-12-09T17:21:58+00:00",
+   "sha256_source": "de914c74c5901d37d827ae122732b1bd52bbb741fadc9cb7da96d744fef98095"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20231208-wayback-a2c17793/info_maratona.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2022/info_maratona.pdf",
+   "fetched": "2026-12-09T17:22:16+00:00",
+   "sha256_source": "5a94d78267f00321ea9de2ae28b13e8d62b2983fc635eb632c3849f97cf0d16f"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20231208-wayback-c2217ba7/info_maratona_es.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2022/info_maratona_es.pdf",
+   "fetched": "2026-12-09T17:22:16+00:00",
+   "sha256_source": "74a40adcf55415c941f15acec58aeaf6857eecc219b09394ec97dcf1b5659a0a"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20231208-wayback-ea80c038/info_maratona_en.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2022/info_maratona_en.pdf",
+   "fetched": "2026-12-09T17:22:11+00:00",
+   "sha256_source": "251abf5e90368e1211b448164fe6c62b4278cba0bb64ec463db78eaa5df3428e"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20231208-wayback-f698e12b/info_aquecimento.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2022/info_aquecimento.pdf",
+   "fetched": "2026-12-09T17:21:55+00:00",
+   "sha256_source": "036409d3a52e36ad8114aa37ad4166e83b49d1401fcf3e52fc2349f2183c2cc3"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20261209-live-0252c0e0/info_maratona.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2022/primfase22/reports/problems/info_maratona.pdf",
+   "fetched": "2026-12-08T17:36:53+00:00",
+   "sha256_source": "5a94d78267f00321ea9de2ae28b13e8d62b2983fc635eb632c3849f97cf0d16f",
+   "at": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20231208-wayback-a2c17793/info_maratona.pdf"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20261209-live-45fccec5/info_maratona_en.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2022/primfase22/reports/problems/info_maratona_en.pdf",
+   "fetched": "2026-12-08T17:36:56+00:00",
+   "sha256_source": "251abf5e90368e1211b448164fe6c62b4278cba0bb64ec463db78eaa5df3428e",
+   "at": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20231208-wayback-ea80c038/info_maratona_en.pdf"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20261209-live-ecc73a86/info_maratona_es.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2022/primfase22/reports/problems/info_maratona_es.pdf",
+   "fetched": "2026-12-08T17:36:54+00:00",
+   "sha256_source": "74a40adcf55415c941f15acec58aeaf6857eecc219b09394ec97dcf1b5659a0a",
+   "at": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20231208-wayback-c2217ba7/info_maratona_es.pdf"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20261210-live-0745d951/info_maratona_es.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2022/info_maratona_es.pdf",
+   "fetched": "2026-12-09T17:22:07+00:00",
+   "sha256_source": "74a40adcf55415c941f15acec58aeaf6857eecc219b09394ec97dcf1b5659a0a",
+   "at": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20231208-wayback-c2217ba7/info_maratona_es.pdf"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20261210-live-3a54ad46/info_maratona.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2022/info_maratona.pdf",
+   "fetched": "2026-12-09T17:22:03+00:00",
+   "sha256_source": "5a94d78267f00321ea9de2ae28b13e8d62b2983fc635eb632c3849f97cf0d16f",
+   "at": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20231208-wayback-a2c17793/info_maratona.pdf"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20261210-live-43a3af1b/info_aquecimento.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2022/info_aquecimento.pdf",
+   "fetched": "2026-12-09T17:21:46+00:00",
+   "sha256_source": "036409d3a52e36ad8114aa37ad4166e83b49d1401fcf3e52fc2349f2183c2cc3",
+   "at": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20231208-wayback-f698e12b/info_aquecimento.pdf"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20261210-live-80f399bc/info_aquecimento_es.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2022/info_aquecimento_es.pdf",
+   "fetched": "2026-12-09T17:21:50+00:00",
+   "sha256_source": "de914c74c5901d37d827ae122732b1bd52bbb741fadc9cb7da96d744fef98095",
+   "at": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20231208-wayback-16dce26c/info_aquecimento_es.pdf"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20261210-live-83b2286b/info_aquecimento_en.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2022/info_aquecimento_en.pdf",
+   "fetched": "2026-12-09T17:21:43+00:00",
+   "sha256_source": "2d28d60631333864809e23721b70621031ce9a7255fe39931fda764384a561a5",
+   "at": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20231208-wayback-05beaf8d/info_aquecimento_en.pdf"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20261210-live-f34d0b58/info_maratona_en.pdf",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2022/info_maratona_en.pdf",
+   "fetched": "2026-12-09T17:22:01+00:00",
+   "sha256_source": "251abf5e90368e1211b448164fe6c62b4278cba0bb64ec463db78eaa5df3428e",
+   "at": "a/brazil-first-phase/brazil-first-phase-2022/problemset/20231208-wayback-ea80c038/info_maratona_en.pdf"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
    "artifact": "rankings",
    "shard": 2,
    "repo": "replay-2",
@@ -2000,6 +2378,16 @@
    "url": "https://maratona.sbc.org.br/hist/2022/primfase22/",
    "fetched": "2026-10-23T15:56:58+00:00",
    "sha256_source": "00d44f1a0d00e1aa032f689c99a6dfb6bfe5b55b1c69ba911971a7a90f5c0366"
+  },
+  {
+   "contest": "brazil-first-phase-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil-first-phase/brazil-first-phase-2022/report/20221008-wayback-ff741a38/page.html",
+   "url": "https://www.youtube.com/watch?v=tXyFdZgKi7o",
+   "fetched": "2026-12-12T15:59:04+00:00",
+   "sha256_source": "9ed20163b611f0877e552b3dc9f9d717b3dbfd99126fcf2dde61d65b5eaa2154"
   },
   {
    "contest": "brazil-first-phase-2022",
@@ -2060,6 +2448,69 @@
    "url": "http://maratona.ime.usp.br/result19.html",
    "fetched": "2026-04-15T07:37:57Z",
    "sha256_source": "ba628f4dae3adce078c7fa66da170fc1e34d49a5414d39696e99d41379533c59"
+  },
+  {
+   "contest": "brazil-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2019/problemset/20200719-wayback-2d596171/info_sheet.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2019/resultados19/warmup/pdf-warmup/info_sheet.pdf",
+   "fetched": "2026-12-08T17:36:44+00:00",
+   "sha256_source": "5a8028bc74bd1673520ea29cb269f01386572d9ab8f8b0d484de456218121a94"
+  },
+  {
+   "contest": "brazil-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2019/problemset/20200719-wayback-acb91218/warmup_times.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2019/resultados19/warmup/pdf-warmup/warmup_times.pdf",
+   "fetched": "2026-12-08T17:36:39+00:00",
+   "sha256_source": "ac2be400818852f2cab5f393bbda87f2a83fa726babf577b9c04bba81e131ef9"
+  },
+  {
+   "contest": "brazil-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2019/problemset/20261209-live-545187b1/info_sheet.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2019/resultados19/prova/prova/info_sheet.pdf",
+   "fetched": "2026-12-08T17:36:29+00:00",
+   "sha256_source": "5a8028bc74bd1673520ea29cb269f01386572d9ab8f8b0d484de456218121a94",
+   "at": "a/brazil/brazil-2019/problemset/20200719-wayback-2d596171/info_sheet.pdf"
+  },
+  {
+   "contest": "brazil-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2019/problemset/20261209-live-5b96036a/info_sheet.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2019/resultados19/warmup/pdf-warmup/info_sheet.pdf",
+   "fetched": "2026-12-08T17:36:32+00:00",
+   "sha256_source": "5a8028bc74bd1673520ea29cb269f01386572d9ab8f8b0d484de456218121a94",
+   "at": "a/brazil/brazil-2019/problemset/20200719-wayback-2d596171/info_sheet.pdf"
+  },
+  {
+   "contest": "brazil-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2019/problemset/20261209-live-72a8db5b/warmup_times.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2019/resultados19/warmup/pdf-warmup/warmup_times.pdf",
+   "fetched": "2026-12-08T17:36:31+00:00",
+   "sha256_source": "ac2be400818852f2cab5f393bbda87f2a83fa726babf577b9c04bba81e131ef9",
+   "at": "a/brazil/brazil-2019/problemset/20200719-wayback-acb91218/warmup_times.pdf"
+  },
+  {
+   "contest": "brazil-2019",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2019/problemset/20261209-live-f0806caa/contest_times.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2019/resultados19/prova/prova/contest_times.pdf",
+   "fetched": "2026-12-08T17:36:28+00:00",
+   "sha256_source": "8b7271a479f6df9544f148c11392ed98b66e91eab4b0d8cc0518aeaf215d6ad2"
   },
   {
    "contest": "brazil-2019",
@@ -2165,6 +2616,101 @@
   },
   {
    "contest": "brazil-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2020/problemset/20210726-wayback-362f2dc9/contest_times.pdf",
+   "url": "https://scorelatam.naquadah.com.br/latam-2020/pdfs/contest_times.pdf",
+   "fetched": "2026-12-09T17:24:14+00:00",
+   "sha256_source": "1aec28655ab2d87cc0088ae097566228993b28706efe99e0bcc48bb220ce5733"
+  },
+  {
+   "contest": "brazil-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2020/problemset/20210726-wayback-8d8b1b29/info_sheet.pdf",
+   "url": "https://scorelatam.naquadah.com.br/latam-2020/pdfs/info_sheet.pdf",
+   "fetched": "2026-12-09T17:24:11+00:00",
+   "sha256_source": "01aad887883c3a3858d9704369a442221ac6750f57a1404e8e309fc2fce28039"
+  },
+  {
+   "contest": "brazil-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2020/problemset/20220316-wayback-92508b77/contest_times.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2020/final20/resultados/contest/pdfs/contest_times.pdf",
+   "fetched": "2026-12-09T04:57:39+00:00",
+   "sha256_source": "1aec28655ab2d87cc0088ae097566228993b28706efe99e0bcc48bb220ce5733",
+   "at": "a/brazil/brazil-2020/problemset/20210726-wayback-362f2dc9/contest_times.pdf"
+  },
+  {
+   "contest": "brazil-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2020/problemset/20261209-live-21d1abb1/info_sheet.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2020/final20/resultados/contest/pdfs/info_sheet.pdf",
+   "fetched": "2026-12-09T04:57:36+00:00",
+   "sha256_source": "01aad887883c3a3858d9704369a442221ac6750f57a1404e8e309fc2fce28039",
+   "at": "a/brazil/brazil-2020/problemset/20210726-wayback-8d8b1b29/info_sheet.pdf"
+  },
+  {
+   "contest": "brazil-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2020/problemset/20261209-live-3adbf835/contest_times.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2020/final20/resultados/contest/pdfs/contest_times.pdf",
+   "fetched": "2026-12-09T04:57:35+00:00",
+   "sha256_source": "1aec28655ab2d87cc0088ae097566228993b28706efe99e0bcc48bb220ce5733",
+   "at": "a/brazil/brazil-2020/problemset/20210726-wayback-362f2dc9/contest_times.pdf"
+  },
+  {
+   "contest": "brazil-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2020/problemset/20261209-live-50c83f11/warmup_times.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2020/final20/resultados/warmup/pdfs/warmup_times.pdf",
+   "fetched": "2026-12-09T04:57:41+00:00",
+   "sha256_source": "45614fb74a9b85c808f54b8e906550f72044388d31cead8aa4e06caa43fae7e1"
+  },
+  {
+   "contest": "brazil-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2020/problemset/20261209-live-9316ecc2/info_sheet.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2020/final20/resultados/warmup/pdfs/info_sheet.pdf",
+   "fetched": "2026-12-09T04:57:40+00:00",
+   "sha256_source": "e2922387b61c8499fcd122168990049a646af0aa6a418a6e1b57ba7f6cc74240"
+  },
+  {
+   "contest": "brazil-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2020/problemset/20261210-live-58015f7f/info_sheet.pdf",
+   "url": "https://scorelatam.naquadah.com.br/latam-2020/pdfs/info_sheet.pdf",
+   "fetched": "2026-12-09T17:24:06+00:00",
+   "sha256_source": "01aad887883c3a3858d9704369a442221ac6750f57a1404e8e309fc2fce28039",
+   "at": "a/brazil/brazil-2020/problemset/20210726-wayback-8d8b1b29/info_sheet.pdf"
+  },
+  {
+   "contest": "brazil-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2020/problemset/20261210-live-d3ac8163/contest_times.pdf",
+   "url": "https://scorelatam.naquadah.com.br/latam-2020/pdfs/contest_times.pdf",
+   "fetched": "2026-12-09T17:24:08+00:00",
+   "sha256_source": "1aec28655ab2d87cc0088ae097566228993b28706efe99e0bcc48bb220ce5733",
+   "at": "a/brazil/brazil-2020/problemset/20210726-wayback-362f2dc9/contest_times.pdf"
+  },
+  {
+   "contest": "brazil-2020",
    "artifact": "report",
    "shard": 2,
    "repo": "replay-2",
@@ -2243,6 +2789,100 @@
    "url": "http://maratona.sbc.org.br/hist/2021/resultados21/reports/brbr/score.html",
    "fetched": "2026-04-15T07:38:09Z",
    "sha256_source": "65a51b5fa90873969c9c4170c40dee60bb29163ce5a91289c425479164eea89c"
+  },
+  {
+   "contest": "brazil-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2021/problemset/20220407-wayback-aa83ac70/info_sheet.pdf",
+   "url": "https://scorelatam.naquadah.com.br/latam-2021/contest/info_sheet.pdf",
+   "fetched": "2026-12-09T17:24:18+00:00",
+   "sha256_source": "69b1fd1f6938f02ef8b6801bb89922f55f5bd9e3b4a914a4d78781709cfd81de"
+  },
+  {
+   "contest": "brazil-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2021/problemset/20220408-wayback-d3585e04/contest_times.pdf",
+   "url": "https://scorelatam.naquadah.com.br/latam-2021/contest/contest_times.pdf",
+   "fetched": "2026-12-09T17:24:30+00:00",
+   "sha256_source": "35890510c2e50ebaaf3119f3a0ec7d7cf24c3863f6597b6f19f068171236d531"
+  },
+  {
+   "contest": "brazil-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2021/problemset/20220701-wayback-947e52a8/problemset_info.pdf",
+   "url": "https://scorelatam.naquadah.com.br/latam-2021/contest/problemset_info.pdf",
+   "fetched": "2026-12-09T17:24:26+00:00",
+   "sha256_source": "2a22bfecef1c2f6a9bc8acff98326019024f58a3e4eadab346331846d0c44d96"
+  },
+  {
+   "contest": "brazil-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2021/problemset/20261209-live-0604a665/April_1_warmup_info_sheet.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2021/resultados21/April_1_warmup_info_sheet.pdf",
+   "fetched": "2026-12-09T04:57:42+00:00",
+   "sha256_source": "251417a4532f343662d6d2a9f0f29b1b7514789ad9dbeb4b4e6c7e6d113c9608"
+  },
+  {
+   "contest": "brazil-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2021/problemset/20261209-live-6dfe725e/warmup_times.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2021/resultados21/warmup_times.pdf",
+   "fetched": "2026-12-09T04:57:49+00:00",
+   "sha256_source": "7ec7e39bd380972e2d190b22bf835d431c4726aee201672c564c69bc1b9e34f5"
+  },
+  {
+   "contest": "brazil-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2021/problemset/20261209-live-9cb477ba/info_sheet.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2021/resultados21/reports/contest/info_sheet.pdf",
+   "fetched": "2026-12-09T04:57:47+00:00",
+   "sha256_source": "69b1fd1f6938f02ef8b6801bb89922f55f5bd9e3b4a914a4d78781709cfd81de",
+   "at": "a/brazil/brazil-2021/problemset/20220407-wayback-aa83ac70/info_sheet.pdf"
+  },
+  {
+   "contest": "brazil-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2021/problemset/20261210-live-3340d14b/problemset_info.pdf",
+   "url": "https://scorelatam.naquadah.com.br/latam-2021/contest/problemset_info.pdf",
+   "fetched": "2026-12-09T17:24:12+00:00",
+   "sha256_source": "2a22bfecef1c2f6a9bc8acff98326019024f58a3e4eadab346331846d0c44d96",
+   "at": "a/brazil/brazil-2021/problemset/20220701-wayback-947e52a8/problemset_info.pdf"
+  },
+  {
+   "contest": "brazil-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2021/problemset/20261210-live-74f23023/info_sheet.pdf",
+   "url": "https://scorelatam.naquadah.com.br/latam-2021/contest/info_sheet.pdf",
+   "fetched": "2026-12-09T17:24:10+00:00",
+   "sha256_source": "69b1fd1f6938f02ef8b6801bb89922f55f5bd9e3b4a914a4d78781709cfd81de",
+   "at": "a/brazil/brazil-2021/problemset/20220407-wayback-aa83ac70/info_sheet.pdf"
+  },
+  {
+   "contest": "brazil-2021",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2021/problemset/20261210-live-9d9d45b6/contest_times.pdf",
+   "url": "https://scorelatam.naquadah.com.br/latam-2021/contest/contest_times.pdf",
+   "fetched": "2026-12-09T17:24:20+00:00",
+   "sha256_source": "35890510c2e50ebaaf3119f3a0ec7d7cf24c3863f6597b6f19f068171236d531",
+   "at": "a/brazil/brazil-2021/problemset/20220408-wayback-d3585e04/contest_times.pdf"
   },
   {
    "contest": "brazil-2021",
@@ -2346,6 +2986,124 @@
   },
   {
    "contest": "brazil-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2022/problemset/20230323-wayback-73728147/info_sheet_contest.pdf",
+   "url": "https://scorelatam.naquadah.com.br/latam-2022/info_sheet_contest.pdf",
+   "fetched": "2026-12-09T17:24:32+00:00",
+   "sha256_source": "373375205b9ace1e9d6479efaa2daba728c7fdf6ba6bd8cdd60e70aad4878d72"
+  },
+  {
+   "contest": "brazil-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2022/problemset/20230323-wayback-7610b5b1/contest_times.pdf",
+   "url": "https://scorelatam.naquadah.com.br/latam-2022/contest_times.pdf",
+   "fetched": "2026-12-09T17:24:41+00:00",
+   "sha256_source": "1897e441c4faf9dc5f890c4aa3c3e85be7a1af8d18438177badf0a01eeacc345"
+  },
+  {
+   "contest": "brazil-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2022/problemset/20230326-wayback-7334554d/warmup_times.pdf",
+   "url": "https://scorelatam.naquadah.com.br/latam-2022/warmup_times.pdf",
+   "fetched": "2026-12-09T17:24:38+00:00",
+   "sha256_source": "9f467ba2526b31fe1306e1ffa7ed4a4cd8ff9a165c05d1c92c2a47be2d347b66"
+  },
+  {
+   "contest": "brazil-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2022/problemset/20250309-wayback-a5dcae85/warmup_times.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2022/resultados-final22/warmup_times.pdf",
+   "fetched": "2026-12-09T04:58:06+00:00",
+   "sha256_source": "9f467ba2526b31fe1306e1ffa7ed4a4cd8ff9a165c05d1c92c2a47be2d347b66",
+   "at": "a/brazil/brazil-2022/problemset/20230326-wayback-7334554d/warmup_times.pdf"
+  },
+  {
+   "contest": "brazil-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2022/problemset/20250316-wayback-a99bd15d/contest_times.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2022/resultados-final22/contest_times.pdf",
+   "fetched": "2026-12-09T04:57:57+00:00",
+   "sha256_source": "1897e441c4faf9dc5f890c4aa3c3e85be7a1af8d18438177badf0a01eeacc345",
+   "at": "a/brazil/brazil-2022/problemset/20230323-wayback-7610b5b1/contest_times.pdf"
+  },
+  {
+   "contest": "brazil-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2022/problemset/20261209-live-1c909f08/contest_times.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2022/resultados-final22/contest_times.pdf",
+   "fetched": "2026-12-09T04:57:52+00:00",
+   "sha256_source": "1897e441c4faf9dc5f890c4aa3c3e85be7a1af8d18438177badf0a01eeacc345",
+   "at": "a/brazil/brazil-2022/problemset/20230323-wayback-7610b5b1/contest_times.pdf"
+  },
+  {
+   "contest": "brazil-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2022/problemset/20261209-live-3968e1dc/warmup_times.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2022/resultados-final22/warmup_times.pdf",
+   "fetched": "2026-12-09T04:58:02+00:00",
+   "sha256_source": "9f467ba2526b31fe1306e1ffa7ed4a4cd8ff9a165c05d1c92c2a47be2d347b66",
+   "at": "a/brazil/brazil-2022/problemset/20230326-wayback-7334554d/warmup_times.pdf"
+  },
+  {
+   "contest": "brazil-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2022/problemset/20261209-live-effc8784/info_sheet_contest.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2022/resultados-final22/info_sheet_contest.pdf",
+   "fetched": "2026-12-09T04:57:56+00:00",
+   "sha256_source": "373375205b9ace1e9d6479efaa2daba728c7fdf6ba6bd8cdd60e70aad4878d72",
+   "at": "a/brazil/brazil-2022/problemset/20230323-wayback-73728147/info_sheet_contest.pdf"
+  },
+  {
+   "contest": "brazil-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2022/problemset/20261210-live-0d01af56/warmup_times.pdf",
+   "url": "https://scorelatam.naquadah.com.br/latam-2022/warmup_times.pdf",
+   "fetched": "2026-12-09T17:24:29+00:00",
+   "sha256_source": "9f467ba2526b31fe1306e1ffa7ed4a4cd8ff9a165c05d1c92c2a47be2d347b66",
+   "at": "a/brazil/brazil-2022/problemset/20230326-wayback-7334554d/warmup_times.pdf"
+  },
+  {
+   "contest": "brazil-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2022/problemset/20261210-live-b87e7fbe/info_sheet_contest.pdf",
+   "url": "https://scorelatam.naquadah.com.br/latam-2022/info_sheet_contest.pdf",
+   "fetched": "2026-12-09T17:24:23+00:00",
+   "sha256_source": "373375205b9ace1e9d6479efaa2daba728c7fdf6ba6bd8cdd60e70aad4878d72",
+   "at": "a/brazil/brazil-2022/problemset/20230323-wayback-73728147/info_sheet_contest.pdf"
+  },
+  {
+   "contest": "brazil-2022",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/brazil/brazil-2022/problemset/20261210-live-e0f5c97b/contest_times.pdf",
+   "url": "https://scorelatam.naquadah.com.br/latam-2022/contest_times.pdf",
+   "fetched": "2026-12-09T17:24:32+00:00",
+   "sha256_source": "1897e441c4faf9dc5f890c4aa3c3e85be7a1af8d18438177badf0a01eeacc345",
+   "at": "a/brazil/brazil-2022/problemset/20230323-wayback-7610b5b1/contest_times.pdf"
+  },
+  {
+   "contest": "brazil-2022",
    "artifact": "report",
    "shard": 2,
    "repo": "replay-2",
@@ -2424,6 +3182,16 @@
    "url": "https://matcomgrader.com/contest/standing/6245?group=<all>",
    "fetched": "2026-12-11T23:34:11+00:00",
    "sha256_source": "2594039c448153cfefe264c57c2bcffc4a9340a9ca06904d6cc086089b255c9d"
+  },
+  {
+   "contest": "caribbean-local-2019",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/caribbean-local/caribbean-local-2019/web/20191023-wayback-2eaf3f63/page.html",
+   "url": "http://matcomgrader.com/contest/overview/6245",
+   "fetched": "2026-12-15T02:05:40+00:00",
+   "sha256_source": "252e370edbbfa7a3ca4474398effb7b41a333afc86c4dddffc532961be8edfc3"
   },
   {
    "contest": "caribbean-national-2019",
@@ -3117,6 +3885,27 @@
   },
   {
    "contest": "cerc-2021",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/cerc/cerc-2021/report/20230209-wayback-aec7427d/eligibility_form.pdf",
+   "url": "https://cerc2021.acm.si/files/eligibility_form.pdf",
+   "fetched": "2026-12-12T16:13:25+00:00",
+   "sha256_source": "09b4cbf23cb35cfd60613e5562b5b8fb9a8d2691a0edad22740484af5f73b406"
+  },
+  {
+   "contest": "cerc-2021",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/cerc/cerc-2021/report/20261212-live-f46ae655/eligibility_form.pdf",
+   "url": "https://cerc2021.acm.si/files/eligibility_form.pdf",
+   "fetched": "2026-12-12T16:13:20+00:00",
+   "sha256_source": "09b4cbf23cb35cfd60613e5562b5b8fb9a8d2691a0edad22740484af5f73b406",
+   "at": "a/cerc/cerc-2021/report/20230209-wayback-aec7427d/eligibility_form.pdf"
+  },
+  {
+   "contest": "cerc-2021",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -3164,6 +3953,27 @@
    "url": "https://icpc.global/regionals/finder/Central-Europe-2022/standings",
    "fetched": "2026-04-26",
    "sha256_source": "6dee983b664b62d1b84b920e8d1f3f54b0b4d99132e741c74e246598dc6f588a"
+  },
+  {
+   "contest": "cerc-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/cerc/cerc-2022/report/20230320-wayback-e4dae13f/eligibility_form.pdf",
+   "url": "https://cerc2022.acm.si/files/eligibility_form.pdf",
+   "fetched": "2026-12-12T16:14:33+00:00",
+   "sha256_source": "708b10fa29813b607854f7e2f657a8ee64def44079a78ce4672ad4be967dc915"
+  },
+  {
+   "contest": "cerc-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/cerc/cerc-2022/report/20261212-live-07affd8e/eligibility_form.pdf",
+   "url": "https://cerc2022.acm.si/files/eligibility_form.pdf",
+   "fetched": "2026-12-12T16:13:25+00:00",
+   "sha256_source": "708b10fa29813b607854f7e2f657a8ee64def44079a78ce4672ad4be967dc915",
+   "at": "a/cerc/cerc-2022/report/20230320-wayback-e4dae13f/eligibility_form.pdf"
   },
   {
    "contest": "cerc-2022",
@@ -3427,6 +4237,26 @@
   },
   {
    "contest": "ctuo-2019",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/ctuo/ctuo-2019/report/20191113-wayback-06eed045/submits.html",
+   "url": "https://contest.felk.cvut.cz/19prg/submits.html",
+   "fetched": "2026-12-10T02:31:49+00:00",
+   "sha256_source": "80752483e47c54c2aff826349148a894bf5a1d4b54526f73129e91140e4e9e47"
+  },
+  {
+   "contest": "ctuo-2019",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/ctuo/ctuo-2019/report/20261210-live-362c1479/submits.html",
+   "url": "https://contest.felk.cvut.cz/19prg/submits.html",
+   "fetched": "2026-12-10T02:31:38+00:00",
+   "sha256_source": "60597520ff870bf0c123bd0b92c738a87844ce1304f75a101a3b829e3b5c4136"
+  },
+  {
+   "contest": "ctuo-2019",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -3487,6 +4317,26 @@
   },
   {
    "contest": "ctuo-2021",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/ctuo/ctuo-2021/report/20220122-wayback-772f4eb7/submits.html",
+   "url": "https://contest.felk.cvut.cz/21prg/submits.html",
+   "fetched": "2026-12-10T02:31:53+00:00",
+   "sha256_source": "c0144342fa47510bc78b5ef81de2193de54e872873cfa33d94644f9a56ca240f"
+  },
+  {
+   "contest": "ctuo-2021",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/ctuo/ctuo-2021/report/20261210-live-37d754a7/submits.html",
+   "url": "https://contest.felk.cvut.cz/21prg/submits.html",
+   "fetched": "2026-12-10T02:31:41+00:00",
+   "sha256_source": "ca08405d0a14ea3008eab6a01511ceaa7e4baeba788b5cc8decff07d738181f5"
+  },
+  {
+   "contest": "ctuo-2021",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -3544,6 +4394,26 @@
    "url": "https://contest.felk.cvut.cz/22prg/rank.html",
    "fetched": "2026-04-15T07:38:14Z",
    "sha256_source": "7478c3f60fa1d344e56c28d4043ca8efbd4177c78d62213acb113f0591c78057"
+  },
+  {
+   "contest": "ctuo-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/ctuo/ctuo-2022/report/20221206-wayback-1c688b2f/submits.html",
+   "url": "https://contest.felk.cvut.cz/22prg/submits.html",
+   "fetched": "2026-12-10T02:31:54+00:00",
+   "sha256_source": "5ea1f2cbfd7345f8e54b2070833063aecdcb40cec39fa4719dd950e89d550895"
+  },
+  {
+   "contest": "ctuo-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/ctuo/ctuo-2022/report/20261210-live-cb8c7029/submits.html",
+   "url": "https://contest.felk.cvut.cz/22prg/submits.html",
+   "fetched": "2026-12-10T02:31:45+00:00",
+   "sha256_source": "5ea1f2cbfd7345f8e54b2070833063aecdcb40cec39fa4719dd950e89d550895"
   },
   {
    "contest": "ctuo-2022",
@@ -3897,6 +4767,16 @@
   },
   {
    "contest": "ecna-2019",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/ecna/ecna-2019/report/20261214-live-f004f942/finalReport2019.pdf",
+   "url": "https://github.com/icpc/na-ecna-archive/blob/main/2019-2020/finalReport2019.pdf",
+   "fetched": "2026-12-14T20:03:12+00:00",
+   "sha256_source": "78f12bc48147265bc4e758e07847ab5a544017f79cc4b68d1310f4a1a010d1eb"
+  },
+  {
+   "contest": "ecna-2019",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -4034,6 +4914,16 @@
    "url": "https://na.icpc.global/2022-23/regionals/ecna/ecna-archive-2022-23/",
    "fetched": "2026-11-23T13:22:44+00:00",
    "sha256_source": "8d68deebe8906eb9430518a6aeac49a4a47b88d1ec411282aaeab6a407a163e8"
+  },
+  {
+   "contest": "ecna-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/ecna/ecna-2022/report/20261214-live-f2932ba0/2022-23-final-report.pdf",
+   "url": "https://github.com/icpc/na-ecna-archive/blob/main/2022-2023/2022-23-final-report.pdf",
+   "fetched": "2026-12-14T20:03:13+00:00",
+   "sha256_source": "02a6b43fc9e9e2290e8a23d6bef92f2a98f6f5081460583a649d83b9c43c7d50"
   },
   {
    "contest": "ecna-2022",
@@ -4524,6 +5414,86 @@
    "url": "https://icpc.global/regionals/finder/Far-Eastern-Regional-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "049e94dcef58a047b311a3a8f114e6c7b1a68d75c8e9e61c661317a26e07de6f"
+  },
+  {
+   "contest": "fpc-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/fpc/fpc-2019/scoreboard/20240413-wayback-c8433b36/FPC2019_Scoreboard.html",
+   "url": "https://chipcie.wisv.ch/archive/2019/fpc/scoreboard/FPC2019_Scoreboard.html",
+   "fetched": "2026-12-09T17:51:54+00:00",
+   "sha256_source": "58c18a4243e4267309ee60c15f5a437e969c60830a3a82e2dae45c1f1a432883"
+  },
+  {
+   "contest": "fpc-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/fpc/fpc-2019/scoreboard/20261210-live-c309f339/FPC2019_Scoreboard.html",
+   "url": "https://chipcie.wisv.ch/archive/2019/fpc/scoreboard/FPC2019_Scoreboard.html",
+   "fetched": "2026-12-09T17:51:46+00:00",
+   "sha256_source": "58c18a4243e4267309ee60c15f5a437e969c60830a3a82e2dae45c1f1a432883"
+  },
+  {
+   "contest": "fpc-2020",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/fpc/fpc-2020/scoreboard/20240413-wayback-b0c02959/FPC2020_Scoreboard.html",
+   "url": "https://chipcie.wisv.ch/archive/2020/fpc/scoreboard/FPC2020_Scoreboard.html",
+   "fetched": "2026-12-09T17:52:03+00:00",
+   "sha256_source": "95fa2312c4b9e82e65a826550661c6e0c55cdaafca3563279fdef82e8014c4c8"
+  },
+  {
+   "contest": "fpc-2020",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/fpc/fpc-2020/scoreboard/20261210-live-cd7b038e/FPC2020_Scoreboard.html",
+   "url": "https://chipcie.wisv.ch/archive/2020/fpc/scoreboard/FPC2020_Scoreboard.html",
+   "fetched": "2026-12-09T17:51:56+00:00",
+   "sha256_source": "95fa2312c4b9e82e65a826550661c6e0c55cdaafca3563279fdef82e8014c4c8"
+  },
+  {
+   "contest": "fpc-2021",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/fpc/fpc-2021/scoreboard/20240413-wayback-b14f9174/FPC2021_Scoreboard.html",
+   "url": "https://chipcie.wisv.ch/archive/2021/fpc/scoreboard/FPC2021_Scoreboard.html",
+   "fetched": "2026-12-09T17:52:18+00:00",
+   "sha256_source": "8f115a74e6f2db876166cd8421c1c58c179c2101e1a667b78c8546ba336b3cf9"
+  },
+  {
+   "contest": "fpc-2021",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/fpc/fpc-2021/scoreboard/20261210-live-3d37e240/FPC2021_Scoreboard.html",
+   "url": "https://chipcie.wisv.ch/archive/2021/fpc/scoreboard/FPC2021_Scoreboard.html",
+   "fetched": "2026-12-09T17:52:09+00:00",
+   "sha256_source": "8f115a74e6f2db876166cd8421c1c58c179c2101e1a667b78c8546ba336b3cf9"
+  },
+  {
+   "contest": "fpc-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/fpc/fpc-2022/scoreboard/20240413-wayback-fdc24eda/FPC2022_Scoreboard.html",
+   "url": "https://chipcie.wisv.ch/archive/2022/fpc/scoreboard/FPC2022_Scoreboard.html",
+   "fetched": "2026-12-09T17:52:40+00:00",
+   "sha256_source": "067b0629968d5bcdcf59351e911a8c7f2ed5ef9348d2e94639c6edeebd504294"
+  },
+  {
+   "contest": "fpc-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/fpc/fpc-2022/scoreboard/20261210-live-5c794fb6/FPC2022_Scoreboard.html",
+   "url": "https://chipcie.wisv.ch/archive/2022/fpc/scoreboard/FPC2022_Scoreboard.html",
+   "fetched": "2026-12-09T17:52:20+00:00",
+   "sha256_source": "067b0629968d5bcdcf59351e911a8c7f2ed5ef9348d2e94639c6edeebd504294"
   },
   {
    "contest": "georgia-2019",
@@ -5280,6 +6250,16 @@
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
+   "path": "a/gran-premio-mexico/gran-premio-mexico-2021/standings/20240620-wayback-7a1a8cb7/gp2021_clasificados_preliminar.pdf",
+   "url": "https://acm.iteso.mx/share/gp2021_clasificados_preliminar.pdf",
+   "fetched": "2026-12-12T16:53:32+00:00",
+   "sha256_source": "86009fdef4179e293b95764e4b2f52f18a98bae3f676b5c7e520fc81223fc014"
+  },
+  {
+   "contest": "gran-premio-mexico-2021",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
    "path": "a/gran-premio-mexico/gran-premio-mexico-2021/standings/20250824-wayback-f2d2ddc5/page.html",
    "url": "https://eventos.iteso.mx/acm/1-primera-fase-granpremiomx/sobre-los-concursos-del-granpremiomexico2021/clasificacion-a-la-eliminatoria-regional-icpcmx2021/",
    "fetched": "2026-09-07T16:46:12+00:00",
@@ -5294,6 +6274,17 @@
    "url": "https://eventos.iteso.mx/acm/1-primera-fase-granpremiomx/sobre-los-concursos-del-granpremiomexico2021/clasificacion-a-la-eliminatoria-regional-icpcmx2021/",
    "fetched": "2026-10-21T03:59:12+00:00",
    "sha256_source": "cae43a49695d07f97dfec68cc1fd0162e187d18201b1dae6f88a40137d7f6c7e"
+  },
+  {
+   "contest": "gran-premio-mexico-2021",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/gran-premio-mexico/gran-premio-mexico-2021/standings/20261212-live-9912827d/gp2021_clasificados_preliminar.pdf",
+   "url": "https://acm.iteso.mx/share/gp2021_clasificados_preliminar.pdf",
+   "fetched": "2026-12-12T16:53:16+00:00",
+   "sha256_source": "86009fdef4179e293b95764e4b2f52f18a98bae3f676b5c7e520fc81223fc014",
+   "at": "a/gran-premio-mexico/gran-premio-mexico-2021/standings/20240620-wayback-7a1a8cb7/gp2021_clasificados_preliminar.pdf"
   },
   {
    "contest": "gran-premio-mexico-2021",
@@ -5457,6 +6448,97 @@
    "sha256_source": "8f8c934ec4c7b2cfe33689c35f5f46fd48c9e252daa195a55eb78f8327b8ddd0"
   },
   {
+   "contest": "hong-kong-chapter-2019",
+   "artifact": "winners",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2019/winners/20240525-wayback-ef867bcb/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:31:48+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2019",
+   "artifact": "winners",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2019/winners/20261215-live-e9398693/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:31:37+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2022/scoreboard/20240225-wayback-2d68810b/Scoreboard-ACMHK2022.pdf",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/2022/Scoreboard-ACMHK2022.pdf",
+   "fetched": "2026-12-15T01:31:50+00:00",
+   "sha256_source": "98451601f7ae8a81f5ae9d60378d65b8400432d0b7b2a4e93d3c7ffea2ab6d5b"
+  },
+  {
+   "contest": "hong-kong-chapter-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2022/scoreboard/20261215-live-9cf9ef42/Scoreboard-ACMHK2022.pdf",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/2022/Scoreboard-ACMHK2022.pdf",
+   "fetched": "2026-12-15T01:31:42+00:00",
+   "sha256_source": "98451601f7ae8a81f5ae9d60378d65b8400432d0b7b2a4e93d3c7ffea2ab6d5b",
+   "at": "a/hong-kong-chapter/hong-kong-chapter-2022/scoreboard/20240225-wayback-2d68810b/Scoreboard-ACMHK2022.pdf"
+  },
+  {
+   "contest": "hong-kong-chapter-2022",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2022/web/20261215-live-39be5273/page.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/2022/",
+   "fetched": "2026-12-15T02:33:55+00:00",
+   "sha256_source": "eeabb98864237a09a4f3c8ad112f90429535978d69bae2033cc856dc34872113"
+  },
+  {
+   "contest": "hong-kong-chapter-2022",
+   "artifact": "winners",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2022/winners/20240225-wayback-676126eb/awards.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/2022/awards.html",
+   "fetched": "2026-12-15T01:31:57+00:00",
+   "sha256_source": "2c54eb34461da3bfa835313410d8a1f2e2a2fa185490533f97fd9c31bb19e542"
+  },
+  {
+   "contest": "hong-kong-chapter-2022",
+   "artifact": "winners",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2022/winners/20240525-wayback-ef867bcb/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:31:55+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2022",
+   "artifact": "winners",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2022/winners/20261215-live-7aa5eed5/awards.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/2022/awards.html",
+   "fetched": "2026-12-15T01:31:45+00:00",
+   "sha256_source": "2c54eb34461da3bfa835313410d8a1f2e2a2fa185490533f97fd9c31bb19e542"
+  },
+  {
+   "contest": "hong-kong-chapter-2022",
+   "artifact": "winners",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2022/winners/20261215-live-e9398693/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:31:42+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
    "contest": "hong-kong-2019",
    "artifact": "standings",
    "shard": 2,
@@ -5506,6 +6588,16 @@
    "url": "https://icpc.global/regionals/finder/HongKong-City-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "a78dabe097a63404b1cc370f8f38bd950de758c585602e26a9c358eedc79bcc1"
+  },
+  {
+   "contest": "hong-kong-2022",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/hong-kong/hong-kong-2022/web/20261215-live-adb223cd/page.html",
+   "url": "https://icpc2023.cse.cuhk.edu.hk/",
+   "fetched": "2026-12-15T16:44:35+00:00",
+   "sha256_source": "745a71174e5ede8eafa27d83410e897556bc6b46e8a4364f8fdf53ddaa2d4076"
   },
   {
    "contest": "hungary-2019",
@@ -5809,6 +6901,26 @@
   },
   {
    "contest": "japan-2019",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/japan/japan-2019/report/20261212-live-0c8c743f/01_contest_program-191112.pdf",
+   "url": "https://storage.googleapis.com/wp-content.icpc.jp/sites/6/2019/11/01_contest_program-191112.pdf",
+   "fetched": "2026-12-12T16:37:31+00:00",
+   "sha256_source": "26dd3456681ab25ceab0357d6cf7fa09e39583afe920e7d24efd0c03aa6de092"
+  },
+  {
+   "contest": "japan-2019",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/japan/japan-2019/report/20261212-live-f64d6334/ICPC2019-Yokohama-ContestInfo-20191107.pdf",
+   "url": "https://storage.googleapis.com/wp-content.icpc.jp/sites/6/2019/11/ICPC2019-Yokohama-ContestInfo-20191107.pdf",
+   "fetched": "2026-12-12T16:37:40+00:00",
+   "sha256_source": "74abb163fcd635e919a6dc9aefaadfa8b9b34faf27fcc573ec7eb7e7fb434ff9"
+  },
+  {
+   "contest": "japan-2019",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -5906,6 +7018,26 @@
    "url": "https://icpc.global/regionals/finder/Yokohama-2022/standings",
    "fetched": "2026-04-26",
    "sha256_source": "b089854acd1376c3085436a7c182c07dbba2653ba88efd0d3af7331a05645f91"
+  },
+  {
+   "contest": "japan-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/japan/japan-2022/report/20261212-live-623f9a96/ContestProgram-2022-final.pdf",
+   "url": "https://storage.googleapis.com/wp-content.icpc.jp/sites/9/2022/12/ContestProgram-2022-final.pdf",
+   "fetched": "2026-12-12T16:37:41+00:00",
+   "sha256_source": "488b3c6b79397d0c3373c9ede3e9cc7a0c8353af745f7cb8d20c96615995a3df"
+  },
+  {
+   "contest": "japan-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/japan/japan-2022/report/20261212-live-7a067dfb/ContestInformation-2022-final.pdf",
+   "url": "https://storage.googleapis.com/wp-content.icpc.jp/sites/9/2022/12/ContestInformation-2022-final.pdf",
+   "fetched": "2026-12-12T16:38:06+00:00",
+   "sha256_source": "66a787019e45a28a43e3baef403163aec0a4414b62fc045d8111c68be231b1d7"
   },
   {
    "contest": "japan-2022",
@@ -6148,6 +7280,26 @@
    "sha256_source": "9e99c2807851a8f27eee1afeb77843b441cb93126e559cdcadc45222b0fbc321"
   },
   {
+   "contest": "kanpur-online-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kanpur-online/kanpur-online-2022/report/20231027-wayback-88cda744/Prelim_rules.pdf",
+   "url": "https://kanpur.indiaicpc.in/Prelim_rules.pdf",
+   "fetched": "2026-12-12T18:12:22+00:00",
+   "sha256_source": "24cb828186ba134e552dbaea088ae0c3e6f1ddb6aa8cf1b291c16c8818cacf13"
+  },
+  {
+   "contest": "kanpur-online-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kanpur-online/kanpur-online-2022/report/20261212-live-b512d4a3/Prelim_rules.pdf",
+   "url": "https://kanpur.indiaicpc.in/Prelim_rules.pdf",
+   "fetched": "2026-12-12T18:11:47+00:00",
+   "sha256_source": "0ca0c7b67c9e79dfc5f202f5838c19b26d889ccccb61f5a2d719bf395fa8dd29"
+  },
+  {
    "contest": "kanpur-2019",
    "artifact": "standings",
    "shard": 2,
@@ -6217,6 +7369,26 @@
    "url": "http://kanpur.indiaicpc.in/?page_id=698",
    "fetched": "2026-11-23T13:21:52+00:00",
    "sha256_source": "28d02505caddff0fbf2a742abd3b3a68648be9d5a38eb3c54afa1dff8fcdb4ec"
+  },
+  {
+   "contest": "kanpur-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kanpur/kanpur-2022/report/20261212-live-51698454/ProgramSchedule_Kanpur.pdf",
+   "url": "https://kanpur.indiaicpc.in/ProgramSchedule_Kanpur.pdf",
+   "fetched": "2026-12-12T16:08:19+00:00",
+   "sha256_source": "0ca0c7b67c9e79dfc5f202f5838c19b26d889ccccb61f5a2d719bf395fa8dd29"
+  },
+  {
+   "contest": "kanpur-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kanpur/kanpur-2022/report/20261212-live-dc4efa35/HowtoReach_Kanpur.pdf",
+   "url": "https://kanpur.indiaicpc.in/HowtoReach_Kanpur.pdf",
+   "fetched": "2026-12-12T16:08:06+00:00",
+   "sha256_source": "0ca0c7b67c9e79dfc5f202f5838c19b26d889ccccb61f5a2d719bf395fa8dd29"
   },
   {
    "contest": "kazakhstan-2019",
@@ -6289,6 +7461,26 @@
    "sha256_source": "cdf5afd38ddf51aa5d3d3eee64b31a5eb01d2fb68f362e3f1eeab9910891bf10"
   },
   {
+   "contest": "kazakhstan-2019",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kazakhstan/kazakhstan-2019/web/20191202-wayback-ae6ec7a0/2019.html",
+   "url": "https://neerc.ifmo.ru/archive/2019.html",
+   "fetched": "2026-12-14T20:40:16+00:00",
+   "sha256_source": "ad3bfc9e7690fb63527b07d87333298b94c863b0706851203493c1613bc0b5ae"
+  },
+  {
+   "contest": "kazakhstan-2019",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kazakhstan/kazakhstan-2019/web/20261214-live-09c139d3/2019.html",
+   "url": "https://neerc.ifmo.ru/archive/2019.html",
+   "fetched": "2026-12-14T20:40:10+00:00",
+   "sha256_source": "e269aee641e21224f22c1f699acefd5d8e8f261fb296001d8bf499415c1aea22"
+  },
+  {
    "contest": "kazakhstan-2020",
    "artifact": "scoreboard",
    "shard": 2,
@@ -6357,6 +7549,26 @@
    "url": "https://icpc.global/regionals/finder/Kazakhstan-Regional-2021/standings",
    "fetched": "2026-04-26",
    "sha256_source": "e9add68b8f1e2eddc3519e8b82c951631ea2d6a8e1159d4291266d67218c9f85"
+  },
+  {
+   "contest": "kazakhstan-2020",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kazakhstan/kazakhstan-2020/web/20210307-wayback-64853bdb/2020.html",
+   "url": "https://neerc.ifmo.ru/archive/2020.html",
+   "fetched": "2026-12-14T20:40:21+00:00",
+   "sha256_source": "5fe25940c2d1922dd7ad1c8120d0e89937b16d5cdd9a7a4346a5a8f5936114ff"
+  },
+  {
+   "contest": "kazakhstan-2020",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kazakhstan/kazakhstan-2020/web/20261214-live-51e0d06e/2020.html",
+   "url": "https://neerc.ifmo.ru/archive/2020.html",
+   "fetched": "2026-12-14T20:40:15+00:00",
+   "sha256_source": "369e976d7338a28d4bd58a7c6bb8bdf9029b1467640444bb115e857b339a45de"
   },
   {
    "contest": "kazakhstan-2021",
@@ -6520,6 +7732,26 @@
   },
   {
    "contest": "kharagpur-2019",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kharagpur/kharagpur-2019/report/20200719-wayback-65e5f1bb/WaitingList.pdf",
+   "url": "http://acm.iitkgp.ac.in/WaitingList.pdf",
+   "fetched": "2026-12-12T16:10:56+00:00",
+   "sha256_source": "aa891bcf2c53818a6e664439af3a02f8d0bc2dff41009184430420544ec53e73"
+  },
+  {
+   "contest": "kharagpur-2019",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kharagpur/kharagpur-2019/report/20200719-wayback-6d0cb7b0/MomRcd.pdf",
+   "url": "http://acm.iitkgp.ac.in/MomRcd.pdf",
+   "fetched": "2026-12-12T16:11:01+00:00",
+   "sha256_source": "e83d4aae441a1c0dc6209494127aed9137437f99a1c503cc3d75f4d87c4b0d1f"
+  },
+  {
+   "contest": "kharagpur-2019",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -6557,6 +7789,16 @@
    "url": "https://icpc.global/regionals/finder/Kharagpur-2020/standings",
    "fetched": "2026-04-26",
    "sha256_source": "3083c88c7ffb33f5fb71e7443f6c9db39679f38d7ec889e0c4e8efe84cefcf01"
+  },
+  {
+   "contest": "kharagpur-2019",
+   "artifact": "teams",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/kharagpur/kharagpur-2019/teams/20200623-wayback-310a9aa2/Selected_Teams.pdf",
+   "url": "http://acm.iitkgp.ac.in/Selected_Teams.pdf",
+   "fetched": "2026-12-12T16:10:51+00:00",
+   "sha256_source": "85b6de62d3ca91e9c2bfa1afe47ca5dc932fe8c5cb07d1a4de797e6bdd8a6ad1"
   },
   {
    "contest": "korea-first-round-2019",
@@ -8219,6 +9461,16 @@
    "sha256_source": "1d8dfcd7061e03e925524d51fa39b5bac40054c692b651cfd3411c12417d8502"
   },
   {
+   "contest": "nac-2020",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nac/nac-2020/web/20261215-live-075948d8/page.html",
+   "url": "https://nac.icpc.global/history/year2020/",
+   "fetched": "2026-12-15T16:44:35+00:00",
+   "sha256_source": "ea133f5d8b076dfaf7fd29847ee060ba2d2753ae6a65a755459c325ea8b803e3"
+  },
+  {
    "contest": "nac-2021",
    "artifact": "scoreboard",
    "shard": 2,
@@ -8247,6 +9499,16 @@
    "url": "https://icpc.global/regionals/finder/North-America-Championship-2021/standings",
    "fetched": "2026-04-26",
    "sha256_source": "5ec9ada029a0b1ad18d2d83a8137cc92fac0cea5038abd3a9043c95a290f3536"
+  },
+  {
+   "contest": "nac-2021",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nac/nac-2021/web/20261215-live-d365c1d3/page.html",
+   "url": "https://nac.icpc.global/history/year2021/",
+   "fetched": "2026-12-15T16:44:35+00:00",
+   "sha256_source": "e529b8df961364d7a933c7dc761a89fe7786d1700f7a3c71ec721354d0fb5d6f"
   },
   {
    "contest": "nac-2022",
@@ -8297,6 +9559,16 @@
    "url": "https://icpc.global/regionals/finder/North-America-Championship-2022/standings",
    "fetched": "2026-04-26",
    "sha256_source": "87deafa952e06b0544c42f52a39005eba74fed40a18271648f1d5d5578d8927e"
+  },
+  {
+   "contest": "nac-2022",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nac/nac-2022/web/20261215-live-44cdb39a/page.html",
+   "url": "https://nac.icpc.global/history/year2022/",
+   "fetched": "2026-12-15T16:44:35+00:00",
+   "sha256_source": "a2104424f1598e21c4432f2f81b587a94368675501f5155c3865ab938b7e087b"
   },
   {
    "contest": "nadc-2021",
@@ -8981,6 +10253,16 @@
    "sha256_source": "6e75a53b3adc2f14c1f4568e15a6a8c06d8f23d4a41b913f93820615ea7de856"
   },
   {
+   "contest": "nena-west-2019",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nena-west/nena-west-2019/web/20261215-live-e49bb619/page.html",
+   "url": "https://cse.buffalo.edu/icpc/",
+   "fetched": "2026-12-15T02:33:55+00:00",
+   "sha256_source": "4a48bca15f6369f766bb34bf124c1e2ef7d442918f322a71949458835bb56582"
+  },
+  {
    "contest": "nena-2019",
    "artifact": "scoreboard",
    "shard": 2,
@@ -9169,6 +10451,26 @@
    "url": "https://icpc.global/regionals/finder/Northeast-North-America-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "c033289056117468598a8eb4255504d1fb76f6e6209b7b7a232647c29c991f21"
+  },
+  {
+   "contest": "nerc-online-2020",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nerc-online/nerc-online-2020/web/20210307-wayback-64853bdb/2020.html",
+   "url": "https://neerc.ifmo.ru/archive/2020.html",
+   "fetched": "2026-12-14T20:59:39+00:00",
+   "sha256_source": "5fe25940c2d1922dd7ad1c8120d0e89937b16d5cdd9a7a4346a5a8f5936114ff"
+  },
+  {
+   "contest": "nerc-online-2020",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nerc-online/nerc-online-2020/web/20261214-live-51e0d06e/2020.html",
+   "url": "https://neerc.ifmo.ru/archive/2020.html",
+   "fetched": "2026-12-14T20:59:30+00:00",
+   "sha256_source": "369e976d7338a28d4bd58a7c6bb8bdf9029b1467640444bb115e857b339a45de"
   },
   {
    "contest": "nerc-2019",
@@ -9461,6 +10763,26 @@
    "sha256_source": "7ae69030f4e80c9317129531ff0113a737f826f3b83a373f98e74e4d4412650e"
   },
   {
+   "contest": "north-russia-qualification-2021",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/north-russia-qualification/north-russia-qualification-2021/web/20211205-wayback-96a2f195/2021.html",
+   "url": "https://neerc.ifmo.ru/archive/2021.html",
+   "fetched": "2026-12-14T21:05:44+00:00",
+   "sha256_source": "1273f7d70b2248c01f39fbbae6d9a7c6dc5867627a3c6fbd5c24b096677017bf"
+  },
+  {
+   "contest": "north-russia-qualification-2021",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/north-russia-qualification/north-russia-qualification-2021/web/20261214-live-72ea1601/2021.html",
+   "url": "https://neerc.ifmo.ru/archive/2021.html",
+   "fetched": "2026-12-14T21:05:32+00:00",
+   "sha256_source": "b22b896e5efc1666fb189c91086c263c3085f52a33c7ff94cad7382776713196"
+  },
+  {
    "contest": "north-russia-qualification-2022",
    "artifact": "standings",
    "shard": 2,
@@ -9551,6 +10873,26 @@
    "sha256_source": "628819616e8ca50ea569a7a1f781f8700f58b5bfb8f0e88eeacc8fcb27cb7f34"
   },
   {
+   "contest": "north-russia-2019",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/north-russia/north-russia-2019/web/20191202-wayback-ae6ec7a0/2019.html",
+   "url": "https://neerc.ifmo.ru/archive/2019.html",
+   "fetched": "2026-12-14T21:06:04+00:00",
+   "sha256_source": "ad3bfc9e7690fb63527b07d87333298b94c863b0706851203493c1613bc0b5ae"
+  },
+  {
+   "contest": "north-russia-2019",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/north-russia/north-russia-2019/web/20261214-live-09c139d3/2019.html",
+   "url": "https://neerc.ifmo.ru/archive/2019.html",
+   "fetched": "2026-12-14T21:05:55+00:00",
+   "sha256_source": "e269aee641e21224f22c1f699acefd5d8e8f261fb296001d8bf499415c1aea22"
+  },
+  {
    "contest": "north-russia-2020",
    "artifact": "scoreboard",
    "shard": 2,
@@ -9619,6 +10961,26 @@
    "url": "https://icpc.global/regionals/finder/Northwestern-Russia-Regional-2021/standings",
    "fetched": "2026-04-26",
    "sha256_source": "2d93a89b1eb292b443d0a23e4fe818817c30ef6aa3b39ccccc0a74072820ebd5"
+  },
+  {
+   "contest": "north-russia-2020",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/north-russia/north-russia-2020/web/20210307-wayback-64853bdb/2020.html",
+   "url": "https://neerc.ifmo.ru/archive/2020.html",
+   "fetched": "2026-12-14T21:06:07+00:00",
+   "sha256_source": "5fe25940c2d1922dd7ad1c8120d0e89937b16d5cdd9a7a4346a5a8f5936114ff"
+  },
+  {
+   "contest": "north-russia-2020",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/north-russia/north-russia-2020/web/20261214-live-51e0d06e/2020.html",
+   "url": "https://neerc.ifmo.ru/archive/2020.html",
+   "fetched": "2026-12-14T21:05:57+00:00",
+   "sha256_source": "369e976d7338a28d4bd58a7c6bb8bdf9029b1467640444bb115e857b339a45de"
   },
   {
    "contest": "north-russia-2021",
@@ -9769,6 +11131,16 @@
    "url": "https://icpc.global/regionals/finder/Northwestern-Russia-Regional-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "55a23f4d3bd683f328b4e3858212c9f52a8e49cf62a3f3fc8acbe4f8f8ddaee7"
+  },
+  {
+   "contest": "north-russia-2022",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/north-russia/north-russia-2022/web/20230129-wayback-62b87fe4/northern.html",
+   "url": "https://nerc.itmo.ru/subregions/northern.html",
+   "fetched": "2026-12-15T02:15:00+00:00",
+   "sha256_source": "7ee5a698f1c409ca5fd42edd3fec24a8e879b4bc7d44d2ed69438861684f97a4"
   },
   {
    "contest": "nwerc-2019",
@@ -10299,6 +11671,16 @@
    "url": "http://acmicpc-pacnw.org/results.htm",
    "fetched": "2026-04-15T07:38:00Z",
    "sha256_source": "e17d1ccac3429ed847411f6aced75be7e3cd8cec4031006499666652e388dcd1"
+  },
+  {
+   "contest": "pacnw-2020",
+   "artifact": "problemset",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/pacnw/pacnw-2020/problemset/20211023-wayback-06e92b77/TechNotes.pdf",
+   "url": "http://www.acmicpc-pacnw.org/scoreboard/2020/TechNotes.pdf",
+   "fetched": "2026-12-09T16:59:53+00:00",
+   "sha256_source": "14bdfbe5c7c34188b67bbe5583acfb7c0af350434ac9061a14c08a21145b7610"
   },
   {
    "contest": "pacnw-2020",
@@ -12592,6 +13974,48 @@
   },
   {
    "contest": "south-africa-2019",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/south-africa/south-africa-2019/report/20240616-wayback-4be3bfb6/usermanual.pdf",
+   "url": "https://acm.cs.up.ac.za/Files2019/usermanual.pdf",
+   "fetched": "2026-12-10T02:16:08+00:00",
+   "sha256_source": "140ec9d5b80b9211787787dfe3792031db247d35c21f74d07d50aae0f82f7a23"
+  },
+  {
+   "contest": "south-africa-2019",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/south-africa/south-africa-2019/report/20240616-wayback-e6a77d14/Rules_for2019.pdf",
+   "url": "https://acm.cs.up.ac.za/Files2019/Rules_for2019.pdf",
+   "fetched": "2026-12-10T02:16:03+00:00",
+   "sha256_source": "4661f177a089a4bc57a65e8dbed7cb583fed3d8dd52f4c8f7a44ca3f5e4c2bb7"
+  },
+  {
+   "contest": "south-africa-2019",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/south-africa/south-africa-2019/report/20261210-live-61a8aa0f/usermanual.pdf",
+   "url": "https://acm.cs.up.ac.za/Files2019/usermanual.pdf",
+   "fetched": "2026-12-10T02:15:59+00:00",
+   "sha256_source": "140ec9d5b80b9211787787dfe3792031db247d35c21f74d07d50aae0f82f7a23",
+   "at": "a/south-africa/south-africa-2019/report/20240616-wayback-4be3bfb6/usermanual.pdf"
+  },
+  {
+   "contest": "south-africa-2019",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/south-africa/south-africa-2019/report/20261210-live-dcb76ea9/Rules_for2019.pdf",
+   "url": "https://acm.cs.up.ac.za/Files2019/Rules_for2019.pdf",
+   "fetched": "2026-12-10T02:15:58+00:00",
+   "sha256_source": "4661f177a089a4bc57a65e8dbed7cb583fed3d8dd52f4c8f7a44ca3f5e4c2bb7",
+   "at": "a/south-africa/south-africa-2019/report/20240616-wayback-e6a77d14/Rules_for2019.pdf"
+  },
+  {
+   "contest": "south-africa-2019",
    "artifact": "scoreboard",
    "shard": 2,
    "repo": "replay-2",
@@ -12994,6 +14418,26 @@
   },
   {
    "contest": "south-pacific-division-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/south-pacific-division/south-pacific-division-2022/scoreboard/20261212-live-09ca5753/page.pdf",
+   "url": "https://sppcontests.org/wp-content/uploads/2024/07/2022_divisionals_Scoreboard%20levelB%20-%20DOMjudge.pdf",
+   "fetched": "2026-12-12T16:30:23+00:00",
+   "sha256_source": "d9ae61c31bb8bbabc9972b0bebfde063aa8e0b0bf697ef5eee9ec3a21607806b"
+  },
+  {
+   "contest": "south-pacific-division-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/south-pacific-division/south-pacific-division-2022/scoreboard/20261212-live-5d973acd/page.pdf",
+   "url": "https://sppcontests.org/wp-content/uploads/2024/07/2022_divisionals_Scoreboard%20levelA%20-%20DOMjudge.pdf",
+   "fetched": "2026-12-12T16:30:08+00:00",
+   "sha256_source": "ec5517dbcc848a62e39979b867e8ada80437f90e974dfee1fdd67f7c93dd05ad"
+  },
+  {
+   "contest": "south-pacific-division-2022",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -13222,6 +14666,37 @@
    "url": "https://icpc.global/regionals/finder/SouthPacific-2022/standings",
    "fetched": "2026-04-26",
    "sha256_source": "27b8ce070e7cf602a21b09596094a3a6d3b8d110d0f0175b27865742958da14c"
+  },
+  {
+   "contest": "south-pacific-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/south-pacific/south-pacific-2022/report/20250723-wayback-8439b4e6/2022_schedule.pdf",
+   "url": "https://sppcontests.org/wp-content/uploads/2024/07/2022_schedule.pdf",
+   "fetched": "2026-12-12T16:30:32+00:00",
+   "sha256_source": "2e774df7685b631ddc9f4c290903da4f8e4b31cbecff5286d84940aed9f77961"
+  },
+  {
+   "contest": "south-pacific-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/south-pacific/south-pacific-2022/report/20261212-live-0e794241/UNSW_20CPMSoc_2022LiveBlog.pdf",
+   "url": "https://sppcontests.org/wp-content/uploads/2024/07/2022_archivePhotos/UNSW_20CPMSoc_2022LiveBlog.pdf",
+   "fetched": "2026-12-12T16:29:59+00:00",
+   "sha256_source": "d0be746c5c15a7cf516b014448cbd0edcd45b403a298bfecf119588d483a9036"
+  },
+  {
+   "contest": "south-pacific-2022",
+   "artifact": "report",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/south-pacific/south-pacific-2022/report/20261212-live-d9f56a81/2022_schedule.pdf",
+   "url": "https://sppcontests.org/wp-content/uploads/2024/07/2022_schedule.pdf",
+   "fetched": "2026-12-12T16:30:06+00:00",
+   "sha256_source": "2e774df7685b631ddc9f4c290903da4f8e4b31cbecff5286d84940aed9f77961",
+   "at": "a/south-pacific/south-pacific-2022/report/20250723-wayback-8439b4e6/2022_schedule.pdf"
   },
   {
    "contest": "south-pacific-2022",
@@ -14089,6 +15564,26 @@
    "sha256_source": "9389cf3a99437709b64a777dea2d3f600d6aca9235bf21b2e6cac72cc83159d8"
   },
   {
+   "contest": "taurida-2019",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/taurida/taurida-2019/web/20191202-wayback-ae6ec7a0/2019.html",
+   "url": "https://neerc.ifmo.ru/archive/2019.html",
+   "fetched": "2026-12-14T21:59:24+00:00",
+   "sha256_source": "ad3bfc9e7690fb63527b07d87333298b94c863b0706851203493c1613bc0b5ae"
+  },
+  {
+   "contest": "taurida-2019",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/taurida/taurida-2019/web/20261214-live-09c139d3/2019.html",
+   "url": "https://neerc.ifmo.ru/archive/2019.html",
+   "fetched": "2026-12-14T21:58:57+00:00",
+   "sha256_source": "e269aee641e21224f22c1f699acefd5d8e8f261fb296001d8bf499415c1aea22"
+  },
+  {
    "contest": "taurida-2020",
    "artifact": "scoreboard",
    "shard": 2,
@@ -14157,6 +15652,26 @@
    "url": "https://icpc.global/regionals/finder/Taurida-Regional-2021/standings",
    "fetched": "2026-04-26",
    "sha256_source": "9eab592087af6649e78c62794b54720c47660c6128b597a9ced9310542dc3ea5"
+  },
+  {
+   "contest": "taurida-2020",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/taurida/taurida-2020/web/20210307-wayback-64853bdb/2020.html",
+   "url": "https://neerc.ifmo.ru/archive/2020.html",
+   "fetched": "2026-12-14T21:59:17+00:00",
+   "sha256_source": "5fe25940c2d1922dd7ad1c8120d0e89937b16d5cdd9a7a4346a5a8f5936114ff"
+  },
+  {
+   "contest": "taurida-2020",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/taurida/taurida-2020/web/20261214-live-51e0d06e/2020.html",
+   "url": "https://neerc.ifmo.ru/archive/2020.html",
+   "fetched": "2026-12-14T21:58:59+00:00",
+   "sha256_source": "369e976d7338a28d4bd58a7c6bb8bdf9029b1467640444bb115e857b339a45de"
   },
   {
    "contest": "taurida-2021",
@@ -14497,6 +16012,16 @@
    "url": "https://icpc.global/regionals/finder/AsiaBangkok-2020/standings",
    "fetched": "2026-04-26",
    "sha256_source": "94bc4ed5191feb0db8849ddc9c158cfff0da5e7ebc3228c8f09efd8c4fe397bd"
+  },
+  {
+   "contest": "thailand-2019",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/thailand/thailand-2019/web/20261216-live-8ee061bb/page.html",
+   "url": "https://acm-icpc.eng.chula.ac.th/#/",
+   "fetched": "2026-12-16T01:51:34+00:00",
+   "sha256_source": "93ae6f21b263d121727ec8b55a191641236730705934b402e8e0e2ec85e11c2f"
   },
   {
    "contest": "togo-2020",
@@ -15366,6 +16891,26 @@
    "sha256_source": "030a1b39231b33df2f291316fabddfa2a039f35441e9e71d6d5ac0dc887f903f"
   },
   {
+   "contest": "urals-2019",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/urals/urals-2019/web/20191202-wayback-ae6ec7a0/2019.html",
+   "url": "https://neerc.ifmo.ru/archive/2019.html",
+   "fetched": "2026-12-14T22:00:23+00:00",
+   "sha256_source": "ad3bfc9e7690fb63527b07d87333298b94c863b0706851203493c1613bc0b5ae"
+  },
+  {
+   "contest": "urals-2019",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/urals/urals-2019/web/20261214-live-09c139d3/2019.html",
+   "url": "https://neerc.ifmo.ru/archive/2019.html",
+   "fetched": "2026-12-14T22:00:16+00:00",
+   "sha256_source": "e269aee641e21224f22c1f699acefd5d8e8f261fb296001d8bf499415c1aea22"
+  },
+  {
    "contest": "urals-2020",
    "artifact": "scoreboard",
    "shard": 2,
@@ -15434,6 +16979,26 @@
    "url": "https://icpc.global/regionals/finder/Ural-Regional-2021/standings",
    "fetched": "2026-04-26",
    "sha256_source": "127586c042ea0ae711bda8c27b7f177888ff1be4e2e5383e1ddd79dab70cfee9"
+  },
+  {
+   "contest": "urals-2020",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/urals/urals-2020/web/20210307-wayback-64853bdb/2020.html",
+   "url": "https://neerc.ifmo.ru/archive/2020.html",
+   "fetched": "2026-12-14T22:00:30+00:00",
+   "sha256_source": "5fe25940c2d1922dd7ad1c8120d0e89937b16d5cdd9a7a4346a5a8f5936114ff"
+  },
+  {
+   "contest": "urals-2020",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/urals/urals-2020/web/20261214-live-51e0d06e/2020.html",
+   "url": "https://neerc.ifmo.ru/archive/2020.html",
+   "fetched": "2026-12-14T22:00:24+00:00",
+   "sha256_source": "369e976d7338a28d4bd58a7c6bb8bdf9029b1467640444bb115e857b339a45de"
   },
   {
    "contest": "urals-2021",
@@ -15926,6 +17491,56 @@
    "sha256_source": "c38ea74c7557cf4e7db31d9fc04fef48e2993cd47bf41f5dec8282a3fe650ffb"
   },
   {
+   "contest": "vietnam-central-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam-central/vietnam-central-2019/scoreboard/20261212-live-8d290c38/scoreboard.html",
+   "url": "https://icpcvn.github.io/2019/central/scoreboard.html",
+   "fetched": "2026-12-12T18:16:00+00:00",
+   "sha256_source": "ae505f2b6e38e10dc1cfc6917e05b3be41990d12fd0caca135553e7274ad9a6b"
+  },
+  {
+   "contest": "vietnam-central-2021",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam-central/vietnam-central-2021/scoreboard/20260624-wayback-594a6f5a/scoreboard.html",
+   "url": "https://icpcvn.github.io/2021/central/scoreboard.html",
+   "fetched": "2026-12-12T18:16:21+00:00",
+   "sha256_source": "d400b8e1e58c0d5ffcad2e936199113023eb1d4e49040dd57be8fca3a0675286"
+  },
+  {
+   "contest": "vietnam-central-2021",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam-central/vietnam-central-2021/scoreboard/20261212-live-a0b538f7/scoreboard.html",
+   "url": "https://icpcvn.github.io/2021/central/scoreboard.html",
+   "fetched": "2026-12-12T18:16:09+00:00",
+   "sha256_source": "d400b8e1e58c0d5ffcad2e936199113023eb1d4e49040dd57be8fca3a0675286"
+  },
+  {
+   "contest": "vietnam-central-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam-central/vietnam-central-2022/scoreboard/20260624-wayback-5b311cae/scoreboard.html",
+   "url": "https://icpcvn.github.io/2022/central/scoreboard.html",
+   "fetched": "2026-12-12T18:16:33+00:00",
+   "sha256_source": "323f94a8be54ea258f610de38aa1e44491171aaaaec5243b3036ba1a97b5f867"
+  },
+  {
+   "contest": "vietnam-central-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam-central/vietnam-central-2022/scoreboard/20261212-live-bbf534f6/scoreboard.html",
+   "url": "https://icpcvn.github.io/2022/central/scoreboard.html",
+   "fetched": "2026-12-12T18:16:22+00:00",
+   "sha256_source": "323f94a8be54ea258f610de38aa1e44491171aaaaec5243b3036ba1a97b5f867"
+  },
+  {
    "contest": "vietnam-national-2019",
    "artifact": "scoreboard",
    "shard": 2,
@@ -16164,6 +17779,106 @@
    "url": "https://icpc.global/regionals/finder/vietnam-national-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "d141e496fa0f1b8ec0fc2fb50d5688c41a45bc028f8e32a0027e1f3080242609"
+  },
+  {
+   "contest": "vietnam-northern-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam-northern/vietnam-northern-2019/scoreboard/20261212-live-f082b0c1/scoreboard.html",
+   "url": "https://icpcvn.github.io/2019/northern/scoreboard.html",
+   "fetched": "2026-12-12T18:16:02+00:00",
+   "sha256_source": "e86ea008805eeb6a979494b4d627f727cbcae71941aa2110e31f6b97803c36e6"
+  },
+  {
+   "contest": "vietnam-northern-2021",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam-northern/vietnam-northern-2021/scoreboard/20260624-wayback-2575142a/scoreboard.html",
+   "url": "https://icpcvn.github.io/2021/northern/scoreboard.html",
+   "fetched": "2026-12-12T18:16:20+00:00",
+   "sha256_source": "3d75ed6644524d8a78b2df62afa2a24debea96bf20341dbc9145fb26b4cac029"
+  },
+  {
+   "contest": "vietnam-northern-2021",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam-northern/vietnam-northern-2021/scoreboard/20261212-live-b750eb8b/scoreboard.html",
+   "url": "https://icpcvn.github.io/2021/northern/scoreboard.html",
+   "fetched": "2026-12-12T18:16:10+00:00",
+   "sha256_source": "3d75ed6644524d8a78b2df62afa2a24debea96bf20341dbc9145fb26b4cac029"
+  },
+  {
+   "contest": "vietnam-northern-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam-northern/vietnam-northern-2022/scoreboard/20260624-wayback-0188a0d3/scoreboard.html",
+   "url": "https://icpcvn.github.io/2022/northern/scoreboard.html",
+   "fetched": "2026-12-12T18:16:42+00:00",
+   "sha256_source": "3d2cad1ca9cc2af7b85f3490d8bc645dab21fc03cede8ffdeff1a7228b596d15"
+  },
+  {
+   "contest": "vietnam-northern-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam-northern/vietnam-northern-2022/scoreboard/20261212-live-e2dd06a3/scoreboard.html",
+   "url": "https://icpcvn.github.io/2022/northern/scoreboard.html",
+   "fetched": "2026-12-12T18:16:22+00:00",
+   "sha256_source": "3d2cad1ca9cc2af7b85f3490d8bc645dab21fc03cede8ffdeff1a7228b596d15"
+  },
+  {
+   "contest": "vietnam-southern-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam-southern/vietnam-southern-2019/scoreboard/20261212-live-4fe1655e/scoreboard.html",
+   "url": "https://icpcvn.github.io/2019/southern/scoreboard.html",
+   "fetched": "2026-12-12T18:16:03+00:00",
+   "sha256_source": "38fc859b8fc54ced8b5ab8f2f673e631f65f39a920f9f39845b73e7dada67c59"
+  },
+  {
+   "contest": "vietnam-southern-2020",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam-southern/vietnam-southern-2020/scoreboard/20261212-live-e7606fd3/scoreboard.html",
+   "url": "https://icpcvn.github.io/2020/southern/scoreboard.html",
+   "fetched": "2026-12-12T18:16:09+00:00",
+   "sha256_source": "dac818c726b710078fb360708940a5494da59a83d0d25ed87b1772bd5e0151dd"
+  },
+  {
+   "contest": "vietnam-southern-2021",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam-southern/vietnam-southern-2021/scoreboard/20260624-wayback-00c78ecf/scoreboard.html",
+   "url": "https://icpcvn.github.io/2021/southern/scoreboard.html",
+   "fetched": "2026-12-12T18:16:39+00:00",
+   "sha256_source": "afa244fe9511dd600d9d0a379402bb275f3beb62f7d0626f0e328f18dd39d562"
+  },
+  {
+   "contest": "vietnam-southern-2021",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam-southern/vietnam-southern-2021/scoreboard/20261212-live-85745b33/scoreboard.html",
+   "url": "https://icpcvn.github.io/2021/southern/scoreboard.html",
+   "fetched": "2026-12-12T18:16:20+00:00",
+   "sha256_source": "afa244fe9511dd600d9d0a379402bb275f3beb62f7d0626f0e328f18dd39d562"
+  },
+  {
+   "contest": "vietnam-southern-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/vietnam-southern/vietnam-southern-2022/scoreboard/20261212-live-238b6f08/scoreboard.html",
+   "url": "https://icpcvn.github.io/2022/southern/scoreboard.html",
+   "fetched": "2026-12-12T18:16:34+00:00",
+   "sha256_source": "bb088a9e0c4bc9a092169318ae285852857702819fef9cf74069c410f2996b62"
   },
   {
    "contest": "vietnam-2019",
@@ -16724,6 +18439,16 @@
    "url": "https://icpc.global/regionals/finder/West-Siberian-Regional-2021/standings",
    "fetched": "2026-04-26",
    "sha256_source": "42b9d976e999cb8a97652f65d2c64e564da2eae85883d47818da466f09451ac2"
+  },
+  {
+   "contest": "west-siberia-2020",
+   "artifact": "web",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/west-siberia/west-siberia-2020/web/20261215-live-a1ec4f2a/page.html",
+   "url": "https://olymp.nstu.ru/contests/52/rules",
+   "fetched": "2026-12-15T02:33:59+00:00",
+   "sha256_source": "e6a07949915234da2261b9e5847934aa9cfa7e06cb2034540a6e3cb6f9180a63"
   },
   {
    "contest": "west-siberia-2021",
