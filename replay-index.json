@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T19:51:54+00:00",
+ "generated": "2026-12-30T07:31:39+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -10464,6 +10464,26 @@
   },
   {
    "contest": "nerc-online-2020",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nerc-online/nerc-online-2020/scoreboard/20210514-wayback-ed51c461/standings-online.html",
+   "url": "https://nerc.itmo.ru/archive/2020/standings-online.html",
+   "fetched": "2026-12-30T01:00:03+00:00",
+   "sha256_source": "14802bdb4a45033e5e3e5a8472e77aee2542b15beff044250784a322b1a64d49"
+  },
+  {
+   "contest": "nerc-online-2020",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/nerc-online/nerc-online-2020/scoreboard/20261230-live-39328a98/standings-online.html",
+   "url": "https://nerc.itmo.ru/archive/2020/standings-online.html",
+   "fetched": "2026-12-30T00:57:16+00:00",
+   "sha256_source": "dd99efd52f4d0ac2b8eb2322a973e4552acfb70f399577d049817256bf026827"
+  },
+  {
+   "contest": "nerc-online-2020",
    "artifact": "web",
    "shard": 2,
    "repo": "replay-2",
@@ -10791,6 +10811,26 @@
    "url": "https://neerc.ifmo.ru/archive/2021.html",
    "fetched": "2026-12-14T21:05:32+00:00",
    "sha256_source": "b22b896e5efc1666fb189c91086c263c3085f52a33c7ff94cad7382776713196"
+  },
+  {
+   "contest": "north-russia-qualification-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/north-russia-qualification/north-russia-qualification-2022/scoreboard/20230201-wayback-6814780e/nwq-2022.html",
+   "url": "https://nerc.itmo.ru/archive/2022/northern/nwq-2022.html",
+   "fetched": "2026-12-30T01:00:07+00:00",
+   "sha256_source": "bdc166bff489910a5501d7e0082c4ecac72b8f218c3b05c0506adc39088800c9"
+  },
+  {
+   "contest": "north-russia-qualification-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/north-russia-qualification/north-russia-qualification-2022/scoreboard/20261230-live-be62522e/nwq-2022.html",
+   "url": "https://nerc.itmo.ru/archive/2022/northern/nwq-2022.html",
+   "fetched": "2026-12-30T00:57:37+00:00",
+   "sha256_source": "6fe4a712351c7656b3b5739a9969359303dfc0cf8771075da5b875f83b66d9c9"
   },
   {
    "contest": "north-russia-qualification-2022",
