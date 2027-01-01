@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T02:27:55+00:00",
+ "generated": "2027-01-01T04:10:56+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -6176,6 +6176,37 @@
    "sha256_source": "aab0a1feddcb943e168fff23d5ffc2b707d2a465969dbd879a7750fbefa38a8f"
   },
   {
+   "contest": "gran-premio-mexico-repechaje-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/gran-premio-mexico-repechaje/gran-premio-mexico-repechaje-2022/scoreboard/20270101-live-88c0f53a/page.html",
+   "url": "https://codeforces.com/gym/104120/standings",
+   "fetched": "2027-01-01T03:50:03+00:00",
+   "sha256_source": "c0a013e5568e427090e6844895cb6b019841d29f35aaca19d01ec3bc593dfa77"
+  },
+  {
+   "contest": "gran-premio-mexico-round-1-2019",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2019/standings/20240607-wayback-16197d31/gp2019_resultados_acumulados_tercera_fecha.pdf",
+   "url": "http://acm.iteso.mx/share/gp2019_resultados_acumulados_tercera_fecha.pdf",
+   "fetched": "2027-01-01T03:36:10+00:00",
+   "sha256_source": "81342a774b59c668b31ba2cc8d1cf442dc911b2b3af9767d3ee1d06366a59006"
+  },
+  {
+   "contest": "gran-premio-mexico-round-1-2019",
+   "artifact": "standings",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2019/standings/20270101-live-585e76a4/gp2019_resultados_acumulados_tercera_fecha.pdf",
+   "url": "http://acm.iteso.mx/share/gp2019_resultados_acumulados_tercera_fecha.pdf",
+   "fetched": "2027-01-01T03:36:06+00:00",
+   "sha256_source": "81342a774b59c668b31ba2cc8d1cf442dc911b2b3af9767d3ee1d06366a59006",
+   "at": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2019/standings/20240607-wayback-16197d31/gp2019_resultados_acumulados_tercera_fecha.pdf"
+  },
+  {
    "contest": "gran-premio-mexico-round-1-2021",
    "artifact": "problemset",
    "shard": 2,
@@ -6196,6 +6227,16 @@
    "sha256_source": "8887a798f948ef58bba3c7651d1d3d91946303161570e62cae1e5a2bb0603352"
   },
   {
+   "contest": "gran-premio-mexico-round-1-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2022/scoreboard/20270101-live-29825fec/page.html",
+   "url": "https://codeforces.com/gym/103708/standings",
+   "fetched": "2027-01-01T03:50:03+00:00",
+   "sha256_source": "f5dc539f4741547beb4dde422fb0e12163894dfdb29f0173a18a4f54864ae7e0"
+  },
+  {
    "contest": "gran-premio-mexico-round-2-2021",
    "artifact": "problemset",
    "shard": 2,
@@ -6214,6 +6255,16 @@
    "url": "https://codeforces.com/gym/103940",
    "fetched": "2026-12-14T17:29:52+00:00",
    "sha256_source": "af8de1b96e66295195c654206165debda51cdd710fa939e418de378cf18616bd"
+  },
+  {
+   "contest": "gran-premio-mexico-round-2-2022",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/gran-premio-mexico-round-2/gran-premio-mexico-round-2-2022/scoreboard/20270101-live-8242837c/page.html",
+   "url": "https://codeforces.com/gym/103940/standings",
+   "fetched": "2027-01-01T03:50:03+00:00",
+   "sha256_source": "7998b65a67af47abaad239e741452814e37e9724c0e12e6d65d7ab29daa43557"
   },
   {
    "contest": "gran-premio-mexico-round-3-2020",
@@ -15227,6 +15278,16 @@
    "url": "https://icpc.global/regionals/finder/SCPC-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "86edb9a47f90d9c5e42cd2c2050bb08d8e214da730688cb2d018e253d997825f"
+  },
+  {
+   "contest": "taiwan-ncpc-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/taiwan-ncpc/taiwan-ncpc-2019/scoreboard/20191106-wayback-6594c95d/page.pdf",
+   "url": "https://ncpc.ntnu.edu.tw/ncpc2019/file/Scoreboard(official).pdf",
+   "fetched": "2027-01-01T03:46:05+00:00",
+   "sha256_source": "31a877d8092426b4213684f43b47c2f7d5b48a77f8e3beea8e8091063e881903"
   },
   {
    "contest": "taiwan-ncpc-2019",
