@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T07:31:39+00:00",
+ "generated": "2027-01-01T02:27:55+00:00",
  "shard": 2,
  "shards": {
   "1": "replay",
@@ -5237,6 +5237,16 @@
   },
   {
    "contest": "far-east-russia-qualification-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/far-east-russia-qualification/far-east-russia-qualification-2019/scoreboard/20270101-live-d01020a3/page.html",
+   "url": "https://imcs.dvfu.ru/cats/rank_table_content?cache=1;cid=2626950;clist=2626950;hide_ooc=1;hide_virtual=1;sid=",
+   "fetched": "2027-01-01T02:21:16+00:00",
+   "sha256_source": "844c4c5d0baf4fb2db85504d82254cd6ca54308dade44c5f436796280e7ec9de"
+  },
+  {
+   "contest": "far-east-russia-qualification-2019",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -5244,6 +5254,26 @@
    "url": "https://icpc.global/regionals/finder/FEQ-2020/standings",
    "fetched": "2026-04-26",
    "sha256_source": "bffe07cbc26169607f0da752a3dc0b0f2f3e3efb85cea9b650efdcfea26846b1"
+  },
+  {
+   "contest": "far-east-russia-qualification-2020",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/far-east-russia-qualification/far-east-russia-qualification-2020/scoreboard/20270101-live-0053edf2/page.html",
+   "url": "https://imcs.dvfu.ru/cats/rank_table_content?cache=1;cid=4914531;clist=4914531;hide_ooc=1;hide_virtual=1;sid=",
+   "fetched": "2027-01-01T02:21:15+00:00",
+   "sha256_source": "2cdf741a3d520cc8a331ca4abfb55977eb86afda2921ced4ef89dedd62177e05"
+  },
+  {
+   "contest": "far-east-russia-qualification-2021",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/far-east-russia-qualification/far-east-russia-qualification-2021/scoreboard/20270101-live-9b79f38c/page.html",
+   "url": "https://imcs.dvfu.ru/cats/rank_table_content?cache=1;cid=5400553;clist=5400553;hide_ooc=1;hide_virtual=1;sid=",
+   "fetched": "2027-01-01T02:21:44+00:00",
+   "sha256_source": "670ff060d7efec6bf68cc3964887b7cdfeef3cb4be93fbcc3f32745b7e122029"
   },
   {
    "contest": "far-east-russia-qualification-2021",
@@ -18089,6 +18119,16 @@
    "url": "https://icpc.global/regionals/finder/HCMC-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "a10bba5d7926c7c9a16e7dde3236dec98161c42159e736bafd8a763f276c1c8e"
+  },
+  {
+   "contest": "west-neerc-qualification-2019",
+   "artifact": "scoreboard",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/west-neerc-qualification/west-neerc-qualification-2019/scoreboard/20191022-wayback-1f2f33e1/page.html",
+   "url": "https://acm.bsu.by/contests/83/standings/",
+   "fetched": "2027-01-01T02:23:08+00:00",
+   "sha256_source": "398da05e3598bbc1cfc6e0d0c0187b8179927cbabb058f1ee2d3db8e6d5d5dae"
   },
   {
    "contest": "west-neerc-qualification-2019",
